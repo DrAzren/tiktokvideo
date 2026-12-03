@@ -62,3 +62,14 @@ wording and music level (cannot be judged by ear here); a licensed TikTok sound 
 - `thumb/make_thumb.py` → `thumb/cover.png` / `cover.jpg` (1080×1920; title, question strip and face all inside the
   centre 3:4 that the profile grid shows). Speaker still from the cut at 139.2 s, hall B-roll as panel texture.
 - TikTok description drafted in chat (short, 7 hashtags).
+
+## Session 3 — scheduled in Metricool
+- Brand "Dr Azren | Spread Positivity" (blogId 7812551): one post to TikTok + Facebook (video POST, 149.7 s is over
+  the 90 s Reel limit) + Threads, **Thu 3 Dec 2026 18:00 Asia/Kuala_Lumpur** (best-time slot; the user gave no time).
+  Post id 452058781. Caption = the user's own text; TikTok title = its first sentence (Metricool requires one);
+  `isAigc: true` on TikTok.
+- Media route: the Drive connector refuses uploads over 10 MB, so `final.mp4` and `thumb/cover.jpg` went to the
+  user's Higgsfield storage (`media_upload` → presigned PUT with `If-None-Match: *` → `media_confirm`); Metricool
+  copied both to its own storage when the post was created.
+- Custom cover: applied by Metricool on Facebook and on TikTok Business accounts only (ignored on personal);
+  Threads has no custom video cover.
