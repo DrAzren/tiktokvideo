@@ -24,4 +24,32 @@ animated type, and camera motion on the speaker (zoom in/out, pan).
 ElevenLabs Music v2.5 150 s instrumental = 21.8. Recommended 10 × 5 s + music ≈ 147; budget option 8 × 4 s
 + synthesized bed = 80.
 
-**Outstanding:** user OK on the credit spend and plan → render cut, voice chain, graphics, captions, music.
+**User approved "OK 147"** (10 MAGI-2 clips + music).
+
+## Session 1 (continued) — build
+
+**Spent (Higgsfield):** 10 × MAGI-2 9:16 1080p 5 s no-audio = 125 + ElevenLabs Music v2.5 150 s = 21.8 → **≈147 credits**,
+as quoted. No regenerations (all 10 clips usable first time; the teacher clip took 30+ min to come back).
+
+**Pipeline**
+- `relight.py` → `edit/relit.mp4` → `tools/render_edl.py` → `edit/cut.mp4` (63 ranges, 2:29.7). `check_sync`: worst lag 0.1 ms.
+- Voice: `tools/enhance_speech.py` → `edit/voice.wav` (−14.0 LUFS; cross-correlation vs the cut: ≤ 0.8 ms).
+- Graphics + captions in ONE composition: `graphics/build.py` → `graphics/public/index.html` → `graphics/output.mp4`.
+  - Shot list (42 shots) keyed to phrases in `cut_words.json`: hook B-roll + title (SOALAN SPM / BOCOR. / KENA ULANG),
+    speaker layouts `L`/`R` (head slides aside, ink panel with big kinetic captions), `B`/`B2`/`P`/`P2` (wide / push-in,
+    captions at the bottom, headroom graphics), 10 B-roll inserts with kinetic labels and an "Ilustrasi AI" tag,
+    4 MG scenes (Kronologi, self-talk bubbles, Beban cikgu, Keputusan ≠ nilai diri), 4 stingers (01 Pelajar, 02 Ibu bapa,
+    03 Cikgu, Apa kita boleh buat), sweep wipes, red flash + caution tape on "bocor", punch-ins on internal jump cuts.
+  - Captions: `graphics/captions.py` (display script mapped 1:1 on the cut words, ~200 pages). Side = Anton caps +
+    Instrument Serif italic emphasis in yellow; bottom = Anton white with ink stroke, emphasis yellow.
+  - Palette INK #0B0B0F / PAPER #F4EDE0 / RED #E5262B / YELLOW #FFD60A; Anton, Plus Jakarta Sans, Instrument Serif.
+- Audio: `graphics/sfx.py` synthesizes whoosh / hit / boom / tick / pop from the events `build.py` emits;
+  `assemble.sh` = voice + SFX (−8 dB) + music bed (−18 LUFS, sidechain-ducked) → two-pass loudnorm.
+
+**On-screen facts are exactly as spoken and NOT independently verified:** 1 Dis (KPM sahkan siasatan), 2 Dis (Lembaga
+Peperiksaan umum subjek terjejas), 6 subjek: Matematik, Sejarah, Biologi, Perniagaan, Sains, Fizik.
+
+**Final:** FINAL_NUMBERS (graphics render in progress)
+
+**Outstanding / ideas:** user to switch on TikTok's "AI-generated" label (B-roll is AI); user review of pacing, caption
+wording and music level (cannot be judged by ear here); a licensed TikTok sound can replace the bed if preferred.
