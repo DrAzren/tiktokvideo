@@ -140,7 +140,7 @@ SHOTS = [
     (T("membantu pelajar") - 0.06, "mg", "beban"),
     (T("dan dalam masa") - 0.06, "broll", "teacher"),
     (T("serten keis") - 0.1, "spk", "B2"),
-    (T("jangan lupa") - 0.05, "spk", "L"),
+    (T("jangan lupa") - 0.05, "spk", "P"),
     (T("jadi apa yang") - 0.08, "sting", "s4"),
     (T("ibu bapa jadilah") - 0.06, "broll", "listen"),
     (T("dan cikgu kita") - 0.03, "spk", "B"),
@@ -149,7 +149,7 @@ SHOTS = [
     (T("velyu diri") - 0.08, "broll", "sunrise"),
     (T("kalau anda rasa") - 0.06, "spk", "B"),
     (T("perasaan anda sebenarnya") - 0.06, "spk", "B2"),
-    (T("tapi jangan hadapinya") - 0.06, "spk", "L"),
+    (T("tapi jangan hadapinya") - 0.06, "spk", "P"),
     (T("cakaplah dengan") - 0.06, "spk", "R"),
     (T("apa apa pun") - 0.06, "spk", "B"),
 ]
@@ -178,8 +178,9 @@ PAN_OFF = {"L": -500, "R": 500}
 
 
 def segments():
-    """Runs of consecutive shots that show the speaker in one layout: [start, end, layout, visible_entry].
-    A stinger covers the screen, so the speaker underneath already sits in the next speaker layout."""
+    """Runs of consecutive shots that show the speaker in one layout: [start, end, layout, visible_entry, set_at].
+    A stinger covers the screen, so the speaker underneath already sits in the next speaker layout — that change
+    is made (instantly) once the stinger is fully in, never as a visible move."""
     lay_of = {}
     for i, (t0, k, n) in enumerate(SHOTS):
         if k == "spk":
@@ -192,14 +193,15 @@ def segments():
         if segs and contiguous and segs[-1][2] == lay_of[i]:
             segs[-1][1] = ENDS[i]
         else:
-            segs.append([SHOTS[i][0], ENDS[i], lay_of[i], contiguous])
+            t0, sting = SHOTS[i][0], SHOTS[i][1] == "sting"
+            segs.append([t0, ENDS[i], lay_of[i], contiguous and not sting, t0 + 0.06 if sting else max(0, t0 - 0.3)])
     return segs
 
 
 def camera():
     """Layout moves: the speaker slides aside and a caption panel slides in on the free side (L / R)."""
     pan = {"L": False, "R": False}
-    for t0, t1, lay, vis in segments():
+    for t0, t1, lay, vis, set_at in segments():
         s, x, y = CAM[lay]
         want = {"L": lay == "L", "R": lay == "R"}
         if vis:                                     # visible move between two speaker layouts
@@ -211,12 +213,12 @@ def camera():
             SFX.append((ts + 0.08, "swish"))
             settle = t0 + 0.15
         else:                                       # hidden behind an insert: just be there
-            ts = max(0, t0 - 0.3)
+            ts = set_at
             st("#cam", {"scale": s, "x": x, "y": y}, ts)
             for side in "LR":
                 if want[side] != pan[side]:
                     st(f"#pan{side}", {"x": -PAN_OFF[side] if want[side] else 0}, ts)
-            settle = t0
+            settle = max(t0, set_at)
         pan = want
         if t1 - settle > 1.0:                       # slow push while the shot holds (never static)
             to("#cam", {"scale": round(s * (1.025 if lay in "LR" else 1.04), 4)}, settle, t1 - settle - 0.4, "sine.inOut")
@@ -274,8 +276,8 @@ def captions_layer():
         pid = f"cp{i}"
         ride = None
         if lay in "LR":
-            seg_end = next(e for a, e, _, _ in SEGS if a <= p["start"] + 0.05 < e)
-            if any(v and abs(a - seg_end) < 1e-6 for a, _, _, v in SEGS) and t1 > seg_end - 0.4:
+            seg_end = next(g[1] for g in SEGS if g[0] <= p["start"] + 0.05 < g[1])
+            if any(g[3] and abs(g[0] - seg_end) < 1e-6 for g in SEGS) and t1 > seg_end - 0.4:
                 ride, t1 = seg_end - 0.35, fq(seg_end + 0.15)
         rows = []
         if lay in ("L", "R"):
@@ -567,13 +569,15 @@ def scene_value():
 _ov = 0
 
 
-def overlay(t0, t1, body):
+def overlay(t0, t1, body, hold=False):
+    """Headroom graphic. Ends with a short fade unless `hold` (last card) or something covers it first."""
     global _ov
     _ov += 1
     oid = f"ov{_ov}"
     BODY.append(f'<div class="ov clip" id="{oid}" data-start="{fq(t0)}" data-duration="{round(fq(t1) - fq(t0), 4)}" '
                 f'data-track-index="{4 + _ov % 2}"><div class="ov-in" id="{oid}-in">{body}</div></div>')
-    to(f"#{oid}-in", {"opacity": 0, "y": -24}, fq(t1) - 0.2, 0.2, "power2.in")
+    if not hold:
+        to(f"#{oid}-in", {"opacity": 0, "y": -24}, fq(t1) - 0.2, 0.2, "power2.in")
     return oid
 
 
@@ -590,7 +594,7 @@ def overlays():
     A("#o1-bs", "growx", T("dipersalahkan", end=True) - 0.1)
     # o2 — the thesis
     t0, t1 = SHOTS[9][0], SHOTS[10][0]
-    overlay(t0 + 0.4, t1 - 0.25, f"""<div class="kick a" id="o2-k" style="left:70px;top:150px">KESAN TERHADAP</div>
+    overlay(t0 + 0.4, t1 + 0.26, f"""<div class="kick a" id="o2-k" style="left:70px;top:150px">KESAN TERHADAP</div>
       <div class="big a" id="o2-a" style="left:66px;top:196px;font-size:150px">KESIHATAN</div>
       <div class="big a" id="o2-b" style="left:66px;top:336px;font-size:150px;color:{PAPER}"><span class="hl" id="o2-h" style="background:{RED}"></span><span class="rel">MENTAL</span></div>""")
     A("#o2-k", "left", T("kesannya terhadap") - 0.05)
@@ -606,7 +610,7 @@ def overlays():
     t0, t1 = win("spk", "B", 1)
     hs = [110, 250, 170, 300, 70]
     bars = "".join(f'<i class="bar a" id="o4-b{i}" style="left:{74 + i * 92}px;height:{h}px;background:{RED if i == 4 else INK}"></i>' for i, h in enumerate(hs))
-    overlay(t0 + 0.3, t1 - 0.25, f"""<div class="kick a" id="o4-k" style="left:560px;top:190px">DAYA TAHAN EMOSI</div>
+    overlay(t0 + 0.3, t1 + 0.26, f"""<div class="kick a" id="o4-k" style="left:560px;top:190px">DAYA TAHAN EMOSI</div>
       <div class="barbox">{bars}</div>
       <div class="big a" id="o4-t" style="left:556px;top:236px;font-size:128px;color:{RED}">TAK<br/>SAMA.</div>""")
     tb = T("daya tahan emosi")
@@ -625,7 +629,7 @@ def overlays():
     # o6 — avoid
     t0, t1 = win("spk", "B2", 1)
     cross = f'<svg class="x" viewBox="0 0 24 24"><path d="M5 5l14 14M19 5L5 19" stroke="{RED}" stroke-width="4.5" stroke-linecap="round"/></svg>'
-    overlay(t0 + 0.3, t1 - 0.2, f"""<div class="chipd a" id="o6-k" style="left:70px;top:150px">ELAKKAN</div>
+    overlay(t0 + 0.3, t1 + 0.26, f"""<div class="chipd a" id="o6-k" style="left:70px;top:150px">ELAKKAN</div>
       <div class="big a" id="o6-a" style="left:66px;top:226px;font-size:112px">{cross}TERLALU MENDESAK</div>
       <div class="big a" id="o6-b" style="left:66px;top:344px;font-size:100px">{cross}MEMBANDING-BANDING</div>""")
     A("#o6-k", "pop", T("elakkan") - 0.1)
@@ -633,7 +637,7 @@ def overlays():
     A("#o6-b", "left", T("membandingkan") - 0.1)
     # o7 — burnout
     t0, t1 = win("spk", "B2", 2)
-    overlay(t0 + 0.15, t1 - 0.15, f"""<div class="kick a" id="o7-k" style="left:70px;top:118px">BOLEH SAMPAI TAHAP</div>
+    overlay(t0 + 0.15, t1 + 0.55, f"""<div class="kick a" id="o7-k" style="left:70px;top:118px">BOLEH SAMPAI TAHAP</div>
       <div class="big a" id="o7-a" style="left:66px;top:166px;font-size:236px;color:{RED}">BURNOUT</div>
       <div class="batt a" id="o7-bt"><i id="o7-f"></i></div>""")
     A("#o7-k", "left", T("boleh sampai tahap") - 0.05)
@@ -665,14 +669,14 @@ def overlays():
     A("#o9-h", "growx", T("normal") - 0.1)
     # o10 — valid
     t0, t1 = win("spk", "B2", 3)
-    overlay(t0 + 0.1, t1 - 0.12, f"""<div class="kick a" id="o10-k" style="left:70px;top:116px">PERASAAN ANDA</div>
-      <div class="big a" id="o10-a" style="left:66px;top:168px;font-size:270px;color:{RED}">VALID.</div>""")
+    overlay(t0 + 0.1, t1 + 0.5, f"""<div class="kick a" id="o10-k" style="left:70px;top:116px">PERASAAN ANDA</div>
+      <div class="big a" id="o10-a" style="left:66px;top:166px;font-size:250px;color:{RED}">VALID.</div>""")
     A("#o10-k", "left", T("perasaan anda sebenarnya") - 0.02)
     A("#o10-a", "stamp", T("valid") - 0.08)
     # end lockup
     t0, t1 = win("spk", "B", 5)
     overlay(t0 + 0.3, DUR, f"""<div class="big a" id="oe-a" style="left:66px;top:130px;font-size:200px">TAKE <span style="color:{RED}">CARE.</span></div>
-      <div class="endsub a" id="oe-b" style="left:0;width:1080px;top:1400px;text-align:center"><span class="endpill"><span class="hl" id="oe-h" style="background:{YEL}"></span><span class="rel">Kongsi pada yang perlukan.</span></span></div>""")
+      <div class="endsub a" id="oe-b" style="left:0;width:1080px;top:1400px;text-align:center"><span class="endpill"><span class="hl" id="oe-h" style="background:{YEL}"></span><span class="rel">Kongsi pada yang perlukan.</span></span></div>""", hold=True)
     A("#oe-a", "stamp", T("teik ker") - 0.08)
     A("#oe-b", "fade", T("teik ker", end=True) + 0.6)
     A("#oe-h", "growx", T("teik ker", end=True) + 0.6)
@@ -789,7 +793,7 @@ def build():
 </style>
 </head>
 <body>
-<div id="stage" data-composition-id="bocor-soalan" data-start="0" data-duration="{DUR}" data-fps="{FPS}" data-width="1080" data-height="1920">
+<div id="stage" data-composition-id="bocor-soalan" data-start="0" data-duration="{round(DUR - 0.0005, 4)}" data-fps="{FPS}" data-width="1080" data-height="1920">
   <div id="cam"><div id="shake"><div id="punch">
     <video id="bg-video" src="input-video.mp4" muted playsinline data-start="0" data-duration="{DUR}" data-track-index="1"></video>
   </div></div></div>
