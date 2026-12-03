@@ -1,0 +1,466 @@
+{
+  "version": 1,
+  "sources": {
+    "relit": "/home/user/tiktokvideo/videos/bocor-soalan/edit/relit.mp4"
+  },
+  "ranges": [
+    {
+      "source": "relit",
+      "start": 3.84,
+      "end": 4.85,
+      "beat": "HOOK",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 4.93,
+      "end": 8.64,
+      "beat": "HOOK",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 8.9,
+      "end": 15.14,
+      "beat": "HOOK",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 15.22,
+      "end": 16.54,
+      "beat": "HOOK",
+      "reason": "Bayangkan ... Apa agaknya perasaan anda?",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 17.06,
+      "end": 22.84,
+      "beat": "NEWS",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 23.17,
+      "end": 25.88,
+      "beat": "NEWS",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 26.76,
+      "end": 33.47,
+      "beat": "NEWS",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 33.88,
+      "end": 35.29,
+      "beat": "NEWS",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 35.8,
+      "end": 37.4,
+      "beat": "NEWS",
+      "reason": "Beberapa hari lepas ... sains dan fizik.",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 38.4,
+      "end": 39.37,
+      "beat": "PIVOT",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 40.14,
+      "end": 42.12,
+      "beat": "PIVOT",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 42.42,
+      "end": 45.885,
+      "beat": "PIVOT",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 46.11,
+      "end": 47.42,
+      "beat": "PIVOT",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 47.79,
+      "end": 50.35,
+      "beat": "PIVOT",
+      "reason": "Calon yang terlibat ... kesannya terhadap kesihatan mental.",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 51.055,
+      "end": 54.64,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 54.89,
+      "end": 56.76,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 57.04,
+      "end": 58.995,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 59.215,
+      "end": 60.67,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 61.02,
+      "end": 61.92,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 61.9,
+      "end": 65.2,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 65.48,
+      "end": 67.97,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 68.16,
+      "end": 69.15,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 69.69,
+      "end": 72.69,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 72.98,
+      "end": 76.18,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 76.36,
+      "end": 78.85,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 79.28,
+      "end": 82.01,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 82.3,
+      "end": 83.71,
+      "beat": "PELAJAR",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 84.09,
+      "end": 87.22,
+      "beat": "PELAJAR",
+      "reason": "Yang pertama ... daya tahan emosi yang sama. — 'of course' dropped",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 87.805,
+      "end": 88.305,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 88.775,
+      "end": 92.645,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 93.115,
+      "end": 98.01,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 98.62,
+      "end": 99.34,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 99.36,
+      "end": 101.06,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 101.11,
+      "end": 101.905,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 102.43,
+      "end": 104.58,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 104.9,
+      "end": 106.67,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 106.99,
+      "end": 112.28,
+      "beat": "IBUBAPA",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 112.9,
+      "end": 116.66,
+      "beat": "IBUBAPA",
+      "reason": "Yang kedua, ibu bapa ... dengan orang lain. — 'dan', 'of course' dropped",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 117.69,
+      "end": 118.295,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 119.165,
+      "end": 120.61,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 121.075,
+      "end": 123.03,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 123.11,
+      "end": 125.97,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 126.29,
+      "end": 127.69,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 127.86,
+      "end": 129.905,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 129.905,
+      "end": 130.63,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 130.93,
+      "end": 132.1,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 132.72,
+      "end": 137.895,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 137.895,
+      "end": 139.78,
+      "beat": "CIKGU",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 139.98,
+      "end": 142.04,
+      "beat": "CIKGU",
+      "reason": "Yang ketiga, cikgu ... cikgu pun manusia juga. — 'of course' dropped",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 142.08,
+      "end": 145.12,
+      "beat": "ACTION",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 146.1,
+      "end": 147.03,
+      "beat": "ACTION",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 147.24,
+      "end": 149.88,
+      "beat": "ACTION",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 150.14,
+      "end": 152.055,
+      "beat": "ACTION",
+      "reason": "Jadi apa yang kita boleh buat ... ruang kepada pelajar.",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 152.055,
+      "end": 154.11,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 154.25,
+      "end": 157.16,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 157.4,
+      "end": 159.14,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 159.64,
+      "end": 162.5,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 162.88,
+      "end": 164.15,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 164.14,
+      "end": 165.725,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 165.94,
+      "end": 168.2,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 168.76,
+      "end": 170.225,
+      "beat": "CALON",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 171.815,
+      "end": 173.93,
+      "beat": "CALON",
+      "reason": "Dan kepada calon ... orang yang anda percaya. — repeat 'jangan hadap ini alone' dropped",
+      "zoom": 1.0
+    },
+    {
+      "source": "relit",
+      "start": 176.4,
+      "end": 177.68,
+      "beat": "OUTRO",
+      "reason": "Apa-apa pun, take care.",
+      "zoom": 1.0
+    }
+  ],
+  "grade": "subtle",
+  "zoom_focus": [
+    0.47,
+    0.42
+  ],
+  "tail_hold": 1.6,
+  "overlays": [],
+  "total_duration_s": 149.72
+}

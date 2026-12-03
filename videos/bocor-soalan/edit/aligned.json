@@ -1,0 +1,2810 @@
+{
+  "A": {
+    "hyp": "bayangkan korang dah habis satu kertas peperiksaan terbesar dalam hidup korang iaitu es pi em korang dah rasa lega sebab dah selesai tapi tiba tiba anda dapat tahu bahawa soalan peperiksaan tu bocor dan anda perlu duduki semula apa agaknya perasaan anda beberapa hari lepas kita dikejutkan dengan isu dakwaan kebocoran soalan es pi em yang tu lah di media sosial pada satu disember kementerian pendidikan",
+    "score": 0.849,
+    "words": [
+      {
+        "text": "bayangkan",
+        "start": 3.96,
+        "end": 4.681,
+        "score": 0.971
+      },
+      {
+        "text": "korang",
+        "start": 4.981,
+        "end": 5.241,
+        "score": 0.927
+      },
+      {
+        "text": "dah",
+        "start": 5.261,
+        "end": 5.341,
+        "score": 0.646
+      },
+      {
+        "text": "habis",
+        "start": 5.361,
+        "end": 5.622,
+        "score": 0.714
+      },
+      {
+        "text": "satu",
+        "start": 5.662,
+        "end": 5.962,
+        "score": 0.877
+      },
+      {
+        "text": "kertas",
+        "start": 6.042,
+        "end": 6.322,
+        "score": 0.827
+      },
+      {
+        "text": "peperiksaan",
+        "start": 6.382,
+        "end": 6.763,
+        "score": 0.781
+      },
+      {
+        "text": "terbesar",
+        "start": 6.783,
+        "end": 7.143,
+        "score": 0.941
+      },
+      {
+        "text": "dalam",
+        "start": 7.143,
+        "end": 7.323,
+        "score": 0.693
+      },
+      {
+        "text": "hidup",
+        "start": 7.343,
+        "end": 7.503,
+        "score": 0.869
+      },
+      {
+        "text": "korang",
+        "start": 7.543,
+        "end": 7.784,
+        "score": 0.953
+      },
+      {
+        "text": "iaitu",
+        "start": 7.804,
+        "end": 7.984,
+        "score": 0.674
+      },
+      {
+        "text": "es",
+        "start": 8.064,
+        "end": 8.144,
+        "score": 0.495
+      },
+      {
+        "text": "pi",
+        "start": 8.184,
+        "end": 8.264,
+        "score": 0.5
+      },
+      {
+        "text": "em",
+        "start": 8.384,
+        "end": 8.484,
+        "score": 0.493
+      },
+      {
+        "text": "korang",
+        "start": 8.945,
+        "end": 9.125,
+        "score": 0.897
+      },
+      {
+        "text": "dah",
+        "start": 9.125,
+        "end": 9.185,
+        "score": 0.276
+      },
+      {
+        "text": "rasa",
+        "start": 9.185,
+        "end": 9.345,
+        "score": 0.525
+      },
+      {
+        "text": "lega",
+        "start": 9.445,
+        "end": 9.685,
+        "score": 0.984
+      },
+      {
+        "text": "sebab",
+        "start": 9.785,
+        "end": 9.946,
+        "score": 0.618
+      },
+      {
+        "text": "dah",
+        "start": 9.986,
+        "end": 10.046,
+        "score": 0.369
+      },
+      {
+        "text": "selesai",
+        "start": 10.086,
+        "end": 10.346,
+        "score": 0.514
+      },
+      {
+        "text": "tapi",
+        "start": 10.406,
+        "end": 10.646,
+        "score": 0.938
+      },
+      {
+        "text": "tiba",
+        "start": 10.706,
+        "end": 10.826,
+        "score": 0.591
+      },
+      {
+        "text": "tiba",
+        "start": 10.846,
+        "end": 11.007,
+        "score": 0.939
+      },
+      {
+        "text": "anda",
+        "start": 11.067,
+        "end": 11.187,
+        "score": 0.743
+      },
+      {
+        "text": "dapat",
+        "start": 11.187,
+        "end": 11.347,
+        "score": 0.841
+      },
+      {
+        "text": "tahu",
+        "start": 11.387,
+        "end": 11.547,
+        "score": 0.996
+      },
+      {
+        "text": "bahawa",
+        "start": 11.587,
+        "end": 11.927,
+        "score": 0.994
+      },
+      {
+        "text": "soalan",
+        "start": 12.067,
+        "end": 12.348,
+        "score": 0.706
+      },
+      {
+        "text": "peperiksaan",
+        "start": 12.368,
+        "end": 12.708,
+        "score": 0.738
+      },
+      {
+        "text": "tu",
+        "start": 12.728,
+        "end": 12.808,
+        "score": 0.971
+      },
+      {
+        "text": "bocor",
+        "start": 12.868,
+        "end": 13.309,
+        "score": 0.876
+      },
+      {
+        "text": "dan",
+        "start": 13.369,
+        "end": 13.489,
+        "score": 0.996
+      },
+      {
+        "text": "anda",
+        "start": 13.629,
+        "end": 13.829,
+        "score": 0.998
+      },
+      {
+        "text": "perlu",
+        "start": 13.969,
+        "end": 14.31,
+        "score": 0.997
+      },
+      {
+        "text": "duduki",
+        "start": 14.37,
+        "end": 14.67,
+        "score": 0.983
+      },
+      {
+        "text": "semula",
+        "start": 14.73,
+        "end": 15.03,
+        "score": 0.996
+      },
+      {
+        "text": "apa",
+        "start": 15.31,
+        "end": 15.511,
+        "score": 0.997
+      },
+      {
+        "text": "agaknya",
+        "start": 15.591,
+        "end": 15.851,
+        "score": 0.807
+      },
+      {
+        "text": "perasaan",
+        "start": 15.891,
+        "end": 16.211,
+        "score": 0.862
+      },
+      {
+        "text": "anda",
+        "start": 16.251,
+        "end": 16.431,
+        "score": 0.998
+      },
+      {
+        "text": "beberapa",
+        "start": 17.112,
+        "end": 17.432,
+        "score": 0.999
+      },
+      {
+        "text": "hari",
+        "start": 17.472,
+        "end": 17.592,
+        "score": 0.904
+      },
+      {
+        "text": "lepas",
+        "start": 17.633,
+        "end": 17.933,
+        "score": 0.999
+      },
+      {
+        "text": "kita",
+        "start": 17.993,
+        "end": 18.153,
+        "score": 0.999
+      },
+      {
+        "text": "dikejutkan",
+        "start": 18.193,
+        "end": 18.774,
+        "score": 0.988
+      },
+      {
+        "text": "dengan",
+        "start": 18.834,
+        "end": 19.014,
+        "score": 0.994
+      },
+      {
+        "text": "isu",
+        "start": 19.114,
+        "end": 19.334,
+        "score": 0.999
+      },
+      {
+        "text": "dakwaan",
+        "start": 19.414,
+        "end": 19.895,
+        "score": 0.875
+      },
+      {
+        "text": "kebocoran",
+        "start": 20.035,
+        "end": 20.575,
+        "score": 0.982
+      },
+      {
+        "text": "soalan",
+        "start": 20.615,
+        "end": 20.835,
+        "score": 0.702
+      },
+      {
+        "text": "es",
+        "start": 20.875,
+        "end": 20.956,
+        "score": 0.547
+      },
+      {
+        "text": "pi",
+        "start": 21.016,
+        "end": 21.096,
+        "score": 0.505
+      },
+      {
+        "text": "em",
+        "start": 21.216,
+        "end": 21.356,
+        "score": 0.503
+      },
+      {
+        "text": "yang",
+        "start": 21.416,
+        "end": 21.556,
+        "score": 0.922
+      },
+      {
+        "text": "tu",
+        "start": 21.596,
+        "end": 21.676,
+        "score": 0.999
+      },
+      {
+        "text": "lah",
+        "start": 21.716,
+        "end": 21.856,
+        "score": 0.995
+      },
+      {
+        "text": "di",
+        "start": 21.896,
+        "end": 21.976,
+        "score": 0.997
+      },
+      {
+        "text": "media",
+        "start": 22.197,
+        "end": 22.357,
+        "score": 0.824
+      },
+      {
+        "text": "sosial",
+        "start": 22.417,
+        "end": 22.757,
+        "score": 0.972
+      },
+      {
+        "text": "pada",
+        "start": 23.218,
+        "end": 23.378,
+        "score": 0.999
+      },
+      {
+        "text": "satu",
+        "start": 23.438,
+        "end": 23.598,
+        "score": 0.995
+      },
+      {
+        "text": "disember",
+        "start": 23.638,
+        "end": 24.058,
+        "score": 0.824
+      },
+      {
+        "text": "kementerian",
+        "start": 24.118,
+        "end": 24.479,
+        "score": 0.887
+      },
+      {
+        "text": "pendidikan",
+        "start": 24.499,
+        "end": 25.76,
+        "score": 0.782
+      }
+    ]
+  },
+  "B": {
+    "hyp": "mengesahkan siasatan sedang dijalankan dan kemudian pada dua disember lembaga peperiksaan mengumumkan enam subjek terjejas iaitu matematik sejarah biologi perniagaan sains dan fizik",
+    "score": 0.798,
+    "words": [
+      {
+        "text": "mengesahkan",
+        "start": 26.8,
+        "end": 27.04,
+        "score": 0.181
+      },
+      {
+        "text": "siasatan",
+        "start": 27.04,
+        "end": 27.461,
+        "score": 0.623
+      },
+      {
+        "text": "sedang",
+        "start": 27.501,
+        "end": 27.742,
+        "score": 0.981
+      },
+      {
+        "text": "dijalankan",
+        "start": 27.742,
+        "end": 28.223,
+        "score": 0.98
+      },
+      {
+        "text": "dan",
+        "start": 28.283,
+        "end": 28.363,
+        "score": 0.344
+      },
+      {
+        "text": "kemudian",
+        "start": 28.383,
+        "end": 28.764,
+        "score": 0.983
+      },
+      {
+        "text": "pada",
+        "start": 28.804,
+        "end": 28.964,
+        "score": 0.999
+      },
+      {
+        "text": "dua",
+        "start": 29.024,
+        "end": 29.205,
+        "score": 0.984
+      },
+      {
+        "text": "disember",
+        "start": 29.265,
+        "end": 29.665,
+        "score": 0.669
+      },
+      {
+        "text": "lembaga",
+        "start": 29.726,
+        "end": 30.166,
+        "score": 0.847
+      },
+      {
+        "text": "peperiksaan",
+        "start": 30.226,
+        "end": 30.607,
+        "score": 0.803
+      },
+      {
+        "text": "mengumumkan",
+        "start": 30.647,
+        "end": 31.188,
+        "score": 0.953
+      },
+      {
+        "text": "enam",
+        "start": 31.349,
+        "end": 31.689,
+        "score": 0.71
+      },
+      {
+        "text": "subjek",
+        "start": 31.769,
+        "end": 32.09,
+        "score": 0.477
+      },
+      {
+        "text": "terjejas",
+        "start": 32.11,
+        "end": 32.471,
+        "score": 0.817
+      },
+      {
+        "text": "iaitu",
+        "start": 32.491,
+        "end": 32.811,
+        "score": 0.897
+      },
+      {
+        "text": "matematik",
+        "start": 32.851,
+        "end": 33.412,
+        "score": 0.899
+      },
+      {
+        "text": "sejarah",
+        "start": 34.134,
+        "end": 34.615,
+        "score": 0.992
+      },
+      {
+        "text": "biologi",
+        "start": 34.695,
+        "end": 35.136,
+        "score": 0.845
+      },
+      {
+        "text": "perniagaan",
+        "start": 35.977,
+        "end": 36.538,
+        "score": 0.86
+      },
+      {
+        "text": "sains",
+        "start": 36.679,
+        "end": 36.919,
+        "score": 0.848
+      },
+      {
+        "text": "dan",
+        "start": 36.959,
+        "end": 37.059,
+        "score": 0.949
+      },
+      {
+        "text": "fizik",
+        "start": 37.079,
+        "end": 37.34,
+        "score": 0.872
+      }
+    ]
+  },
+  "C": {
+    "hyp": "calon yang terlibat",
+    "score": 0.501,
+    "words": [
+      {
+        "text": "calon",
+        "start": 38.442,
+        "end": 38.747,
+        "score": 0.688
+      },
+      {
+        "text": "yang",
+        "start": 38.768,
+        "end": 38.87,
+        "score": 0.26
+      },
+      {
+        "text": "terlibat",
+        "start": 38.89,
+        "end": 39.318,
+        "score": 0.505
+      }
+    ]
+  },
+  "D": {
+    "hyp": "perlu menduduki semula kertas peperiksaan tersebut tapi pada hari ni saya tak nak cakap pasal undang undang ataupun siapa yang patut dipersalahkan saya nak kita lihat kesannya terhadap kesihatan mental of kos yang pertama individu yang paling terjejas adalah pelajar itu sendirilah bayangkan mereka dah berbulan bulan buat persediaan dah setiap hari hari stei ap malam untuk stadi dah habis jawab peperiksaan dan dah mula rasa lega tiba tiba kena ulang balik mende ni memang boleh menyebabkan tekanan kekecewaan",
+    "score": 0.87,
+    "words": [
+      {
+        "text": "perlu",
+        "start": 40.18,
+        "end": 40.38,
+        "score": 0.961
+      },
+      {
+        "text": "menduduki",
+        "start": 40.44,
+        "end": 40.76,
+        "score": 0.934
+      },
+      {
+        "text": "semula",
+        "start": 40.82,
+        "end": 41.06,
+        "score": 0.999
+      },
+      {
+        "text": "kertas",
+        "start": 41.12,
+        "end": 41.36,
+        "score": 0.833
+      },
+      {
+        "text": "peperiksaan",
+        "start": 41.4,
+        "end": 41.721,
+        "score": 0.685
+      },
+      {
+        "text": "tersebut",
+        "start": 41.721,
+        "end": 42.061,
+        "score": 0.956
+      },
+      {
+        "text": "tapi",
+        "start": 42.461,
+        "end": 42.661,
+        "score": 0.999
+      },
+      {
+        "text": "pada",
+        "start": 42.721,
+        "end": 42.841,
+        "score": 0.999
+      },
+      {
+        "text": "hari",
+        "start": 42.881,
+        "end": 43.001,
+        "score": 0.997
+      },
+      {
+        "text": "ni",
+        "start": 43.041,
+        "end": 43.101,
+        "score": 0.943
+      },
+      {
+        "text": "saya",
+        "start": 43.181,
+        "end": 43.321,
+        "score": 0.521
+      },
+      {
+        "text": "tak",
+        "start": 43.341,
+        "end": 43.441,
+        "score": 0.742
+      },
+      {
+        "text": "nak",
+        "start": 43.601,
+        "end": 43.761,
+        "score": 0.967
+      },
+      {
+        "text": "cakap",
+        "start": 43.861,
+        "end": 44.161,
+        "score": 0.919
+      },
+      {
+        "text": "pasal",
+        "start": 44.201,
+        "end": 44.401,
+        "score": 0.859
+      },
+      {
+        "text": "undang",
+        "start": 44.441,
+        "end": 44.602,
+        "score": 0.306
+      },
+      {
+        "text": "undang",
+        "start": 44.622,
+        "end": 45.022,
+        "score": 0.98
+      },
+      {
+        "text": "ataupun",
+        "start": 45.122,
+        "end": 45.682,
+        "score": 0.928
+      },
+      {
+        "text": "siapa",
+        "start": 46.162,
+        "end": 46.402,
+        "score": 0.782
+      },
+      {
+        "text": "yang",
+        "start": 46.422,
+        "end": 46.502,
+        "score": 0.983
+      },
+      {
+        "text": "patut",
+        "start": 46.522,
+        "end": 46.682,
+        "score": 0.794
+      },
+      {
+        "text": "dipersalahkan",
+        "start": 46.702,
+        "end": 47.322,
+        "score": 0.96
+      },
+      {
+        "text": "saya",
+        "start": 47.843,
+        "end": 47.983,
+        "score": 0.641
+      },
+      {
+        "text": "nak",
+        "start": 48.003,
+        "end": 48.123,
+        "score": 0.855
+      },
+      {
+        "text": "kita",
+        "start": 48.143,
+        "end": 48.303,
+        "score": 0.997
+      },
+      {
+        "text": "lihat",
+        "start": 48.363,
+        "end": 48.623,
+        "score": 0.999
+      },
+      {
+        "text": "kesannya",
+        "start": 48.723,
+        "end": 49.283,
+        "score": 0.978
+      },
+      {
+        "text": "terhadap",
+        "start": 49.343,
+        "end": 49.583,
+        "score": 0.678
+      },
+      {
+        "text": "kesihatan",
+        "start": 49.623,
+        "end": 49.903,
+        "score": 0.532
+      },
+      {
+        "text": "mental",
+        "start": 49.923,
+        "end": 50.243,
+        "score": 0.824
+      },
+      {
+        "text": "of",
+        "start": 50.664,
+        "end": 50.764,
+        "score": 0.967
+      },
+      {
+        "text": "kos",
+        "start": 50.844,
+        "end": 51.024,
+        "score": 0.966
+      },
+      {
+        "text": "yang",
+        "start": 51.084,
+        "end": 51.204,
+        "score": 0.952
+      },
+      {
+        "text": "pertama",
+        "start": 51.204,
+        "end": 51.604,
+        "score": 0.998
+      },
+      {
+        "text": "individu",
+        "start": 51.664,
+        "end": 51.984,
+        "score": 0.888
+      },
+      {
+        "text": "yang",
+        "start": 52.064,
+        "end": 52.224,
+        "score": 0.967
+      },
+      {
+        "text": "paling",
+        "start": 52.344,
+        "end": 52.724,
+        "score": 0.964
+      },
+      {
+        "text": "terjejas",
+        "start": 52.724,
+        "end": 53.084,
+        "score": 0.696
+      },
+      {
+        "text": "adalah",
+        "start": 53.144,
+        "end": 53.365,
+        "score": 0.996
+      },
+      {
+        "text": "pelajar",
+        "start": 53.625,
+        "end": 53.925,
+        "score": 0.959
+      },
+      {
+        "text": "itu",
+        "start": 53.965,
+        "end": 54.065,
+        "score": 0.997
+      },
+      {
+        "text": "sendirilah",
+        "start": 54.125,
+        "end": 54.585,
+        "score": 0.976
+      },
+      {
+        "text": "bayangkan",
+        "start": 55.045,
+        "end": 55.465,
+        "score": 0.924
+      },
+      {
+        "text": "mereka",
+        "start": 55.485,
+        "end": 55.685,
+        "score": 0.992
+      },
+      {
+        "text": "dah",
+        "start": 55.725,
+        "end": 55.805,
+        "score": 0.663
+      },
+      {
+        "text": "berbulan",
+        "start": 55.825,
+        "end": 56.146,
+        "score": 0.614
+      },
+      {
+        "text": "bulan",
+        "start": 56.186,
+        "end": 56.606,
+        "score": 0.996
+      },
+      {
+        "text": "buat",
+        "start": 57.086,
+        "end": 57.206,
+        "score": 0.833
+      },
+      {
+        "text": "persediaan",
+        "start": 57.246,
+        "end": 57.866,
+        "score": 0.902
+      },
+      {
+        "text": "dah",
+        "start": 57.946,
+        "end": 58.086,
+        "score": 0.837
+      },
+      {
+        "text": "setiap",
+        "start": 58.166,
+        "end": 58.606,
+        "score": 0.754
+      },
+      {
+        "text": "hari",
+        "start": 58.846,
+        "end": 58.966,
+        "score": 0.96
+      },
+      {
+        "text": "hari",
+        "start": 59.007,
+        "end": 59.167,
+        "score": 0.989
+      },
+      {
+        "text": "stei",
+        "start": 59.227,
+        "end": 59.367,
+        "score": 0.548
+      },
+      {
+        "text": "ap",
+        "start": 59.487,
+        "end": 59.587,
+        "score": 0.618
+      },
+      {
+        "text": "malam",
+        "start": 59.627,
+        "end": 59.927,
+        "score": 0.997
+      },
+      {
+        "text": "untuk",
+        "start": 59.967,
+        "end": 60.107,
+        "score": 0.984
+      },
+      {
+        "text": "stadi",
+        "start": 60.147,
+        "end": 60.467,
+        "score": 0.995
+      },
+      {
+        "text": "dah",
+        "start": 61.067,
+        "end": 61.187,
+        "score": 0.774
+      },
+      {
+        "text": "habis",
+        "start": 61.227,
+        "end": 61.667,
+        "score": 0.97
+      },
+      {
+        "text": "jawab",
+        "start": 61.968,
+        "end": 62.128,
+        "score": 0.649
+      },
+      {
+        "text": "peperiksaan",
+        "start": 62.148,
+        "end": 62.708,
+        "score": 0.719
+      },
+      {
+        "text": "dan",
+        "start": 62.828,
+        "end": 62.948,
+        "score": 0.353
+      },
+      {
+        "text": "dah",
+        "start": 63.028,
+        "end": 63.148,
+        "score": 0.908
+      },
+      {
+        "text": "mula",
+        "start": 63.188,
+        "end": 63.348,
+        "score": 0.997
+      },
+      {
+        "text": "rasa",
+        "start": 63.408,
+        "end": 63.588,
+        "score": 0.994
+      },
+      {
+        "text": "lega",
+        "start": 63.648,
+        "end": 63.848,
+        "score": 0.98
+      },
+      {
+        "text": "tiba",
+        "start": 63.968,
+        "end": 64.088,
+        "score": 0.632
+      },
+      {
+        "text": "tiba",
+        "start": 64.108,
+        "end": 64.288,
+        "score": 0.978
+      },
+      {
+        "text": "kena",
+        "start": 64.328,
+        "end": 64.448,
+        "score": 0.943
+      },
+      {
+        "text": "ulang",
+        "start": 64.548,
+        "end": 64.849,
+        "score": 0.995
+      },
+      {
+        "text": "balik",
+        "start": 64.889,
+        "end": 65.149,
+        "score": 0.983
+      },
+      {
+        "text": "mende",
+        "start": 65.529,
+        "end": 65.689,
+        "score": 0.666
+      },
+      {
+        "text": "ni",
+        "start": 65.749,
+        "end": 65.809,
+        "score": 0.96
+      },
+      {
+        "text": "memang",
+        "start": 65.869,
+        "end": 66.169,
+        "score": 0.925
+      },
+      {
+        "text": "boleh",
+        "start": 66.209,
+        "end": 66.449,
+        "score": 0.998
+      },
+      {
+        "text": "menyebabkan",
+        "start": 66.489,
+        "end": 67.069,
+        "score": 0.9
+      },
+      {
+        "text": "tekanan",
+        "start": 67.249,
+        "end": 67.87,
+        "score": 0.997
+      },
+      {
+        "text": "kekecewaan",
+        "start": 68.21,
+        "end": 69.05,
+        "score": 0.979
+      }
+    ]
+  },
+  "E": {
+    "hyp": "filing engshes ataupun hilang motivasi kepada diri mereka mungkin mereka akan mula cakap dekat diri mereka kalau aku gagal yang seterusnya ni macam mana aku dah buat yang terbaik dah hari itu ataupun kenapa aku pula yang kena tanggung semua ni kita kena faham bahawa bukan semua pelajar mempunyai daya tahan emosi yang sama dan yang kedua of kos ibu bapa ibu bapa pun mungkin akan rasa risau tentang masa depan anak * rasa kecewa yang sangat mendalam rasa buntu dah tak tahu macam mana nak bantu lagi dah ada juga yang perlu menyusun semula jadual kerja transport kewangan untuk urusan ulang soalan jawab es pi em ni kadang kadang tak sedar tekanan ibu bapa juga sebenarnya menambahkan lagi tekanan pada anak anak jadi kita",
+    "score": 0.912,
+    "words": [
+      {
+        "text": "filing",
+        "start": 69.74,
+        "end": 70.02,
+        "score": 0.88
+      },
+      {
+        "text": "engshes",
+        "start": 70.08,
+        "end": 70.58,
+        "score": 0.516
+      },
+      {
+        "text": "ataupun",
+        "start": 70.76,
+        "end": 71.041,
+        "score": 0.966
+      },
+      {
+        "text": "hilang",
+        "start": 71.061,
+        "end": 71.301,
+        "score": 0.953
+      },
+      {
+        "text": "motivasi",
+        "start": 71.321,
+        "end": 71.761,
+        "score": 0.994
+      },
+      {
+        "text": "kepada",
+        "start": 71.821,
+        "end": 72.041,
+        "score": 0.998
+      },
+      {
+        "text": "diri",
+        "start": 72.061,
+        "end": 72.221,
+        "score": 0.842
+      },
+      {
+        "text": "mereka",
+        "start": 72.241,
+        "end": 72.541,
+        "score": 0.988
+      },
+      {
+        "text": "mungkin",
+        "start": 73.122,
+        "end": 73.382,
+        "score": 0.995
+      },
+      {
+        "text": "mereka",
+        "start": 73.402,
+        "end": 73.622,
+        "score": 0.996
+      },
+      {
+        "text": "akan",
+        "start": 73.762,
+        "end": 73.902,
+        "score": 0.986
+      },
+      {
+        "text": "mula",
+        "start": 73.942,
+        "end": 74.062,
+        "score": 0.996
+      },
+      {
+        "text": "cakap",
+        "start": 74.102,
+        "end": 74.402,
+        "score": 0.978
+      },
+      {
+        "text": "dekat",
+        "start": 74.522,
+        "end": 74.682,
+        "score": 0.883
+      },
+      {
+        "text": "diri",
+        "start": 74.702,
+        "end": 74.802,
+        "score": 0.842
+      },
+      {
+        "text": "mereka",
+        "start": 74.822,
+        "end": 75.002,
+        "score": 0.992
+      },
+      {
+        "text": "kalau",
+        "start": 75.063,
+        "end": 75.263,
+        "score": 0.995
+      },
+      {
+        "text": "aku",
+        "start": 75.323,
+        "end": 75.443,
+        "score": 0.999
+      },
+      {
+        "text": "gagal",
+        "start": 75.523,
+        "end": 75.983,
+        "score": 0.994
+      },
+      {
+        "text": "yang",
+        "start": 76.403,
+        "end": 76.523,
+        "score": 0.997
+      },
+      {
+        "text": "seterusnya",
+        "start": 76.543,
+        "end": 76.963,
+        "score": 0.722
+      },
+      {
+        "text": "ni",
+        "start": 77.023,
+        "end": 77.103,
+        "score": 0.865
+      },
+      {
+        "text": "macam",
+        "start": 77.144,
+        "end": 77.284,
+        "score": 0.783
+      },
+      {
+        "text": "mana",
+        "start": 77.304,
+        "end": 77.464,
+        "score": 0.959
+      },
+      {
+        "text": "aku",
+        "start": 77.564,
+        "end": 77.664,
+        "score": 0.997
+      },
+      {
+        "text": "dah",
+        "start": 77.704,
+        "end": 77.784,
+        "score": 0.824
+      },
+      {
+        "text": "buat",
+        "start": 77.804,
+        "end": 77.924,
+        "score": 0.763
+      },
+      {
+        "text": "yang",
+        "start": 77.944,
+        "end": 78.044,
+        "score": 0.961
+      },
+      {
+        "text": "terbaik",
+        "start": 78.044,
+        "end": 78.304,
+        "score": 0.969
+      },
+      {
+        "text": "dah",
+        "start": 78.324,
+        "end": 78.424,
+        "score": 0.982
+      },
+      {
+        "text": "hari",
+        "start": 78.444,
+        "end": 78.584,
+        "score": 0.983
+      },
+      {
+        "text": "itu",
+        "start": 78.604,
+        "end": 78.724,
+        "score": 0.669
+      },
+      {
+        "text": "ataupun",
+        "start": 79.325,
+        "end": 79.725,
+        "score": 0.996
+      },
+      {
+        "text": "kenapa",
+        "start": 80.325,
+        "end": 80.605,
+        "score": 0.993
+      },
+      {
+        "text": "aku",
+        "start": 80.645,
+        "end": 80.765,
+        "score": 0.991
+      },
+      {
+        "text": "pula",
+        "start": 80.825,
+        "end": 80.945,
+        "score": 0.833
+      },
+      {
+        "text": "yang",
+        "start": 81.005,
+        "end": 81.085,
+        "score": 0.98
+      },
+      {
+        "text": "kena",
+        "start": 81.085,
+        "end": 81.205,
+        "score": 0.908
+      },
+      {
+        "text": "tanggung",
+        "start": 81.245,
+        "end": 81.566,
+        "score": 0.966
+      },
+      {
+        "text": "semua",
+        "start": 81.586,
+        "end": 81.786,
+        "score": 0.988
+      },
+      {
+        "text": "ni",
+        "start": 81.826,
+        "end": 81.886,
+        "score": 0.786
+      },
+      {
+        "text": "kita",
+        "start": 82.346,
+        "end": 82.466,
+        "score": 0.987
+      },
+      {
+        "text": "kena",
+        "start": 82.486,
+        "end": 82.586,
+        "score": 0.919
+      },
+      {
+        "text": "faham",
+        "start": 82.626,
+        "end": 82.906,
+        "score": 0.986
+      },
+      {
+        "text": "bahawa",
+        "start": 83.146,
+        "end": 83.486,
+        "score": 0.967
+      },
+      {
+        "text": "bukan",
+        "start": 84.147,
+        "end": 84.487,
+        "score": 0.998
+      },
+      {
+        "text": "semua",
+        "start": 84.567,
+        "end": 84.767,
+        "score": 0.996
+      },
+      {
+        "text": "pelajar",
+        "start": 84.807,
+        "end": 85.187,
+        "score": 0.958
+      },
+      {
+        "text": "mempunyai",
+        "start": 85.227,
+        "end": 85.668,
+        "score": 0.938
+      },
+      {
+        "text": "daya",
+        "start": 85.788,
+        "end": 86.028,
+        "score": 0.983
+      },
+      {
+        "text": "tahan",
+        "start": 86.108,
+        "end": 86.308,
+        "score": 0.981
+      },
+      {
+        "text": "emosi",
+        "start": 86.388,
+        "end": 86.668,
+        "score": 0.992
+      },
+      {
+        "text": "yang",
+        "start": 86.728,
+        "end": 86.848,
+        "score": 0.954
+      },
+      {
+        "text": "sama",
+        "start": 86.868,
+        "end": 87.088,
+        "score": 0.999
+      },
+      {
+        "text": "dan",
+        "start": 87.728,
+        "end": 87.849,
+        "score": 0.647
+      },
+      {
+        "text": "yang",
+        "start": 87.869,
+        "end": 87.989,
+        "score": 0.966
+      },
+      {
+        "text": "kedua",
+        "start": 88.009,
+        "end": 88.249,
+        "score": 0.986
+      },
+      {
+        "text": "of",
+        "start": 88.349,
+        "end": 88.429,
+        "score": 0.76
+      },
+      {
+        "text": "kos",
+        "start": 88.509,
+        "end": 88.729,
+        "score": 0.785
+      },
+      {
+        "text": "ibu",
+        "start": 88.829,
+        "end": 88.949,
+        "score": 0.896
+      },
+      {
+        "text": "bapa",
+        "start": 88.989,
+        "end": 89.249,
+        "score": 0.92
+      },
+      {
+        "text": "ibu",
+        "start": 89.449,
+        "end": 89.569,
+        "score": 0.733
+      },
+      {
+        "text": "bapa",
+        "start": 89.609,
+        "end": 89.91,
+        "score": 0.969
+      },
+      {
+        "text": "pun",
+        "start": 90.03,
+        "end": 90.21,
+        "score": 0.989
+      },
+      {
+        "text": "mungkin",
+        "start": 90.35,
+        "end": 90.61,
+        "score": 0.958
+      },
+      {
+        "text": "akan",
+        "start": 90.61,
+        "end": 90.75,
+        "score": 0.906
+      },
+      {
+        "text": "rasa",
+        "start": 90.77,
+        "end": 90.95,
+        "score": 0.938
+      },
+      {
+        "text": "risau",
+        "start": 90.99,
+        "end": 91.41,
+        "score": 0.881
+      },
+      {
+        "text": "tentang",
+        "start": 91.47,
+        "end": 91.77,
+        "score": 0.985
+      },
+      {
+        "text": "masa",
+        "start": 91.79,
+        "end": 91.93,
+        "score": 0.79
+      },
+      {
+        "text": "depan",
+        "start": 91.97,
+        "end": 92.171,
+        "score": 0.832
+      },
+      {
+        "text": "anak",
+        "start": 92.251,
+        "end": 92.591,
+        "score": 0.997
+      },
+      {
+        "text": "*",
+        "start": 92.591,
+        "end": 93.131,
+        "score": 1.0
+      },
+      {
+        "text": "rasa",
+        "start": 93.131,
+        "end": 93.351,
+        "score": 0.996
+      },
+      {
+        "text": "kecewa",
+        "start": 93.451,
+        "end": 93.911,
+        "score": 0.992
+      },
+      {
+        "text": "yang",
+        "start": 94.071,
+        "end": 94.212,
+        "score": 0.998
+      },
+      {
+        "text": "sangat",
+        "start": 94.252,
+        "end": 94.532,
+        "score": 0.978
+      },
+      {
+        "text": "mendalam",
+        "start": 94.572,
+        "end": 95.132,
+        "score": 0.996
+      },
+      {
+        "text": "rasa",
+        "start": 95.272,
+        "end": 95.452,
+        "score": 0.997
+      },
+      {
+        "text": "buntu",
+        "start": 95.532,
+        "end": 95.932,
+        "score": 0.994
+      },
+      {
+        "text": "dah",
+        "start": 96.012,
+        "end": 96.132,
+        "score": 0.978
+      },
+      {
+        "text": "tak",
+        "start": 96.172,
+        "end": 96.313,
+        "score": 0.967
+      },
+      {
+        "text": "tahu",
+        "start": 96.373,
+        "end": 96.633,
+        "score": 0.997
+      },
+      {
+        "text": "macam",
+        "start": 96.713,
+        "end": 96.853,
+        "score": 0.59
+      },
+      {
+        "text": "mana",
+        "start": 96.873,
+        "end": 96.993,
+        "score": 0.988
+      },
+      {
+        "text": "nak",
+        "start": 97.033,
+        "end": 97.133,
+        "score": 0.829
+      },
+      {
+        "text": "bantu",
+        "start": 97.213,
+        "end": 97.493,
+        "score": 0.998
+      },
+      {
+        "text": "lagi",
+        "start": 97.553,
+        "end": 97.733,
+        "score": 0.997
+      },
+      {
+        "text": "dah",
+        "start": 97.773,
+        "end": 97.953,
+        "score": 0.989
+      },
+      {
+        "text": "ada",
+        "start": 98.714,
+        "end": 98.874,
+        "score": 0.999
+      },
+      {
+        "text": "juga",
+        "start": 98.934,
+        "end": 99.174,
+        "score": 0.999
+      },
+      {
+        "text": "yang",
+        "start": 99.454,
+        "end": 99.634,
+        "score": 0.975
+      },
+      {
+        "text": "perlu",
+        "start": 99.694,
+        "end": 99.994,
+        "score": 0.997
+      },
+      {
+        "text": "menyusun",
+        "start": 100.054,
+        "end": 100.494,
+        "score": 0.972
+      },
+      {
+        "text": "semula",
+        "start": 100.555,
+        "end": 100.855,
+        "score": 0.997
+      },
+      {
+        "text": "jadual",
+        "start": 101.155,
+        "end": 101.415,
+        "score": 0.677
+      },
+      {
+        "text": "kerja",
+        "start": 101.455,
+        "end": 101.695,
+        "score": 0.779
+      },
+      {
+        "text": "transport",
+        "start": 102.475,
+        "end": 103.056,
+        "score": 0.955
+      },
+      {
+        "text": "kewangan",
+        "start": 103.136,
+        "end": 103.696,
+        "score": 0.995
+      },
+      {
+        "text": "untuk",
+        "start": 103.816,
+        "end": 104.016,
+        "score": 0.998
+      },
+      {
+        "text": "urusan",
+        "start": 104.056,
+        "end": 104.436,
+        "score": 0.996
+      },
+      {
+        "text": "ulang",
+        "start": 104.997,
+        "end": 105.297,
+        "score": 0.948
+      },
+      {
+        "text": "soalan",
+        "start": 105.417,
+        "end": 105.737,
+        "score": 0.891
+      },
+      {
+        "text": "jawab",
+        "start": 105.757,
+        "end": 105.977,
+        "score": 0.977
+      },
+      {
+        "text": "es",
+        "start": 106.117,
+        "end": 106.197,
+        "score": 0.505
+      },
+      {
+        "text": "pi",
+        "start": 106.237,
+        "end": 106.317,
+        "score": 0.504
+      },
+      {
+        "text": "em",
+        "start": 106.377,
+        "end": 106.457,
+        "score": 0.487
+      },
+      {
+        "text": "ni",
+        "start": 106.497,
+        "end": 106.577,
+        "score": 0.618
+      },
+      {
+        "text": "kadang",
+        "start": 107.038,
+        "end": 107.198,
+        "score": 0.309
+      },
+      {
+        "text": "kadang",
+        "start": 107.198,
+        "end": 107.438,
+        "score": 0.915
+      },
+      {
+        "text": "tak",
+        "start": 107.598,
+        "end": 107.718,
+        "score": 0.953
+      },
+      {
+        "text": "sedar",
+        "start": 107.738,
+        "end": 108.058,
+        "score": 0.726
+      },
+      {
+        "text": "tekanan",
+        "start": 108.198,
+        "end": 108.498,
+        "score": 0.824
+      },
+      {
+        "text": "ibu",
+        "start": 108.538,
+        "end": 108.618,
+        "score": 0.904
+      },
+      {
+        "text": "bapa",
+        "start": 108.678,
+        "end": 108.958,
+        "score": 0.996
+      },
+      {
+        "text": "juga",
+        "start": 109.039,
+        "end": 109.199,
+        "score": 0.997
+      },
+      {
+        "text": "sebenarnya",
+        "start": 109.319,
+        "end": 109.619,
+        "score": 0.732
+      },
+      {
+        "text": "menambahkan",
+        "start": 109.719,
+        "end": 110.379,
+        "score": 0.995
+      },
+      {
+        "text": "lagi",
+        "start": 110.419,
+        "end": 110.579,
+        "score": 0.999
+      },
+      {
+        "text": "tekanan",
+        "start": 110.619,
+        "end": 110.899,
+        "score": 0.947
+      },
+      {
+        "text": "pada",
+        "start": 110.919,
+        "end": 111.059,
+        "score": 0.988
+      },
+      {
+        "text": "anak",
+        "start": 111.099,
+        "end": 111.22,
+        "score": 0.928
+      },
+      {
+        "text": "anak",
+        "start": 111.24,
+        "end": 111.44,
+        "score": 0.94
+      },
+      {
+        "text": "jadi",
+        "start": 111.82,
+        "end": 112.04,
+        "score": 0.999
+      },
+      {
+        "text": "kita",
+        "start": 112.1,
+        "end": 112.22,
+        "score": 0.0
+      }
+    ]
+  },
+  "F": {
+    "hyp": "kena elakkan daripada terlalu mendesak atau membandingkan anak kita dengan orang lain",
+    "score": 0.92,
+    "words": [
+      {
+        "text": "kena",
+        "start": 112.94,
+        "end": 113.222,
+        "score": 0.871
+      },
+      {
+        "text": "elakkan",
+        "start": 113.302,
+        "end": 113.724,
+        "score": 0.965
+      },
+      {
+        "text": "daripada",
+        "start": 113.744,
+        "end": 113.966,
+        "score": 0.583
+      },
+      {
+        "text": "terlalu",
+        "start": 114.006,
+        "end": 114.307,
+        "score": 0.985
+      },
+      {
+        "text": "mendesak",
+        "start": 114.348,
+        "end": 114.75,
+        "score": 0.917
+      },
+      {
+        "text": "atau",
+        "start": 114.79,
+        "end": 114.971,
+        "score": 0.964
+      },
+      {
+        "text": "membandingkan",
+        "start": 115.011,
+        "end": 115.554,
+        "score": 0.995
+      },
+      {
+        "text": "anak",
+        "start": 115.614,
+        "end": 115.795,
+        "score": 1.0
+      },
+      {
+        "text": "kita",
+        "start": 115.836,
+        "end": 115.996,
+        "score": 0.994
+      },
+      {
+        "text": "dengan",
+        "start": 116.037,
+        "end": 116.198,
+        "score": 0.91
+      },
+      {
+        "text": "orang",
+        "start": 116.218,
+        "end": 116.379,
+        "score": 0.947
+      },
+      {
+        "text": "lain",
+        "start": 116.399,
+        "end": 116.6,
+        "score": 0.997
+      }
+    ]
+  },
+  "G": {
+    "hyp": "yang ketiga of kos cikgu pun akan terkesan juga mereka perlu membantu pelajar membuat persediaan balik semula buat kelas tambahan urus emosi pelajar berhadapan dengan pelbagai persoalan yang ibu ayah tanya nanti dan dalam masa yang sama cikgu sendiri pun mungkin akan mengalami tekanan keletihan atau kecewaan serten keis boleh sampai tahap bernaut jangan lupa cikgu pun manusia juga jadi apa yang kita boleh buat ibu bapa jadilah tempat anak untuk bercerita bukan tempat mereka rasa semakin tertekan dan cikgu kita bagi sokongan ruang kepada pelajar dan kepada calon yang terlibat saya nak ingatkan anda satu perkara keputusan peperiksaan itu memang sangat sangat penting tapi ia bukanlah ukuran keseluruhan velyu diri anda ataupun masa depan anda kalau anda rasa kecewa penat marah itu perasaan normal let it bi perasaan anda sebenarnya valid tapi jangan hadapinya seorang diri jangan hadap ini elon cakaplah dengan orang yang anda percaya",
+    "score": 0.893,
+    "words": [
+      {
+        "text": "yang",
+        "start": 117.76,
+        "end": 117.9,
+        "score": 0.98
+      },
+      {
+        "text": "ketiga",
+        "start": 117.92,
+        "end": 118.24,
+        "score": 0.993
+      },
+      {
+        "text": "of",
+        "start": 118.46,
+        "end": 118.62,
+        "score": 0.915
+      },
+      {
+        "text": "kos",
+        "start": 118.8,
+        "end": 119.0,
+        "score": 0.966
+      },
+      {
+        "text": "cikgu",
+        "start": 119.16,
+        "end": 119.48,
+        "score": 0.739
+      },
+      {
+        "text": "pun",
+        "start": 119.58,
+        "end": 119.7,
+        "score": 0.967
+      },
+      {
+        "text": "akan",
+        "start": 119.76,
+        "end": 119.92,
+        "score": 0.99
+      },
+      {
+        "text": "terkesan",
+        "start": 119.96,
+        "end": 120.3,
+        "score": 0.898
+      },
+      {
+        "text": "juga",
+        "start": 120.32,
+        "end": 120.481,
+        "score": 0.982
+      },
+      {
+        "text": "mereka",
+        "start": 121.221,
+        "end": 121.661,
+        "score": 0.993
+      },
+      {
+        "text": "perlu",
+        "start": 121.861,
+        "end": 122.081,
+        "score": 0.996
+      },
+      {
+        "text": "membantu",
+        "start": 122.121,
+        "end": 122.401,
+        "score": 0.784
+      },
+      {
+        "text": "pelajar",
+        "start": 122.441,
+        "end": 122.861,
+        "score": 0.982
+      },
+      {
+        "text": "membuat",
+        "start": 123.201,
+        "end": 123.481,
+        "score": 0.952
+      },
+      {
+        "text": "persediaan",
+        "start": 123.541,
+        "end": 124.041,
+        "score": 0.919
+      },
+      {
+        "text": "balik",
+        "start": 124.101,
+        "end": 124.441,
+        "score": 0.994
+      },
+      {
+        "text": "semula",
+        "start": 124.501,
+        "end": 124.781,
+        "score": 0.997
+      },
+      {
+        "text": "buat",
+        "start": 124.901,
+        "end": 125.021,
+        "score": 0.754
+      },
+      {
+        "text": "kelas",
+        "start": 125.061,
+        "end": 125.221,
+        "score": 0.926
+      },
+      {
+        "text": "tambahan",
+        "start": 125.261,
+        "end": 125.821,
+        "score": 0.992
+      },
+      {
+        "text": "urus",
+        "start": 126.482,
+        "end": 126.662,
+        "score": 0.988
+      },
+      {
+        "text": "emosi",
+        "start": 126.742,
+        "end": 127.002,
+        "score": 0.995
+      },
+      {
+        "text": "pelajar",
+        "start": 127.062,
+        "end": 127.502,
+        "score": 0.96
+      },
+      {
+        "text": "berhadapan",
+        "start": 127.902,
+        "end": 128.422,
+        "score": 0.95
+      },
+      {
+        "text": "dengan",
+        "start": 128.422,
+        "end": 128.622,
+        "score": 0.725
+      },
+      {
+        "text": "pelbagai",
+        "start": 128.762,
+        "end": 129.362,
+        "score": 0.757
+      },
+      {
+        "text": "persoalan",
+        "start": 129.402,
+        "end": 129.862,
+        "score": 0.932
+      },
+      {
+        "text": "yang",
+        "start": 130.122,
+        "end": 130.342,
+        "score": 0.653
+      },
+      {
+        "text": "ibu",
+        "start": 130.422,
+        "end": 130.562,
+        "score": 0.757
+      },
+      {
+        "text": "ayah",
+        "start": 131.002,
+        "end": 131.302,
+        "score": 0.918
+      },
+      {
+        "text": "tanya",
+        "start": 131.322,
+        "end": 131.582,
+        "score": 0.92
+      },
+      {
+        "text": "nanti",
+        "start": 131.763,
+        "end": 131.983,
+        "score": 0.97
+      },
+      {
+        "text": "dan",
+        "start": 132.763,
+        "end": 132.903,
+        "score": 0.998
+      },
+      {
+        "text": "dalam",
+        "start": 132.983,
+        "end": 133.163,
+        "score": 0.997
+      },
+      {
+        "text": "masa",
+        "start": 133.203,
+        "end": 133.343,
+        "score": 0.89
+      },
+      {
+        "text": "yang",
+        "start": 133.363,
+        "end": 133.463,
+        "score": 0.862
+      },
+      {
+        "text": "sama",
+        "start": 133.463,
+        "end": 133.743,
+        "score": 0.947
+      },
+      {
+        "text": "cikgu",
+        "start": 133.923,
+        "end": 134.263,
+        "score": 0.76
+      },
+      {
+        "text": "sendiri",
+        "start": 134.343,
+        "end": 134.683,
+        "score": 0.99
+      },
+      {
+        "text": "pun",
+        "start": 134.803,
+        "end": 134.963,
+        "score": 0.997
+      },
+      {
+        "text": "mungkin",
+        "start": 135.023,
+        "end": 135.323,
+        "score": 0.975
+      },
+      {
+        "text": "akan",
+        "start": 135.343,
+        "end": 135.463,
+        "score": 0.993
+      },
+      {
+        "text": "mengalami",
+        "start": 135.483,
+        "end": 135.783,
+        "score": 0.954
+      },
+      {
+        "text": "tekanan",
+        "start": 135.863,
+        "end": 136.343,
+        "score": 0.97
+      },
+      {
+        "text": "keletihan",
+        "start": 136.443,
+        "end": 136.963,
+        "score": 0.972
+      },
+      {
+        "text": "atau",
+        "start": 137.023,
+        "end": 137.163,
+        "score": 0.312
+      },
+      {
+        "text": "kecewaan",
+        "start": 137.243,
+        "end": 137.744,
+        "score": 0.968
+      },
+      {
+        "text": "serten",
+        "start": 138.064,
+        "end": 138.384,
+        "score": 0.819
+      },
+      {
+        "text": "keis",
+        "start": 138.504,
+        "end": 138.704,
+        "score": 0.667
+      },
+      {
+        "text": "boleh",
+        "start": 138.744,
+        "end": 138.884,
+        "score": 0.182
+      },
+      {
+        "text": "sampai",
+        "start": 138.884,
+        "end": 139.104,
+        "score": 0.945
+      },
+      {
+        "text": "tahap",
+        "start": 139.144,
+        "end": 139.344,
+        "score": 0.881
+      },
+      {
+        "text": "bernaut",
+        "start": 139.364,
+        "end": 139.724,
+        "score": 0.682
+      },
+      {
+        "text": "jangan",
+        "start": 140.024,
+        "end": 140.424,
+        "score": 0.69
+      },
+      {
+        "text": "lupa",
+        "start": 140.524,
+        "end": 140.744,
+        "score": 0.935
+      },
+      {
+        "text": "cikgu",
+        "start": 140.844,
+        "end": 141.144,
+        "score": 0.747
+      },
+      {
+        "text": "pun",
+        "start": 141.264,
+        "end": 141.384,
+        "score": 0.973
+      },
+      {
+        "text": "manusia",
+        "start": 141.424,
+        "end": 141.724,
+        "score": 0.971
+      },
+      {
+        "text": "juga",
+        "start": 141.744,
+        "end": 141.904,
+        "score": 0.998
+      },
+      {
+        "text": "jadi",
+        "start": 142.124,
+        "end": 142.284,
+        "score": 0.998
+      },
+      {
+        "text": "apa",
+        "start": 142.404,
+        "end": 142.604,
+        "score": 0.998
+      },
+      {
+        "text": "yang",
+        "start": 142.624,
+        "end": 142.744,
+        "score": 0.886
+      },
+      {
+        "text": "kita",
+        "start": 142.744,
+        "end": 142.884,
+        "score": 0.998
+      },
+      {
+        "text": "boleh",
+        "start": 142.924,
+        "end": 143.065,
+        "score": 0.566
+      },
+      {
+        "text": "buat",
+        "start": 143.085,
+        "end": 143.305,
+        "score": 0.994
+      },
+      {
+        "text": "ibu",
+        "start": 143.465,
+        "end": 143.565,
+        "score": 0.741
+      },
+      {
+        "text": "bapa",
+        "start": 143.625,
+        "end": 143.865,
+        "score": 0.972
+      },
+      {
+        "text": "jadilah",
+        "start": 143.985,
+        "end": 144.325,
+        "score": 0.994
+      },
+      {
+        "text": "tempat",
+        "start": 144.385,
+        "end": 144.685,
+        "score": 0.996
+      },
+      {
+        "text": "anak",
+        "start": 144.785,
+        "end": 145.065,
+        "score": 0.991
+      },
+      {
+        "text": "untuk",
+        "start": 146.165,
+        "end": 146.385,
+        "score": 0.992
+      },
+      {
+        "text": "bercerita",
+        "start": 146.405,
+        "end": 146.825,
+        "score": 0.924
+      },
+      {
+        "text": "bukan",
+        "start": 147.285,
+        "end": 147.525,
+        "score": 0.998
+      },
+      {
+        "text": "tempat",
+        "start": 147.565,
+        "end": 147.825,
+        "score": 0.997
+      },
+      {
+        "text": "mereka",
+        "start": 147.845,
+        "end": 148.105,
+        "score": 0.997
+      },
+      {
+        "text": "rasa",
+        "start": 148.165,
+        "end": 148.385,
+        "score": 0.998
+      },
+      {
+        "text": "semakin",
+        "start": 148.465,
+        "end": 148.786,
+        "score": 0.99
+      },
+      {
+        "text": "tertekan",
+        "start": 148.826,
+        "end": 149.186,
+        "score": 0.905
+      },
+      {
+        "text": "dan",
+        "start": 149.226,
+        "end": 149.326,
+        "score": 0.991
+      },
+      {
+        "text": "cikgu",
+        "start": 149.366,
+        "end": 149.686,
+        "score": 0.755
+      },
+      {
+        "text": "kita",
+        "start": 150.186,
+        "end": 150.366,
+        "score": 0.999
+      },
+      {
+        "text": "bagi",
+        "start": 150.406,
+        "end": 150.606,
+        "score": 0.999
+      },
+      {
+        "text": "sokongan",
+        "start": 150.646,
+        "end": 151.026,
+        "score": 0.969
+      },
+      {
+        "text": "ruang",
+        "start": 151.126,
+        "end": 151.366,
+        "score": 0.998
+      },
+      {
+        "text": "kepada",
+        "start": 151.406,
+        "end": 151.606,
+        "score": 0.998
+      },
+      {
+        "text": "pelajar",
+        "start": 151.646,
+        "end": 151.966,
+        "score": 0.957
+      },
+      {
+        "text": "dan",
+        "start": 152.026,
+        "end": 152.126,
+        "score": 0.998
+      },
+      {
+        "text": "kepada",
+        "start": 152.166,
+        "end": 152.386,
+        "score": 0.999
+      },
+      {
+        "text": "calon",
+        "start": 152.426,
+        "end": 152.806,
+        "score": 0.932
+      },
+      {
+        "text": "yang",
+        "start": 152.866,
+        "end": 152.986,
+        "score": 0.936
+      },
+      {
+        "text": "terlibat",
+        "start": 153.006,
+        "end": 153.386,
+        "score": 0.991
+      },
+      {
+        "text": "saya",
+        "start": 153.426,
+        "end": 153.546,
+        "score": 0.389
+      },
+      {
+        "text": "nak",
+        "start": 153.546,
+        "end": 153.626,
+        "score": 0.615
+      },
+      {
+        "text": "ingatkan",
+        "start": 153.646,
+        "end": 153.946,
+        "score": 0.533
+      },
+      {
+        "text": "anda",
+        "start": 154.307,
+        "end": 154.467,
+        "score": 0.994
+      },
+      {
+        "text": "satu",
+        "start": 154.547,
+        "end": 154.727,
+        "score": 0.995
+      },
+      {
+        "text": "perkara",
+        "start": 154.747,
+        "end": 155.027,
+        "score": 0.961
+      },
+      {
+        "text": "keputusan",
+        "start": 155.127,
+        "end": 155.427,
+        "score": 0.696
+      },
+      {
+        "text": "peperiksaan",
+        "start": 155.427,
+        "end": 155.847,
+        "score": 0.521
+      },
+      {
+        "text": "itu",
+        "start": 155.867,
+        "end": 155.947,
+        "score": 0.664
+      },
+      {
+        "text": "memang",
+        "start": 156.007,
+        "end": 156.407,
+        "score": 0.948
+      },
+      {
+        "text": "sangat",
+        "start": 156.427,
+        "end": 156.607,
+        "score": 0.933
+      },
+      {
+        "text": "sangat",
+        "start": 156.607,
+        "end": 156.767,
+        "score": 0.524
+      },
+      {
+        "text": "penting",
+        "start": 156.787,
+        "end": 157.107,
+        "score": 0.977
+      },
+      {
+        "text": "tapi",
+        "start": 157.447,
+        "end": 157.707,
+        "score": 0.999
+      },
+      {
+        "text": "ia",
+        "start": 157.827,
+        "end": 157.967,
+        "score": 0.995
+      },
+      {
+        "text": "bukanlah",
+        "start": 158.047,
+        "end": 158.327,
+        "score": 0.997
+      },
+      {
+        "text": "ukuran",
+        "start": 158.407,
+        "end": 158.967,
+        "score": 0.993
+      },
+      {
+        "text": "keseluruhan",
+        "start": 159.687,
+        "end": 160.408,
+        "score": 0.967
+      },
+      {
+        "text": "velyu",
+        "start": 160.548,
+        "end": 160.888,
+        "score": 0.749
+      },
+      {
+        "text": "diri",
+        "start": 160.948,
+        "end": 161.108,
+        "score": 0.99
+      },
+      {
+        "text": "anda",
+        "start": 161.168,
+        "end": 161.328,
+        "score": 0.993
+      },
+      {
+        "text": "ataupun",
+        "start": 161.388,
+        "end": 161.688,
+        "score": 0.536
+      },
+      {
+        "text": "masa",
+        "start": 161.708,
+        "end": 161.888,
+        "score": 0.84
+      },
+      {
+        "text": "depan",
+        "start": 161.928,
+        "end": 162.148,
+        "score": 0.982
+      },
+      {
+        "text": "anda",
+        "start": 162.208,
+        "end": 162.388,
+        "score": 0.997
+      },
+      {
+        "text": "kalau",
+        "start": 162.928,
+        "end": 163.068,
+        "score": 0.682
+      },
+      {
+        "text": "anda",
+        "start": 163.108,
+        "end": 163.228,
+        "score": 0.859
+      },
+      {
+        "text": "rasa",
+        "start": 163.248,
+        "end": 163.428,
+        "score": 0.954
+      },
+      {
+        "text": "kecewa",
+        "start": 163.488,
+        "end": 163.888,
+        "score": 0.994
+      },
+      {
+        "text": "penat",
+        "start": 164.188,
+        "end": 164.608,
+        "score": 0.98
+      },
+      {
+        "text": "marah",
+        "start": 164.668,
+        "end": 164.988,
+        "score": 0.997
+      },
+      {
+        "text": "itu",
+        "start": 165.068,
+        "end": 165.248,
+        "score": 0.997
+      },
+      {
+        "text": "perasaan",
+        "start": 165.288,
+        "end": 165.609,
+        "score": 0.933
+      },
+      {
+        "text": "normal",
+        "start": 165.989,
+        "end": 166.349,
+        "score": 0.941
+      },
+      {
+        "text": "let",
+        "start": 166.469,
+        "end": 166.609,
+        "score": 0.565
+      },
+      {
+        "text": "it",
+        "start": 166.649,
+        "end": 166.709,
+        "score": 0.742
+      },
+      {
+        "text": "bi",
+        "start": 166.789,
+        "end": 166.869,
+        "score": 0.924
+      },
+      {
+        "text": "perasaan",
+        "start": 166.969,
+        "end": 167.289,
+        "score": 0.951
+      },
+      {
+        "text": "anda",
+        "start": 167.329,
+        "end": 167.469,
+        "score": 0.977
+      },
+      {
+        "text": "sebenarnya",
+        "start": 167.529,
+        "end": 167.769,
+        "score": 0.696
+      },
+      {
+        "text": "valid",
+        "start": 167.829,
+        "end": 168.149,
+        "score": 0.556
+      },
+      {
+        "text": "tapi",
+        "start": 168.809,
+        "end": 169.029,
+        "score": 0.997
+      },
+      {
+        "text": "jangan",
+        "start": 169.109,
+        "end": 169.289,
+        "score": 0.949
+      },
+      {
+        "text": "hadapinya",
+        "start": 169.309,
+        "end": 169.649,
+        "score": 0.963
+      },
+      {
+        "text": "seorang",
+        "start": 169.689,
+        "end": 169.969,
+        "score": 0.913
+      },
+      {
+        "text": "diri",
+        "start": 169.989,
+        "end": 170.169,
+        "score": 0.969
+      },
+      {
+        "text": "jangan",
+        "start": 170.629,
+        "end": 170.829,
+        "score": 0.94
+      },
+      {
+        "text": "hadap",
+        "start": 170.829,
+        "end": 170.989,
+        "score": 0.998
+      },
+      {
+        "text": "ini",
+        "start": 170.989,
+        "end": 171.109,
+        "score": 0.541
+      },
+      {
+        "text": "elon",
+        "start": 171.15,
+        "end": 171.41,
+        "score": 0.868
+      },
+      {
+        "text": "cakaplah",
+        "start": 171.83,
+        "end": 172.31,
+        "score": 0.986
+      },
+      {
+        "text": "dengan",
+        "start": 172.37,
+        "end": 172.65,
+        "score": 0.998
+      },
+      {
+        "text": "orang",
+        "start": 172.79,
+        "end": 173.11,
+        "score": 0.996
+      },
+      {
+        "text": "yang",
+        "start": 173.15,
+        "end": 173.27,
+        "score": 0.943
+      },
+      {
+        "text": "anda",
+        "start": 173.29,
+        "end": 173.41,
+        "score": 0.923
+      },
+      {
+        "text": "percaya",
+        "start": 173.45,
+        "end": 173.77,
+        "score": 0.954
+      }
+    ]
+  },
+  "H": {
+    "hyp": "apa apa pun teik ker",
+    "score": 0.614,
+    "words": [
+      {
+        "text": "apa",
+        "start": 176.441,
+        "end": 176.563,
+        "score": 0.916
+      },
+      {
+        "text": "apa",
+        "start": 176.624,
+        "end": 176.705,
+        "score": 0.309
+      },
+      {
+        "text": "pun",
+        "start": 176.766,
+        "end": 176.969,
+        "score": 0.906
+      },
+      {
+        "text": "teik",
+        "start": 177.213,
+        "end": 177.355,
+        "score": 0.417
+      },
+      {
+        "text": "ker",
+        "start": 177.416,
+        "end": 177.578,
+        "score": 0.59
+      }
+    ]
+  }
+}
