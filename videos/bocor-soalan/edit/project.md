@@ -57,3 +57,8 @@ left-panel shots), thesis "MENTAL" highlight visible before stinger 01, end card
 
 **Outstanding / ideas:** user to switch on TikTok's "AI-generated" label (B-roll is AI); user review of pacing, caption
 wording and music level (cannot be judged by ear here); a licensed TikTok sound can replace the bed if preferred.
+
+## Session 2 — cover + caption
+- `thumb/make_thumb.py` → `thumb/cover.png` / `cover.jpg` (1080×1920; title, question strip and face all inside the
+  centre 3:4 that the profile grid shows). Speaker still from the cut at 139.2 s, hall B-roll as panel texture.
+- TikTok description drafted in chat (short, 7 hashtags).
