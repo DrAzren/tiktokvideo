@@ -37,6 +37,8 @@ scripts/setup.sh          # ffmpeg, .venv with video-use deps, hyperframes CLI c
   export HYPERFRAMES_BROWSER_PATH=/opt/pw-browsers/chromium_headless_shell-1194/chrome-linux/headless_shell  # cloud container
   export PUPPETEER_EXECUTABLE_PATH=~/bin/headless_shell_nosandbox   # root needs --no-sandbox
   ```
+  The headless-shell build number changes between containers: `ls /opt/pw-browsers` and use what is there
+  (e.g. `chromium_headless_shell-1243/chrome-headless-shell-linux64/chrome-headless-shell`).
 - `ELEVENLABS_API_KEY` in `.env` (repo root) enables Scribe transcription. If it's
   missing, ask the user once for it; if they decline, use the Whisper fallback below.
   Never echo or commit the key.
@@ -111,6 +113,9 @@ if the user hasn't given a brand.
   ~0.6s by 2 min). render_edl.py joins A/V in one concat filter, supports per-range `"zoom"`
   punch-ins (alternate 1.0/1.08 around `"zoom_focus"` to disguise jump cuts), writes a dense GOP.
 - **Always** run `tools/check_sync.py edit/edl.json edit/cut.mp4` (fails if any range lags >25ms).
+- **Face in shadow (lamp behind / above):** relight before cutting and point the EDL `sources` at the result —
+  `videos/bocor-soalan/edit/relight.py` (face track + skin mask, lifts only the low-frequency skin illumination
+  above the eye line; ~45 min CPU for 3 min of 1080×1920). Show the user a before/after still first.
 - Self-eval with `timeline_view.py` on `cut.mp4` at every cut boundary (max 3 passes), per video-use step 7.
 
 ### 4. Motion graphics (talking-head-recut, optionally motion-graphics)
@@ -128,6 +133,14 @@ if the user hasn't given a brand.
   `videos/ward-psikiatri/graphics/inserts.py`. Animate an inner wrapper, never the `.clip` element
   itself (lint `gsap_animates_clip_element`: the framework owns clip visibility). Drop card pages
   that an insert repeats.
+- **Captions that change sides + camera moves, all in one composition** (no embedded-captions pass needed when
+  nothing sits behind the subject): `videos/bocor-soalan/graphics/build.py`. A shot list drives everything:
+  speaker layouts `L`/`R` slide the head aside and bring in an ink panel carrying big kinetic captions, `B`/`P`
+  put them at the bottom; stingers, sweeps, B-roll and MG scenes are the other shot kinds. A close-up face fills
+  ~50% of a vertical frame, so side text straight on the wall ends up ~50 px — use the panel. `captions.py` maps
+  the display script 1:1 onto `cut_words.json` (asserts when the cut changes). SFX for every transition are
+  collected while building and synthesized by `graphics/sfx.py`; `assemble.sh` mixes voice + SFX + music.
+- `hyperframes render --start N` without `--end` fails validation (v0.10.10); pass both.
 - **AI B-roll without a video-model key:** Canva `generate-image` (9:16) returns only a thumbnail. For full
   resolution, `create-design` → `read-design open_transaction` → `edit-design` `add_page` 1080×1920 +
   `insert_fill` per image → commit → `export-design` png 1080×1920. Animate stills with a cubic Ken Burns,
@@ -146,6 +159,9 @@ if the user hasn't given a brand.
   ~35 credits a clip. Preflight with `get_cost`. More than 5 parallel jobs comes back "out of credits"
   even with credits left: submit in batches of 5. Don't route around a blocked download through the
   Higgsfield sandbox; that is a policy bypass.
+  `magi_2` (the user's "Maggie 2"): 1080p only, 2.5 credits/s without audio (5 s = 12.5), 25 fps — transcode with
+  `setpts=PTS*1.08,fps=30` so a 5.2 s clip covers shots up to 5.6 s. A job can sit `in_progress` for 30+ min
+  while its batch-mates finish in 5; keep polling, don't resubmit (it bills again).
 - Voice polish: `tools/enhance_speech.py` (ffmpeg only). There is no neural de-reverb here, so for an
   echoey room ask the user to run Adobe Podcast on the audio and hand it back.
 
