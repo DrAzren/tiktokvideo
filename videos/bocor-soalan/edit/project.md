@@ -50,7 +50,7 @@ as quoted. No regenerations (all 10 clips usable first time; the teacher clip to
 Peperiksaan umum subjek terjejas), 6 subjek: Matematik, Sejarah, Biologi, Perniagaan, Sains, Fizik.
 
 **Final:** `final.mp4` — 1080×1920 @ 30, 2:29.7 (4490 frames), H.264 + AAC 192k, 147 MB. Measured: **−14.0 LUFS,
-true peak −1.4 dBTP**, LRA 1.6; music sits 17.8 dB under the voice. Voice in the final vs the cut: within 1 ms.
+true peak −1.4 dBTP**, LRA 1.6; music sits 17.8 dB under the voice. Voice in the final vs the cut: +4.3 to +4.9 ms (tolerance 25 ms).
 62 cut points checked for clicks (none). Frames sampled from the final at 60 moments (contact sheets in `edit/verify/`).
 Second render pass fixed: BURNOUT / VALID stamps held longer (the two following lines became push-ins instead of
 left-panel shots), thesis "MENTAL" highlight visible before stinger 01, end card holds to the last frame.
