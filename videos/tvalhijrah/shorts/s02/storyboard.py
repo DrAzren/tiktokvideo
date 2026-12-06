@@ -30,18 +30,27 @@ def rng_out(wid: str) -> float:
     return qf(c.edl["ranges"][c.w(wid)["range"]]["out"])
 
 
+def src_frame(f: int) -> float:
+    """Cut time at which source frame f (a camera change in the source) is first on screen; a change that
+    falls inside a cut lands on the next range's first frame."""
+    for r in c.edl["ranges"]:
+        a, b = round(r["start"] * 30), round(r["end"] * 30)
+        if f < b:
+            return qf((round(r["out"] * 30) + max(0, f - a)) / 30)
+    raise ValueError(f)
+
+
 # ---- beats (cut time). Camera changes are the first frame of the new shot in cut.mp4. ----------------
-t_open = 54 / 30                             # station slide has dissolved to the studio wide
-t_host = 161 / 30                            # wide -> host single
-t_ans = rng_out("D1:0")                      # host -> Dr Azren answering, still on the wide
-t_dr = 437 / 30                              # wide -> Dr Azren single
+t_open = src_frame(15021)                    # 500.70 s: station slide has dissolved to the studio wide
+t_host = src_frame(15128)                    # 504.27 s: wide -> host single
+t_ans = rng_out("D1:1")                      # host -> Dr Azren answering, still on the wide
+t_dr = src_frame(15802)                      # 526.73 s: wide -> Dr Azren single
 t_bal = rng_out("D5:18")                     # source dissolves to station slides here -> full-screen analogy
 t_ns = T("D7:0", 0.15)                       # "Dari sudut klinikal, dari sudut neuroscience tu"
 t_neuro = rng_out("D7:7")                    # back on the single
-t_p2 = rng_out("D7:60")                      # "So bila kita cederakan diri tu kita akan rasa lega sekejap"
-t_temp = T("D7:96", 0.12)                    # "Sebab kelegaan tu hanyalah sementara" (source goes wide 0.6 s later)
-t_fade = qf(T("D7:96") - 0.42)               # the speaker fades out in the pause before it
-t_study = T("D9:0", 0.1)
+t_p2 = rng_out("D7:61")                      # "So bila kita cederakan diri tu kita akan rasa lega sekejap"
+t_temp = rng_out("D7:96")                    # "Sebab kelegaan tu hanyalah sementara" (a jump cut; source goes wide 0.6 s later)
+t_study = T("D9:1", 0.1)
 t_cycle = rng_out("D9:35")                   # single again
 t_close = T("D9:60", 0.02)                   # "Tapi sebenarnya tidak." (the frame its caption page starts on)
 t_fin = rng_out("D9:76")                     # last line -> full-screen statement
@@ -70,7 +79,7 @@ for r1 in c.edl["ranges"]:
     name = "split2" if name == "split" else "split"
     keys.append((t, name, "cut"))
     last = t
-keys += [(t_fade, "offs", "glide", 0.3), (t_fade + 0.4, "off", "cut"), (t_cycle, "offs", "cut"), (t_cycle + F1, "split", "glide", 0.4),
+keys += [(t_temp, "off", "cut"), (t_cycle, "offs", "cut"), (t_cycle + F1, "split", "glide", 0.4),
          (t_close, "close", "cut"), (t_fin, "off", "cut")]         # punch in on "Tapi sebenarnya tidak."
 c.cam(keys)
 # the framed window fades up once the wide is clean (the hook title holds the first beat on its own)
@@ -86,7 +95,7 @@ marks = {
     "D4a:1": Y, "D4a:15": C, "D4a:16": C, "D4a:17": C, "D4b:1": Y, "D4b:2": Y, "D4t:0": "bar", "D4c:28": C,
     "D5:5": "c u", "D5:22": Y, "D5:24": Y, "D5:33": "bar", "D5:39": C, "D5:45": "bar", "D5:48": Y, "D5:53": Y, "D5:55": Y,
     "D5:73": C, "D5:82": "bar", "D5:93": Y, "D5:94": Y, "D5:95": Y,
-    "D7:33": "bar", "D7:40": Y, "D7:49": C, "D7:51": C, "D7:53": C, "D7:59": "bar", "D7:69": Y, "D7:70": Y, "D7:93": Y, "D7:94": Y,
+    "D7:33": "bar", "D7:49": C, "D7:51": C, "D7:53": C, "D7:59": "bar", "D7:69": Y, "D7:70": Y, "D7:93": Y, "D7:94": Y,
     "D9:1": C, "D9:15": Y, "D9:18": Y, "D9:19": Y, "D9:21": "bar", "D9:36": Y, "D9:39": Y, "D9:46": C, "D9:47": C, "D9:57": C,
     "D9:62": "bar", "D9:64": Y, "D9:65": Y, "D9:69": C, "D9:70": C,
 }
@@ -94,11 +103,11 @@ pages = c.captions(
     spans=[(0, t_dr, "q"), (t_dr, t_bal, "top"), (t_bal, t_ns, "low"), (t_ns, t_neuro, None), (t_neuro, t_temp, "seam"),
            (t_temp, t_study, None), (t_study, t_cycle, "low"), (t_cycle, t_close, "seam"), (t_close, t_fin, "top"), (t_fin, END, None)],
     marks=marks,
-    breaks={"H1:15", "H1:23", "D1:0", "D1:3", "D1:9", "D1:14", "D1:21", "D2:14", "D2:17", "D2:24", "D2:29", "D2:33", "D2:40", "D3:3", "D3:8",
+    breaks={"H1:15", "H1:23", "D1:1", "D1:3", "D1:9", "D1:14", "D1:21", "D2:14", "D2:17", "D2:24", "D2:29", "D2:33", "D2:40", "D3:3", "D3:8",
             "D3:12", "D3:20", "D3:26", "D4a:4", "D4a:9", "D4a:13", "D4b:0", "D4t:0", "D4c:23", "D4c:29", "D5:3", "D5:8", "D5:12",
             "D5:27", "D5:31", "D5:35", "D5:40", "D5:47", "D5:50", "D5:55", "D5:59", "D5:64", "D5:67", "D5:74", "D5:80", "D5:83",
-            "D5:88", "D5:92", "D7:10", "D7:21", "D7:27", "D7:32", "D7:36", "D7:38", "D7:45", "D7:50", "D7:57", "D7:66", "D7:91",
-            "D9:5", "D9:10", "D9:16", "D9:20", "D9:23", "D9:27", "D9:38", "D9:41", "D9:45", "D9:50", "D9:55", "D9:63", "D9:66",
+            "D5:88", "D5:92", "D7:10", "D7:21", "D7:27", "D7:32", "D7:42", "D7:45", "D7:50", "D7:57", "D7:66", "D7:91",
+            "D9:5", "D9:10", "D9:16", "D9:20", "D9:25", "D9:27", "D9:38", "D9:41", "D9:45", "D9:50", "D9:55", "D9:63", "D9:66",
             "D9:72"},
 )
 
@@ -383,7 +392,7 @@ c.show("#en", t_neuro + 0.4, t_p2 - 0.02, fade_out=0.22)
 c.js(f"tl.fromTo('#en-chip', {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, duration:0.34, ease:'back.out(2)', transformOrigin:'0% 50%'}}, {T('D7:21', LEAD)});",
      f"tl.fromTo('#en-big span', {{opacity:0, y:40, scale:0.7}}, {{opacity:1, y:0, scale:1, duration:0.4, ease:'back.out(2)', stagger:0.045}}, {T('D7:33', LEAD)});",
      f"tl.fromTo('#en-sub', {{opacity:0, y:10}}, {{opacity:1, y:0, duration:0.3, ease:'power3.out'}}, {qf(TE('D7:33') + 0.05)});",
-     f"tl.fromTo('.emol', {{opacity:0, scale:0, transformOrigin:'50% 50%'}}, {{opacity:0.9, scale:1, duration:0.34, ease:'back.out(2.4)', stagger:0.13}}, {T('D7:37', LEAD)});",
+     f"tl.fromTo('.emol', {{opacity:0, scale:0, transformOrigin:'50% 50%'}}, {{opacity:0.9, scale:1, duration:0.34, ease:'back.out(2.4)', stagger:0.1}}, {T('D7:42', LEAD)});",
      f"tl.fromTo('#en-rec', {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T('D7:44', LEAD)});",
      f"tl.fromTo('#en-key', {{opacity:0, scale:0.4, y:0, transformOrigin:'50% 50%'}}, {{opacity:1, scale:1, y:0, duration:0.34, ease:'back.out(2)'}}, {T('D7:45', LEAD)});",
      f"tl.to('.emol', {{opacity:0.25, duration:0.3, ease:'power2.out'}}, {T('D7:45', LEAD)});",
@@ -396,11 +405,11 @@ c.js(f"tl.fromTo('#en-chip', {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, dur
 c.sfx(t_neuro + 0.1, "whoosh", 0.6)
 c.sfx(T("D7:21", LEAD), "pop", 0.8)
 c.sfx(T("D7:33", LEAD), "hit")
-c.sfx(T("D7:37", LEAD), "tick", 0.7)
+c.sfx(T("D7:42", LEAD), "tick", 0.7)
 c.sfx(qf(T("D7:49") + 0.3), "pop")
 c.sfx(T("D7:58", LEAD), "hit", 0.8)
 
-c.show("#lg", t_p2, t_fade + 0.3, fade_out=0.2)
+c.show("#lg", t_p2, t_temp, fade_out=0.15)
 c.js(f"tl.fromTo('#lg-a', {{opacity:0, y:30}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T('D7:68', LEAD)});",
      f"tl.fromTo('#lg-a1', {{scale:0.8}}, {{scale:1, duration:0.4, ease:'back.out(2)', transformOrigin:'0% 80%'}}, {T('D7:69', LEAD)});",
      f"tl.fromTo('#lg-a2', {{opacity:0, x:-16}}, {{opacity:1, x:0, duration:0.3, ease:'power3.out'}}, {T('D7:70', LEAD)});",
@@ -450,7 +459,7 @@ for el, wid in (("0", "D7:96"), ("1", "D7:99"), ("2", "D7:100"), ("3", "D7:101")
     c.js(f"tl.fromTo('#tp-{el}', {{opacity:0, y:46}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T(wid, LEAD)});")
 c.js(f"tl.to('#tp-bar', {{opacity:1, duration:0.2, ease:'power2.out'}}, {T('D7:100', LEAD)});",
      f"tl.fromTo('#tp-bar', {{scaleX:1}}, {{scaleX:0.05, duration:1.3, ease:'power2.inOut'}}, {T('D7:100')});")
-c.sfx(t_fade + 0.1, "whoosh")
+c.sfx(t_temp, "whoosh")
 c.sfx(T("D7:100", LEAD), "hit")
 
 c.show("#st", t_study, t_cycle + 0.25, fade_out=0)
@@ -458,7 +467,7 @@ c.js(f"tl.fromTo('#st-chip', {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, dur
 for el, wid in (("0", "D9:5"), ("1", "D9:11"), ("2", "D9:14"), ("3", "D9:17"), ("4", "D9:18"), ("5", "D9:20"), ("6", "D9:21")):
     c.js(f"tl.fromTo('#st-{el}', {{opacity:0, y:44}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T(wid, LEAD)});")
 c.js(f"tl.fromTo('#st-rule', {{scaleX:0}}, {{scaleX:1, duration:0.5, ease:'power3.inOut'}}, {T('D9:20', 0.3)});",
-     f"tl.to('#st-loop', {{strokeDashoffset:0, duration:0.7, ease:'power2.inOut'}}, {T('D9:23', LEAD)});",
+     f"tl.to('#st-loop', {{strokeDashoffset:0, duration:0.7, ease:'power2.inOut'}}, {T('D9:25', LEAD)});",
      f"tl.fromTo('#st-7t', {{opacity:0, x:-20}}, {{opacity:1, x:0, duration:0.4, ease:'power3.out'}}, {T('D9:27', LEAD)});",
      f"tl.to('#st-chip, #st-0, #st-1, #st-2, #st-3, #st-4, #st-rule, #st-5, #st-6, #st-7', {{y:-60, opacity:0, duration:0.3, ease:'power3.in', stagger:0.015}}, {qf(t_cycle - 0.1)});")
 c.sfx(T("D9:1", LEAD), "pop")

@@ -7,22 +7,52 @@
   {
    "source": "tvah",
    "start": 498.9133,
-   "end": 506.3433,
+   "end": 499.8933,
    "run": 0,
-   "text": "kenapa seseorang sanggup menanggung sakit fizikal semata-mata nak menutup rasa sedih tu. Nak tutup rasa macam tertekan, rasa kosong,",
+   "text": "kenapa seseorang sanggup",
    "wav_start": 498.88,
-   "wav_end": 506.31,
+   "wav_end": 499.86,
    "out": 0.0
   },
   {
    "source": "tvah",
-   "start": 518.0733,
+   "start": 500.0583,
+   "end": 503.3733,
+   "run": 0,
+   "text": "menanggung sakit fizikal semata-mata nak menutup rasa sedih tu.",
+   "wav_start": 500.025,
+   "wav_end": 503.34,
+   "out": 1.0
+  },
+  {
+   "source": "tvah",
+   "start": 503.6983,
+   "end": 506.3433,
+   "run": 0,
+   "text": "Nak tutup rasa macam tertekan, rasa kosong,",
+   "wav_start": 503.665,
+   "wav_end": 506.31,
+   "out": 4.3
+  },
+  {
+   "source": "tvah",
+   "start": 518.8983,
+   "end": 519.9273,
+   "run": 1,
+   "text": "banyak punca yang",
+   "wav_start": 518.865,
+   "wav_end": 519.894,
+   "out": 6.9333
+  },
+  {
+   "source": "tvah",
+   "start": 520.2283,
    "end": 522.3233,
    "run": 1,
-   "text": "Sebenarnya banyak punca yang boleh mendorong kepada mereka ini melakukan",
-   "wav_start": 518.04,
+   "text": "boleh mendorong kepada mereka ini melakukan",
+   "wav_start": 520.195,
    "wav_end": 522.29,
-   "out": 7.4333
+   "out": 7.9667
   },
   {
    "source": "tvah",
@@ -32,107 +62,227 @@
    "text": "kecederaan fizikal ini.",
    "wav_start": 523.47,
    "wav_end": 525.165,
-   "out": 11.7
+   "out": 10.0667
   },
   {
    "source": "tvah",
    "start": 525.5583,
-   "end": 530.3333,
+   "end": 526.4333,
    "run": 3,
-   "text": "kita tak boleh nak pukul rata lah kata semua ada penyakit mental ke tertentu. Tidak.",
+   "text": "kita tak boleh nak",
    "wav_start": 525.525,
-   "wav_end": 530.3,
-   "out": 13.4
+   "wav_end": 526.4,
+   "out": 11.7667
   },
   {
    "source": "tvah",
-   "start": 535.0583,
-   "end": 540.1283,
+   "start": 526.7933,
+   "end": 527.3783,
+   "run": 3,
+   "text": "pukul rata",
+   "wav_start": 526.76,
+   "wav_end": 527.345,
+   "out": 12.6333
+  },
+  {
+   "source": "tvah",
+   "start": 527.6283,
+   "end": 530.1733,
+   "run": 3,
+   "text": "kata semua ada penyakit mental ke tertentu. Tidak.",
+   "wav_start": 527.595,
+   "wav_end": 530.14,
+   "out": 13.2
+  },
+  {
+   "source": "tvah",
+   "start": 535.0383,
+   "end": 536.5883,
    "run": 4,
-   "text": "kalau seorang itu ada pengalaman trauma, seperti kehilangan kan. Dia tak dapat nak tampung emosi dia.",
-   "wav_start": 535.025,
-   "wav_end": 540.095,
-   "out": 18.1667
+   "text": "kalau seorang itu ada pengalaman trauma,",
+   "wav_start": 535.005,
+   "wav_end": 536.555,
+   "out": 15.7333
+  },
+  {
+   "source": "tvah",
+   "start": 536.7783,
+   "end": 537.8583,
+   "run": 4,
+   "text": "seperti kehilangan",
+   "wav_start": 536.745,
+   "wav_end": 537.825,
+   "out": 17.3
+  },
+  {
+   "source": "tvah",
+   "start": 538.2683,
+   "end": 540.1633,
+   "run": 4,
+   "text": "Dia tak dapat nak tampung emosi dia.",
+   "wav_start": 538.235,
+   "wav_end": 540.13,
+   "out": 18.4
   },
   {
    "source": "tvah",
    "start": 540.6483,
-   "end": 541.6133,
+   "end": 541.5933,
    "run": 4,
    "text": "Jadi mungkin",
    "wav_start": 540.615,
-   "wav_end": 541.58,
-   "out": 23.2333
+   "wav_end": 541.56,
+   "out": 20.3
   },
   {
    "source": "tvah",
-   "start": 542.5433,
-   "end": 545.0133,
+   "start": 542.5533,
+   "end": 543.9133,
    "run": 4,
-   "text": "kesakitan fizikal ni adalah satu jalan yang",
-   "wav_start": 542.51,
-   "wav_end": 544.98,
-   "out": 24.2
+   "text": "kesakitan fizikal ni adalah",
+   "wav_start": 542.52,
+   "wav_end": 543.88,
+   "out": 21.2667
   },
   {
    "source": "tvah",
-   "start": 545.6233,
+   "start": 543.9933,
+   "end": 544.9533,
+   "run": 4,
+   "text": "satu jalan yang",
+   "wav_start": 543.96,
+   "wav_end": 544.92,
+   "out": 22.6
+  },
+  {
+   "source": "tvah",
+   "start": 545.6533,
+   "end": 546.6733,
+   "run": 4,
+   "text": "paling mudah dan",
+   "wav_start": 545.62,
+   "wav_end": 546.64,
+   "out": 23.5667
+  },
+  {
+   "source": "tvah",
+   "start": 546.8133,
+   "end": 547.6133,
+   "run": 4,
+   "text": "senang untuk",
+   "wav_start": 546.78,
+   "wav_end": 547.58,
+   "out": 24.5667
+  },
+  {
+   "source": "tvah",
+   "start": 547.8283,
+   "end": 548.3483,
+   "run": 4,
+   "text": "dilakukan",
+   "wav_start": 547.795,
+   "wav_end": 548.315,
+   "out": 25.3667
+  },
+  {
+   "source": "tvah",
+   "start": 549.0783,
+   "end": 549.7633,
+   "run": 4,
+   "text": "Itu satulah,",
+   "wav_start": 549.045,
+   "wav_end": 549.73,
+   "out": 25.8667
+  },
+  {
+   "source": "tvah",
+   "start": 549.8633,
    "end": 550.3433,
    "run": 4,
-   "text": "paling mudah dan senang untuk dilakukan kan. Itu satulah, trauma.",
-   "wav_start": 545.59,
+   "text": "trauma.",
+   "wav_start": 549.83,
    "wav_end": 550.31,
-   "out": 26.6667
+   "out": 26.5667
   },
   {
    "source": "tvah",
    "start": 550.3433,
-   "end": 551.0033,
+   "end": 550.7633,
    "run": 5,
    "text": "Ataupun",
    "wav_start": 550.31,
-   "wav_end": 550.97,
-   "out": 31.3667
+   "wav_end": 550.73,
+   "out": 27.0333
   },
   {
    "source": "tvah",
    "start": 551.2633,
-   "end": 555.8633,
+   "end": 552.6983,
    "run": 5,
-   "text": "kalau ada masalah kesihatan mental tertentu lah, macam depression ataupun anxiety. Yang ketiga,",
+   "text": "kalau ada masalah kesihatan mental tertentu",
    "wav_start": 551.23,
-   "wav_end": 555.83,
-   "out": 32.0333
+   "wav_end": 552.665,
+   "out": 27.4667
   },
   {
    "source": "tvah",
-   "start": 556.1433,
-   "end": 561.4283,
+   "start": 552.8883,
+   "end": 554.4883,
    "run": 5,
-   "text": "ataupun mereka tak tahu macam mana cara nak menguruskan emosi dengan baik. Mungkin daripada cara dia dibesarkan.",
-   "wav_start": 556.11,
-   "wav_end": 561.395,
-   "out": 36.6333
+   "text": "macam depression ataupun anxiety.",
+   "wav_start": 552.855,
+   "wav_end": 554.455,
+   "out": 28.9
   },
   {
    "source": "tvah",
-   "start": 562.2533,
-   "end": 563.2283,
+   "start": 555.2183,
+   "end": 555.8433,
+   "run": 5,
+   "text": "Yang ketiga,",
+   "wav_start": 555.185,
+   "wav_end": 555.81,
+   "out": 30.5
+  },
+  {
+   "source": "tvah",
+   "start": 556.7683,
+   "end": 559.6333,
+   "run": 5,
+   "text": "mereka tak tahu macam mana cara nak menguruskan emosi dengan baik.",
+   "wav_start": 556.735,
+   "wav_end": 559.6,
+   "out": 31.1
+  },
+  {
+   "source": "tvah",
+   "start": 559.8183,
+   "end": 561.5033,
+   "run": 5,
+   "text": "Mungkin daripada cara dia dibesarkan.",
+   "wav_start": 559.785,
+   "wav_end": 561.47,
+   "out": 33.9667
+  },
+  {
+   "source": "tvah",
+   "start": 562.2633,
+   "end": 563.0533,
    "run": 6,
    "text": "Yang keempat,",
-   "wav_start": 562.22,
-   "wav_end": 563.195,
-   "out": 41.9333
+   "wav_start": 562.23,
+   "wav_end": 563.02,
+   "out": 35.6333
   },
   {
    "source": "tvah",
-   "start": 564.7233,
+   "start": 564.8033,
    "end": 568.4533,
    "run": 7,
    "text": "ada juga kes-kes yang tertentu yang saya tengok, especially dalam kalangan pelajar sekolah rendah,",
-   "wav_start": 564.69,
+   "wav_start": 564.77,
    "wav_end": 568.42,
-   "out": 42.9
+   "out": 36.4333
   },
   {
    "source": "tvah",
@@ -142,7 +292,7 @@
    "text": "dia ikut kawan dia.",
    "wav_start": 568.42,
    "wav_end": 569.53,
-   "out": 46.6333
+   "out": 40.1
   },
   {
    "source": "tvah",
@@ -152,161 +302,361 @@
    "text": "Trend ikut kawan.",
    "wav_start": 570.2,
    "wav_end": 571.165,
-   "out": 47.7333
+   "out": 41.2
   },
   {
    "source": "tvah",
-   "start": 579.2783,
-   "end": 581.4833,
+   "start": 579.4483,
+   "end": 581.4133,
    "run": 10,
    "text": "dia rasa benda tu macam trend, dia pun buat.",
-   "wav_start": 579.245,
-   "wav_end": 581.45,
-   "out": 48.7
+   "wav_start": 579.415,
+   "wav_end": 581.38,
+   "out": 42.1667
   },
   {
    "source": "tvah",
-   "start": 583.3833,
-   "end": 588.1583,
+   "start": 583.8483,
+   "end": 585.1383,
    "run": 11,
-   "text": "Sebenarnya punca-punca ni kita kena explore dulu lah untuk tengok apa yang menyebabkan terjadi macam tu.",
-   "wav_start": 583.35,
-   "wav_end": 588.125,
-   "out": 50.9
+   "text": "punca-punca ni kita kena",
+   "wav_start": 583.815,
+   "wav_end": 585.105,
+   "out": 44.1333
   },
   {
    "source": "tvah",
-   "start": 589.6183,
-   "end": 592.2563,
+   "start": 585.3833,
+   "end": 586.0683,
+   "run": 11,
+   "text": "explore dulu",
+   "wav_start": 585.35,
+   "wav_end": 586.035,
+   "out": 45.4333
+  },
+  {
+   "source": "tvah",
+   "start": 586.3133,
+   "end": 588.1583,
    "run": 12,
-   "text": "kalau kita ada satu tekanan kan, bebanan,",
-   "wav_start": 589.585,
-   "wav_end": 592.223,
+   "text": "untuk tengok apa yang menyebabkan terjadi macam tu.",
+   "wav_start": 586.28,
+   "wav_end": 588.125,
+   "out": 46.1333
+  },
+  {
+   "source": "tvah",
+   "start": 589.5983,
+   "end": 591.2583,
+   "run": 13,
+   "text": "kalau kita ada satu tekanan",
+   "wav_start": 589.565,
+   "wav_end": 591.225,
+   "out": 48.0
+  },
+  {
+   "source": "tvah",
+   "start": 591.6283,
+   "end": 592.1933,
+   "run": 13,
+   "text": "bebanan,",
+   "wav_start": 591.595,
+   "wav_end": 592.16,
+   "out": 49.6667
+  },
+  {
+   "source": "tvah",
+   "start": 593.3233,
+   "end": 594.7883,
+   "run": 14,
+   "text": "saya boleh bagi analogi macam",
+   "wav_start": 593.29,
+   "wav_end": 594.755,
+   "out": 50.2333
+  },
+  {
+   "source": "tvah",
+   "start": 595.1233,
+   "end": 595.8783,
+   "run": 14,
+   "text": "sebuah belon",
+   "wav_start": 595.09,
+   "wav_end": 595.845,
+   "out": 51.7
+  },
+  {
+   "source": "tvah",
+   "start": 596.5183,
+   "end": 598.1533,
+   "run": 14,
+   "text": "Belon yang kita masukkan air.",
+   "wav_start": 596.485,
+   "wav_end": 598.12,
+   "out": 52.4333
+  },
+  {
+   "source": "tvah",
+   "start": 598.2533,
+   "end": 599.8883,
+   "run": 14,
+   "text": "Air tu umpama kita punya stres",
+   "wav_start": 598.22,
+   "wav_end": 599.855,
+   "out": 54.0667
+  },
+  {
+   "source": "tvah",
+   "start": 600.6183,
+   "end": 601.6783,
+   "run": 14,
+   "text": "masalah keluarga ke,",
+   "wav_start": 600.585,
+   "wav_end": 601.645,
    "out": 55.7
   },
   {
    "source": "tvah",
-   "start": 593.0333,
-   "end": 616.2033,
-   "run": 13,
-   "text": "saya boleh bagi analogi macam sebuah belon lah. Belon yang kita masukkan air. Air tu umpama kita punya stres lah, masalah keluarga ke, masalah kat tempat kerja ke, kehilangan orang tersayang ke, benda tu keep on masuk, keep on masuk, sampai belon tu bila dia dah besar, dia tak mampu nak tampung lagi, akhirnya dia meletup. Bila dia meletup tu lah kadang-kadang kita mengalami kesukaran untuk kawal impuls emosi kita.",
-   "wav_start": 593.0,
-   "wav_end": 616.17,
-   "out": 58.3333
+   "start": 601.8583,
+   "end": 603.1183,
+   "run": 14,
+   "text": "masalah kat tempat kerja ke,",
+   "wav_start": 601.825,
+   "wav_end": 603.085,
+   "out": 56.7333
   },
   {
    "source": "tvah",
-   "start": 616.6433,
-   "end": 619.0283,
+   "start": 603.6033,
+   "end": 609.7533,
    "run": 14,
-   "text": "Dari sudut klinikal, dari sudut neuroscience tu,",
-   "wav_start": 616.61,
-   "wav_end": 618.995,
-   "out": 81.5
+   "text": "kehilangan orang tersayang ke, benda tu keep on masuk, keep on masuk, sampai belon tu bila dia dah besar, dia tak mampu nak tampung lagi,",
+   "wav_start": 603.57,
+   "wav_end": 609.72,
+   "out": 58.0
+  },
+  {
+   "source": "tvah",
+   "start": 609.9433,
+   "end": 610.9933,
+   "run": 14,
+   "text": "akhirnya dia meletup.",
+   "wav_start": 609.91,
+   "wav_end": 610.96,
+   "out": 64.1667
+  },
+  {
+   "source": "tvah",
+   "start": 611.3083,
+   "end": 611.9283,
+   "run": 14,
+   "text": "Bila dia meletup",
+   "wav_start": 611.275,
+   "wav_end": 611.895,
+   "out": 65.2333
+  },
+  {
+   "source": "tvah",
+   "start": 612.0783,
+   "end": 616.0533,
+   "run": 14,
+   "text": "kadang-kadang kita mengalami kesukaran untuk kawal impuls emosi kita.",
+   "wav_start": 612.045,
+   "wav_end": 616.02,
+   "out": 65.8667
+  },
+  {
+   "source": "tvah",
+   "start": 616.6533,
+   "end": 617.3733,
+   "run": 15,
+   "text": "Dari sudut",
+   "wav_start": 616.62,
+   "wav_end": 617.34,
+   "out": 69.8667
+  },
+  {
+   "source": "tvah",
+   "start": 617.5483,
+   "end": 619.1233,
+   "run": 15,
+   "text": "klinikal, dari sudut neuroscience tu,",
+   "wav_start": 617.515,
+   "wav_end": 619.09,
+   "out": 70.5667
   },
   {
    "source": "tvah",
    "start": 619.4533,
-   "end": 621.6483,
-   "run": 14,
+   "end": 621.6383,
+   "run": 15,
    "text": "bila kita ada perbuatan mencederakan diri ni",
    "wav_start": 619.42,
-   "wav_end": 621.615,
-   "out": 83.9
+   "wav_end": 621.605,
+   "out": 72.1667
   },
   {
    "source": "tvah",
-   "start": 626.0033,
-   "end": 630.2133,
-   "run": 15,
+   "start": 626.0733,
+   "end": 630.1233,
+   "run": 16,
    "text": "badan kita ni dia akan menghasilkan satu kimia yang kita panggil sebagai endorfin.",
-   "wav_start": 625.97,
-   "wav_end": 630.18,
-   "out": 86.0667
+   "wav_start": 626.04,
+   "wav_end": 630.09,
+   "out": 74.3333
   },
   {
    "source": "tvah",
-   "start": 630.6183,
-   "end": 631.4333,
-   "run": 15,
-   "text": "Endorfin ni",
-   "wav_start": 630.585,
-   "wav_end": 631.4,
-   "out": 90.2667
+   "start": 634.5083,
+   "end": 635.4383,
+   "run": 16,
+   "text": "Endorfin ni dia",
+   "wav_start": 634.475,
+   "wav_end": 635.405,
+   "out": 78.4
   },
   {
    "source": "tvah",
-   "start": 631.9883,
-   "end": 639.4933,
-   "run": 15,
-   "text": "dia dihasilkan dengan sangat banyak sekali. Endorfin ni dia bind, maksudnya dia akan lekat dengan opioid punya reseptor.",
-   "wav_start": 631.955,
-   "wav_end": 639.46,
-   "out": 91.0667
+   "start": 636.1983,
+   "end": 639.4433,
+   "run": 16,
+   "text": "bind, maksudnya dia akan lekat dengan opioid punya reseptor.",
+   "wav_start": 636.165,
+   "wav_end": 639.41,
+   "out": 79.3333
   },
   {
    "source": "tvah",
    "start": 639.8683,
-   "end": 642.3933,
-   "run": 15,
+   "end": 642.3133,
+   "run": 16,
    "text": "Maksudnya dia akan menghasilkan efek ketagihan.",
    "wav_start": 639.835,
-   "wav_end": 642.36,
-   "out": 98.5667
+   "wav_end": 642.28,
+   "out": 82.5667
   },
   {
    "source": "tvah",
-   "start": 643.3183,
+   "start": 643.4883,
    "end": 645.8233,
-   "run": 15,
-   "text": "So bila kita cederakan diri tu kita akan rasa lega sekejap.",
-   "wav_start": 643.285,
-   "wav_end": 645.79,
-   "out": 101.1
-  },
-  {
-   "source": "tvah",
-   "start": 652.0333,
-   "end": 656.4333,
    "run": 16,
-   "text": "Tapi masalah tak hilang pun. Sebab kelegaan tu hanyalah sementara sahaja.",
-   "wav_start": 652.0,
-   "wav_end": 656.4,
-   "out": 103.6
+   "text": "bila kita cederakan diri tu kita akan rasa lega sekejap.",
+   "wav_start": 643.455,
+   "wav_end": 645.79,
+   "out": 85.0
   },
   {
    "source": "tvah",
-   "start": 656.4333,
-   "end": 668.0633,
+   "start": 652.3983,
+   "end": 653.7133,
    "run": 17,
-   "text": "So kajian juga menunjukkan bahawa tindakan cederakan diri ni sebenarnya dia boleh bagi kesan yang sama dengan pengambilan bahan terlarang. Rasa ketagihan tu. And then bila contoh pada masa akan datang,",
-   "wav_start": 656.4,
-   "wav_end": 668.03,
-   "out": 108.0
+   "text": "Tapi masalah tak hilang pun.",
+   "wav_start": 652.365,
+   "wav_end": 653.68,
+   "out": 87.3333
   },
   {
    "source": "tvah",
-   "start": 670.1833,
-   "end": 682.1833,
+   "start": 654.1283,
+   "end": 656.4333,
+   "run": 17,
+   "text": "Sebab kelegaan tu hanyalah sementara sahaja.",
+   "wav_start": 654.095,
+   "wav_end": 656.4,
+   "out": 88.6333
+  },
+  {
+   "source": "tvah",
+   "start": 656.8333,
+   "end": 659.5583,
    "run": 18,
-   "text": "dia stres lagi, ada masalah lagi, jadi dia akan pilih untuk buat lagi benda tu. Sebab dia tahu benda tu boleh mendatangkan kelegaan dekat dia. Tapi sebenarnya tidak. Sangat-sangat tidak sihat. Dan boleh datangkan masalah lain pula pada masa akan datang.",
-   "wav_start": 670.15,
-   "wav_end": 682.15,
-   "out": 119.6333
+   "text": "kajian juga menunjukkan bahawa tindakan cederakan diri ni",
+   "wav_start": 656.8,
+   "wav_end": 659.525,
+   "out": 90.9333
   },
   {
    "source": "tvah",
-   "start": 682.5783,
+   "start": 660.3033,
+   "end": 663.2783,
+   "run": 18,
+   "text": "dia boleh bagi kesan yang sama dengan pengambilan bahan terlarang.",
+   "wav_start": 660.27,
+   "wav_end": 663.245,
+   "out": 93.6667
+  },
+  {
+   "source": "tvah",
+   "start": 663.9083,
+   "end": 665.1133,
+   "run": 18,
+   "text": "Rasa ketagihan tu.",
+   "wav_start": 663.875,
+   "wav_end": 665.08,
+   "out": 96.6333
+  },
+  {
+   "source": "tvah",
+   "start": 665.8783,
+   "end": 666.2083,
+   "run": 18,
+   "text": "bila",
+   "wav_start": 665.845,
+   "wav_end": 666.175,
+   "out": 97.8333
+  },
+  {
+   "source": "tvah",
+   "start": 666.8833,
+   "end": 668.0133,
+   "run": 18,
+   "text": "pada masa akan datang,",
+   "wav_start": 666.85,
+   "wav_end": 667.98,
+   "out": 98.1667
+  },
+  {
+   "source": "tvah",
+   "start": 670.2333,
+   "end": 671.8633,
+   "run": 19,
+   "text": "dia stres lagi, ada masalah lagi,",
+   "wav_start": 670.2,
+   "wav_end": 671.83,
+   "out": 99.3
+  },
+  {
+   "source": "tvah",
+   "start": 672.1333,
+   "end": 679.3333,
+   "run": 19,
+   "text": "jadi dia akan pilih untuk buat lagi benda tu. Sebab dia tahu benda tu boleh mendatangkan kelegaan dekat dia. Tapi sebenarnya tidak. Sangat-sangat tidak sihat.",
+   "wav_start": 672.1,
+   "wav_end": 679.3,
+   "out": 100.9333
+  },
+  {
+   "source": "tvah",
+   "start": 679.4533,
+   "end": 682.1433,
+   "run": 19,
+   "text": "Dan boleh datangkan masalah lain pula pada masa akan datang.",
+   "wav_start": 679.42,
+   "wav_end": 682.11,
+   "out": 108.1333
+  },
+  {
+   "source": "tvah",
+   "start": 682.8183,
    "end": 685.4533,
-   "run": 18,
+   "run": 19,
    "text": "Masalah tak settle, masalah ketagihan pula yang muncul.",
-   "wav_start": 682.545,
+   "wav_start": 682.785,
    "wav_end": 685.42,
-   "out": 131.6333
+   "out": 110.8
   }
  ],
  "grade": "none",
  "tail_hold": 2.6,
  "overlays": [],
- "total_duration_s": 137.133
+ "total_duration_s": 116.033
 }

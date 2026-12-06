@@ -56,9 +56,9 @@ ISLANDS = {
 KEEP = [
     ("H1", 11, 29, {"end": 506.31}),     # host: "kenapa seseorang sanggup menanggung sakit fizikal ... rasa kosong,"
                                          #   (drops the lead-in and the trailing re-asks; "macam," follows within 20 ms)
-    ("D1", 0, 9, {"end": 522.29}),       # "Sebenarnya banyak punca yang boleh mendorong kepada mereka ini melakukan"
+    ("D1", 1, 9, {"end": 522.29}),       # "Sebenarnya banyak punca yang boleh mendorong kepada mereka ini melakukan"
     ("D1", 10, 12, {"start": 523.47}),   # "kecederaan fizikal ini."            (drops a stuttered false start before "kecederaan")
-    ("D1", 14, 28, {"end": 530.30}),     # "kita tak boleh nak pukul rata ... Tidak."                      (drops a second "Sebenarnya")
+    ("D1", 14, 28, {"end": 530.14}),     # "kita tak boleh nak pukul rata ... Tidak."                      (drops a second "Sebenarnya")
     ("D2", 8, 42, {"end": 550.31}),     # "kalau seorang itu ada pengalaman trauma ... dilakukan kan. Itu satulah, trauma."
                        #   (drops "Sebenarnya pengalaman-pengalaman ini boleh terbentuk daripada contoh")
     ("D3", 0, 30, {"start": 550.31}),     # "Ataupun kalau ada masalah kesihatan mental ... Yang ketiga, ataupun mereka tak tahu ... cara dia dibesarkan."
@@ -66,8 +66,8 @@ KEEP = [
     ("D4a", 4, 17, {"end": 568.42}),                     # "ada juga kes-kes ... pelajar sekolah rendah,"
     ("D4b", 0, 3, {"start": 568.42, "end": 569.53}),     # "dia ikut kawan dia."           (drops the false start "dia trend,")
     ("D4t", 0, 2, {"start": 570.20}),                    # "Trend ikut kawan."
-    ("D4c", 23, 31, {"end": 581.45}),    # "dia rasa benda tu macam trend, dia pun buat."   (drops the peer-invitation retelling)
-    ("D5", 0, 15),     # "Sebenarnya punca-punca ni kita kena explore dulu ..."
+    ("D4c", 23, 31, {"end": 581.38}),    # "dia rasa benda tu macam trend, dia pun buat."   (drops the peer-invitation retelling)
+    ("D5", 1, 6, {"end": 586.035}), ("D5", 8, 15, {"start": 586.28}),     # "Sebenarnya punca-punca ni kita kena explore dulu ..."
     ("D5", 18, 24),    # "kalau kita ada satu tekanan kan, bebanan,"                      (drops "Tapi mungkin")
     ("D5", 27, 96),    # "saya boleh bagi analogi macam sebuah belon ... kawal impuls emosi kita."   (drops "kita boleh,")
     ("D7", 0, 13),     # "Dari sudut klinikal, dari sudut neuroscience tu, bila kita ada perbuatan mencederakan diri ni"
@@ -75,9 +75,39 @@ KEEP = [
                        #   (drops "sebenarnya, contoh kita cederakan tangan kita kan," — no method detail in a short)
     ("D7", 91, 101, {"end": 656.40}),    # "Tapi masalah tak hilang pun. Sebab kelegaan tu hanyalah sementara sahaja."   (continuous with the next run)
                        #   (drops "Memang ada kajian ... rasa lega ... mood ... boost sekejap": the relief is stated once, not three times)
-    ("D9", 0, 30, {"start": 656.40}),    # "So kajian juga menunjukkan ... bahan terlarang. Rasa ketagihan tu. And then bila contoh pada masa akan datang,"
+    ("D9", 1, 30, {"start": 656.80}),    # "So kajian juga menunjukkan ... bahan terlarang. Rasa ketagihan tu. And then bila contoh pada masa akan datang,"
     ("D9", 35, 83, {"end": 685.42}),     # "dia stres lagi, ada masalah lagi, jadi dia akan pilih ... masalah ketagihan pula yang muncul."
                        #   (drops the first, repeated "bila dia stres lagi,"; the host comes in at 685.44)
 ]
 NO_SHRINK = {("D4b", i) for i in range(4)} | {("D4t", i) for i in range(3)}
 TAIL_HOLD = 2.6        # end card lands on a held last frame
+
+# ---- QC round 1: every padding word out, pauses tight -------------------------------------------------
+# Words that carry no meaning here (discourse padding), cut one by one. Enclitics that are part of the
+# phrase ("belon tu", "kelegaan tu", "keluarga ke") stay: without them the Malay sounds clipped.
+DROP = {
+    ("D1", 0),                                   # "Sebenarnya"
+    ("D1", 20),                                  # "lah"
+    ("D2", 16), ("D2", 39),                      # "kan."
+    ("D3", 7),                                   # "lah,"
+    ("D3", 14),                                  # "ataupun" (after "Yang ketiga,")
+    ("D5", 0),                                   # "Sebenarnya"
+    ("D5", 7), ("D5", 34), ("D5", 46), ("D5", 86), ("D5", 87),   # "lah" ("tu lah" after "Bila dia meletup")
+    ("D5", 23),                                  # "kan,"
+    *[("D7", i) for i in range(34, 42)],         # "Endorfin ni dia dihasilkan dengan sangat banyak sekali."
+                                                 #   (fact-check: no evidence for "sangat banyak"; user approved)
+    ("D7", 60),                                  # "So"
+    ("D9", 0),                                   # "So"
+    ("D9", 9),                                   # "sebenarnya"
+    ("D9", 23), ("D9", 24),                      # "And then"
+    ("D9", 26),                                  # "contoh"
+}
+MAX_PAUSE = 0.16       # any gap longer than this is closed up ...
+MIN_SAVE = 0.08        # ... if the cut saves at least this
+MICRO = 0.3
+MAX_SNAP = 0.16        # a word's tail may run this far past its aligned end before the cut
+MAX_SNAP_IN = 0.09     # sentences here often start with 0.2-0.3 s of "emm" / a loud breath: keep at most this lead
+SNAP_FALLBACK = (0.16, 0.05)   # voiced gap ("aaa", a drawn vowel): cut on the deepest dip inside these windows
+STRICT_EDGES = True
+QUIET_DB = -38.5
+TAIL_COMMA, TAIL_STOP = 0.03, 0.10
