@@ -42,17 +42,23 @@ LAYOUTS = {
     "close": {"win": (0, 0, W, H, 0), "face": (640, 872), "s": 1.76},
     # speaker in the top window, captions on the seam, infographic panel below
     "split": {"win": (0, 0, W, 850, 0), "face": (560, 470), "s": 1.27},
+    "split2": {"win": (0, 0, W, 850, 0), "face": (556, 478), "s": 1.36},
+    # the split window, invisible: fade the speaker in/out of a full-screen card without a zoom
+    "offs":  {"win": (0, 0, W, 850, 0), "face": (560, 470), "s": 1.27},
     # full-screen infographic with the speaker as a small picture-in-picture
     "pip":   {"win": (60, 1130, 440, 400, 36), "face": (220, 185), "s": 0.74},
     # question card: the host in a framed window
     "q":     {"win": (60, 610, 960, 620, 40), "face": (480, 250), "s": 0.92},
     "qwide": {"win": (60, 610, 960, 620, 40), "face": (480, 310), "s": 1.0, "fixed": (750, 430)},
+    # the studio wide cropped onto the middle chair (Dr Azren answering before his single comes up)
+    "qdr":   {"win": (60, 610, 960, 620, 40), "face": (480, 300), "s": 1.9, "fixed": (975, 395)},
     # video fully covered by a full-screen card
     "off":   {"win": (0, 0, W, H, 0), "face": (540, 830), "s": 1.0, "fixed": (960, 420)},
 }
 # chrome per layout: (top scrim, bottom scrim, window rim, seam fade, window opacity)
 CHROME = {"med": (1, 1, 0, 0, 1), "med2": (1, 1, 0, 0, 1), "med3": (1, 1, 0, 0, 1), "close": (1, 1, 0, 0, 1), "split": (0, 0, 0, 1, 1),
-          "pip": (0, 0, 1, 0, 1), "q": (0, 0, 1, 0, 1), "qwide": (0, 0, 1, 0, 1), "off": (0, 0, 0, 0, 0)}
+          "split2": (0, 0, 0, 1, 1),
+          "pip": (0, 0, 1, 0, 1), "q": (0, 0, 1, 0, 1), "qwide": (0, 0, 1, 0, 1), "qdr": (0, 0, 1, 0, 1), "off": (0, 0, 0, 0, 0), "offs": (0, 0, 0, 0, 0)}
 CAP_POS = {      # caption block: centre x, top y, max width, font px
     "top":  (540, 172, 940, 66),
     "seam": (540, 872, 960, 62),

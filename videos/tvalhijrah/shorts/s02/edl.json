@@ -1,0 +1,312 @@
+{
+ "version": 1,
+ "sources": {
+  "tvah": "/home/user/tiktokvideo/videos/tvalhijrah/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "tvah",
+   "start": 498.9133,
+   "end": 506.3433,
+   "run": 0,
+   "text": "kenapa seseorang sanggup menanggung sakit fizikal semata-mata nak menutup rasa sedih tu. Nak tutup rasa macam tertekan, rasa kosong,",
+   "wav_start": 498.88,
+   "wav_end": 506.31,
+   "out": 0.0
+  },
+  {
+   "source": "tvah",
+   "start": 518.0733,
+   "end": 522.3233,
+   "run": 1,
+   "text": "Sebenarnya banyak punca yang boleh mendorong kepada mereka ini melakukan",
+   "wav_start": 518.04,
+   "wav_end": 522.29,
+   "out": 7.4333
+  },
+  {
+   "source": "tvah",
+   "start": 523.5033,
+   "end": 525.1983,
+   "run": 2,
+   "text": "kecederaan fizikal ini.",
+   "wav_start": 523.47,
+   "wav_end": 525.165,
+   "out": 11.7
+  },
+  {
+   "source": "tvah",
+   "start": 525.5583,
+   "end": 530.3333,
+   "run": 3,
+   "text": "kita tak boleh nak pukul rata lah kata semua ada penyakit mental ke tertentu. Tidak.",
+   "wav_start": 525.525,
+   "wav_end": 530.3,
+   "out": 13.4
+  },
+  {
+   "source": "tvah",
+   "start": 535.0583,
+   "end": 540.1283,
+   "run": 4,
+   "text": "kalau seorang itu ada pengalaman trauma, seperti kehilangan kan. Dia tak dapat nak tampung emosi dia.",
+   "wav_start": 535.025,
+   "wav_end": 540.095,
+   "out": 18.1667
+  },
+  {
+   "source": "tvah",
+   "start": 540.6483,
+   "end": 541.6133,
+   "run": 4,
+   "text": "Jadi mungkin",
+   "wav_start": 540.615,
+   "wav_end": 541.58,
+   "out": 23.2333
+  },
+  {
+   "source": "tvah",
+   "start": 542.5433,
+   "end": 545.0133,
+   "run": 4,
+   "text": "kesakitan fizikal ni adalah satu jalan yang",
+   "wav_start": 542.51,
+   "wav_end": 544.98,
+   "out": 24.2
+  },
+  {
+   "source": "tvah",
+   "start": 545.6233,
+   "end": 550.3433,
+   "run": 4,
+   "text": "paling mudah dan senang untuk dilakukan kan. Itu satulah, trauma.",
+   "wav_start": 545.59,
+   "wav_end": 550.31,
+   "out": 26.6667
+  },
+  {
+   "source": "tvah",
+   "start": 550.3433,
+   "end": 551.0033,
+   "run": 5,
+   "text": "Ataupun",
+   "wav_start": 550.31,
+   "wav_end": 550.97,
+   "out": 31.3667
+  },
+  {
+   "source": "tvah",
+   "start": 551.2633,
+   "end": 555.8633,
+   "run": 5,
+   "text": "kalau ada masalah kesihatan mental tertentu lah, macam depression ataupun anxiety. Yang ketiga,",
+   "wav_start": 551.23,
+   "wav_end": 555.83,
+   "out": 32.0333
+  },
+  {
+   "source": "tvah",
+   "start": 556.1433,
+   "end": 561.4283,
+   "run": 5,
+   "text": "ataupun mereka tak tahu macam mana cara nak menguruskan emosi dengan baik. Mungkin daripada cara dia dibesarkan.",
+   "wav_start": 556.11,
+   "wav_end": 561.395,
+   "out": 36.6333
+  },
+  {
+   "source": "tvah",
+   "start": 562.2533,
+   "end": 563.2283,
+   "run": 6,
+   "text": "Yang keempat,",
+   "wav_start": 562.22,
+   "wav_end": 563.195,
+   "out": 41.9333
+  },
+  {
+   "source": "tvah",
+   "start": 564.7233,
+   "end": 568.4533,
+   "run": 7,
+   "text": "ada juga kes-kes yang tertentu yang saya tengok, especially dalam kalangan pelajar sekolah rendah,",
+   "wav_start": 564.69,
+   "wav_end": 568.42,
+   "out": 42.9
+  },
+  {
+   "source": "tvah",
+   "start": 568.4533,
+   "end": 569.5633,
+   "run": 8,
+   "text": "dia ikut kawan dia.",
+   "wav_start": 568.42,
+   "wav_end": 569.53,
+   "out": 46.6333
+  },
+  {
+   "source": "tvah",
+   "start": 570.2333,
+   "end": 571.1983,
+   "run": 9,
+   "text": "Trend ikut kawan.",
+   "wav_start": 570.2,
+   "wav_end": 571.165,
+   "out": 47.7333
+  },
+  {
+   "source": "tvah",
+   "start": 579.2783,
+   "end": 581.4833,
+   "run": 10,
+   "text": "dia rasa benda tu macam trend, dia pun buat.",
+   "wav_start": 579.245,
+   "wav_end": 581.45,
+   "out": 48.7
+  },
+  {
+   "source": "tvah",
+   "start": 583.3833,
+   "end": 588.1583,
+   "run": 11,
+   "text": "Sebenarnya punca-punca ni kita kena explore dulu lah untuk tengok apa yang menyebabkan terjadi macam tu.",
+   "wav_start": 583.35,
+   "wav_end": 588.125,
+   "out": 50.9
+  },
+  {
+   "source": "tvah",
+   "start": 589.6183,
+   "end": 592.2563,
+   "run": 12,
+   "text": "kalau kita ada satu tekanan kan, bebanan,",
+   "wav_start": 589.585,
+   "wav_end": 592.223,
+   "out": 55.7
+  },
+  {
+   "source": "tvah",
+   "start": 593.0333,
+   "end": 616.2033,
+   "run": 13,
+   "text": "saya boleh bagi analogi macam sebuah belon lah. Belon yang kita masukkan air. Air tu umpama kita punya stres lah, masalah keluarga ke, masalah kat tempat kerja ke, kehilangan orang tersayang ke, benda tu keep on masuk, keep on masuk, sampai belon tu bila dia dah besar, dia tak mampu nak tampung lagi, akhirnya dia meletup. Bila dia meletup tu lah kadang-kadang kita mengalami kesukaran untuk kawal impuls emosi kita.",
+   "wav_start": 593.0,
+   "wav_end": 616.17,
+   "out": 58.3333
+  },
+  {
+   "source": "tvah",
+   "start": 616.6433,
+   "end": 619.0283,
+   "run": 14,
+   "text": "Dari sudut klinikal, dari sudut neuroscience tu,",
+   "wav_start": 616.61,
+   "wav_end": 618.995,
+   "out": 81.5
+  },
+  {
+   "source": "tvah",
+   "start": 619.4533,
+   "end": 621.6483,
+   "run": 14,
+   "text": "bila kita ada perbuatan mencederakan diri ni",
+   "wav_start": 619.42,
+   "wav_end": 621.615,
+   "out": 83.9
+  },
+  {
+   "source": "tvah",
+   "start": 626.0033,
+   "end": 630.2133,
+   "run": 15,
+   "text": "badan kita ni dia akan menghasilkan satu kimia yang kita panggil sebagai endorfin.",
+   "wav_start": 625.97,
+   "wav_end": 630.18,
+   "out": 86.0667
+  },
+  {
+   "source": "tvah",
+   "start": 630.6183,
+   "end": 631.4333,
+   "run": 15,
+   "text": "Endorfin ni",
+   "wav_start": 630.585,
+   "wav_end": 631.4,
+   "out": 90.2667
+  },
+  {
+   "source": "tvah",
+   "start": 631.9883,
+   "end": 639.4933,
+   "run": 15,
+   "text": "dia dihasilkan dengan sangat banyak sekali. Endorfin ni dia bind, maksudnya dia akan lekat dengan opioid punya reseptor.",
+   "wav_start": 631.955,
+   "wav_end": 639.46,
+   "out": 91.0667
+  },
+  {
+   "source": "tvah",
+   "start": 639.8683,
+   "end": 642.3933,
+   "run": 15,
+   "text": "Maksudnya dia akan menghasilkan efek ketagihan.",
+   "wav_start": 639.835,
+   "wav_end": 642.36,
+   "out": 98.5667
+  },
+  {
+   "source": "tvah",
+   "start": 643.3183,
+   "end": 645.8233,
+   "run": 15,
+   "text": "So bila kita cederakan diri tu kita akan rasa lega sekejap.",
+   "wav_start": 643.285,
+   "wav_end": 645.79,
+   "out": 101.1
+  },
+  {
+   "source": "tvah",
+   "start": 652.0333,
+   "end": 656.4333,
+   "run": 16,
+   "text": "Tapi masalah tak hilang pun. Sebab kelegaan tu hanyalah sementara sahaja.",
+   "wav_start": 652.0,
+   "wav_end": 656.4,
+   "out": 103.6
+  },
+  {
+   "source": "tvah",
+   "start": 656.4333,
+   "end": 668.0633,
+   "run": 17,
+   "text": "So kajian juga menunjukkan bahawa tindakan cederakan diri ni sebenarnya dia boleh bagi kesan yang sama dengan pengambilan bahan terlarang. Rasa ketagihan tu. And then bila contoh pada masa akan datang,",
+   "wav_start": 656.4,
+   "wav_end": 668.03,
+   "out": 108.0
+  },
+  {
+   "source": "tvah",
+   "start": 670.1833,
+   "end": 682.1833,
+   "run": 18,
+   "text": "dia stres lagi, ada masalah lagi, jadi dia akan pilih untuk buat lagi benda tu. Sebab dia tahu benda tu boleh mendatangkan kelegaan dekat dia. Tapi sebenarnya tidak. Sangat-sangat tidak sihat. Dan boleh datangkan masalah lain pula pada masa akan datang.",
+   "wav_start": 670.15,
+   "wav_end": 682.15,
+   "out": 119.6333
+  },
+  {
+   "source": "tvah",
+   "start": 682.5783,
+   "end": 685.4533,
+   "run": 18,
+   "text": "Masalah tak settle, masalah ketagihan pula yang muncul.",
+   "wav_start": 682.545,
+   "wav_end": 685.42,
+   "out": 131.6333
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 2.6,
+ "overlays": [],
+ "total_duration_s": 137.133
+}

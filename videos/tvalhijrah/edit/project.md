@@ -10,8 +10,8 @@ Deliverables: `exports/TVALHIJRAH_SHORT_NN.mp4`, 1080×1920 @30, one host questi
 
 | # | Question (host) | Source | Est. final | Status |
 |---|---|---|---|---|
-| 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **rendered, awaiting QC** |
-| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:11–11:33 | ~2:20 (or 2 parts) | planned |
+| 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **approved, scheduled** (Metricool, 6 Dec 2026 17:40 MYT) |
+| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 2:17 | **rendered, awaiting QC** |
 | 03 | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | planned, optional |
 | 04 | Apa faktor pendorong utama? (trauma, depresi/anxiety, ADHD, autisme; Program Minda Sihat) | 14:34–17:30 | ~2:10 | planned |
 | 05 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
@@ -77,3 +77,45 @@ $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_01
   Local background removal was not available (onnxruntime-node failed to install), so the photo is full-bleed.
 - Title, description and hashtags: `exports/TVALHIJRAH_SHORT_01_description.txt` — only statements from the answer, no helplines.
 - Short 02 was started (large-v3 transcript of 485–700 s in `edit/q2/`) and then paused by the user for this packaging.
+
+## Short 01 scheduling (Metricool)
+- Brand "Dr Azren | Spread Positivity" (blogId 7812551). Two posts, both 6 Dec 2026 17:40 MYT: FB Reel + YouTube Short +
+  TikTok + Threads in one, Instagram Reel (fakrulazren) in a second (IG was connected to the brand later).
+- The MP4 is over the Drive connector's 10 MB upload limit, so the user uploaded it to Drive and shared the link; only
+  the thumbnail was uploaded from here.
+- Description replaced at the user's request with three short paragraphs, no hashtags
+  (`exports/TVALHIJRAH_SHORT_01_description.txt`).
+
+## Session 2 — Short 02 ("Kenapa sanggup menanggung sakit fizikal?")
+
+**Source shots** (s): station slide 494–500.2 → wide to 504.27 → host 504.27–517.17 → wide 517.17–526.73 →
+Dr single 526.73–589.3 → **station slides 589.3–618.8 (the whole balloon analogy)** → Dr single 619.1–654.73 →
+wide / host / wide 654.73–669.13 → Dr single 669.13–687.13. No name super; topic bug at x 1265–1710, y 780–935.
+
+**Cut** (`shorts/s02/spec.py`): 19 runs → 30 ranges, 393 words, 134.5 s speech + 2.6 s hold = 137.1 s; sync worst 0.1 ms.
+Kept as one video. Dropped: host lead-in and re-asks; the second "Sebenarnya"; "Sebenarnya pengalaman-pengalaman ini
+boleh terbentuk daripada contoh"; a stuttered false start before "kecederaan"; the false start "dia trend,"; the
+peer-invitation retelling ("Ada juga macam tu … macam best je kan"); "sebenarnya, contoh kita cederakan tangan kita
+kan," (method detail); "Memang ada kajian … rasa lega … mood … boost sekejap" (said again right after); the first of a
+doubled "bila dia stres lagi,". No word added or reordered; the rendered cut was re-transcribed (large-v3) and matches.
+Edges were set by hand from the energy envelope wherever the aligner landed inside a burst (see `{"start"/"end"}` pins).
+
+**Picture** (`shorts/s02/storyboard.py`): hook title alone for 1.8 s (the source opens on a station slide), then the
+question card with a framed window (wide → host → Dr Azren on the wide, new `qdr` layout) → medium + lower-third →
+"Punca" list 01–04 beside him → **full-screen balloon analogy** (covers the station slides: water = stress, three
+pressure tags, strain, burst, "sukar kawal impuls emosi") → "neuroscience" title that drops to head the panel →
+split screen with the endorphin / opioid-receptor diagram and "Lega sekejap / tak hilang" cards → full-screen
+"hanyalah SEMENTARA sahaja" and the study card (cover the wide/host shots) → split screen with the loop
+(stres lagi → buat lagi → kelegaan) → punch-in on "Tapi sebenarnya tidak" → full-screen closing line + end card.
+Standing QC preferences applied: no helplines, no "Dijawab oleh" row, bed 17 dB under the voice.
+
+**Lessons**
+- `fromTo` in a paused timeline renders its *from* state immediately: a burst/glow that starts at `opacity:1` sits on
+  screen from frame 0 until its tween. Give those `immediateRender:false` (splash drops, rings, glows).
+- A glide between a full-screen card (`off`, scale 1.0) and a window slides the station bug through the frame and
+  stretches the seam scrim. Hand over through `offs` (the split window at opacity 0): cut to it on the source cut, then
+  fade. Layout changes on a source cut are cuts; a punch-in (`close`) is a cut on the first frame of its caption page.
+- A caption page keeps the position of the span it started in: put layout changes on page boundaries.
+- A `transformOrigin` given only inside a tween is not applied at frame 0; put it in CSS (frame 0 is the thumbnail).
+
+**Credits used: none.**
