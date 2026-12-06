@@ -118,4 +118,27 @@ Standing QC preferences applied: no helplines, no "Dijawab oleh" row, bed 17 dB 
 - A caption page keeps the position of the span it started in: put layout changes on page boundaries.
 - A `transformOrigin` given only inside a tween is not applied at frame 0; put it in CSS (frame 0 is the thumbnail).
 
+**Audio** (`pipeline/finish.sh`): same chain as Short 01. Bed 16.7 dB under the voice, master −14.0 LUFS, true peak
+−1.4 dBTP, LRA 1.7 LU; export audio measured 0.0 ms off the cut. Every layout change checked frame by frame against
+the source cuts (frames 161, 223, 437, 1671, 2517, 3589, 3791).
+
+**Export**: `exports/TVALHIJRAH_SHORT_02.mp4` — 1080×1920, 30 fps, 137.1 s (2:17), 97 MB.
+
+### Rebuild
+```bash
+P=videos/tvalhijrah; S=$P/shorts/s02
+.venv/bin/python $P/pipeline/align.py $S && .venv/bin/python $P/pipeline/edl.py $S && $P/pipeline/prep.sh $S
+.venv/bin/python tools/track_face.py $P/raw/interview.mp4 --start 504.30 --end 506.50 -o $S/face_host.json
+.venv/bin/python tools/track_face.py $P/raw/interview.mp4 --start 526.78 --end 589.25 --step 0.1 -o $S/face_dr1.json
+.venv/bin/python tools/track_face.py $P/raw/interview.mp4 --start 619.15 --end 654.70 --step 0.1 -o $S/face_dr2.json
+.venv/bin/python tools/track_face.py $P/raw/interview.mp4 --start 669.17 --end 687.10 --step 0.1 -o $S/face_dr3.json
+.venv/bin/python $S/storyboard.py
+(cd $S/comp && npx --yes hyperframes lint && npx --yes hyperframes render . -o ../render.mp4 --quality delivery)
+$P/pipeline/finish.sh $S TVALHIJRAH_SHORT_02
+```
+
+### Open for QC (user)
+- Length: one 2:17 video (default). Could be split into "punca" and "endorfin → ketagihan" parts if preferred.
+- Still open from Short 01: survey name on screen, "bismillahirrahmanirrahim", Q3 bonus short, Klinik Nisa CTA.
+
 **Credits used: none.**
