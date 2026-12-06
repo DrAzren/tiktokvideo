@@ -11,7 +11,7 @@ Deliverables: `exports/TVALHIJRAH_SHORT_NN.mp4`, 1080×1920 @30, one host questi
 | # | Question (host) | Source | Est. final | Status |
 |---|---|---|---|---|
 | 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **approved, scheduled** (Metricool, 6 Dec 2026 17:40 MYT) |
-| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 2:17 | **rendered, awaiting QC** |
+| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 1:56 | **recut delivered, awaiting QC** |
 | 03 | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | planned, optional |
 | 04 | Apa faktor pendorong utama? (trauma, depresi/anxiety, ADHD, autisme; Program Minda Sihat) | 14:34–17:30 | ~2:10 | planned |
 | 05 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
@@ -138,7 +138,7 @@ $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_02
 ```
 
 ### Open for QC (user)
-- Length: one 2:17 video (default). Could be split into "punca" and "endorfin → ketagihan" parts if preferred.
+- Length: one video (2:17 in v1, 1:56 after the recut). Could be split into "punca" and "endorfin → ketagihan" parts if preferred.
 - Still open from Short 01: survey name on screen, "bismillahirrahmanirrahim", Q3 bonus short, Klinik Nisa CTA.
 
 **Credits used: none.**
@@ -166,3 +166,11 @@ banyak sekali."; leave "kesan yang sama" as spoken and put the nuance in the des
 
 **Storyboard**: camera-change beats are now mapped from source frames (`src_frame`) instead of hard-coded cut frames,
 so a recut does not move them; the "SEMENTARA" card now comes in as a cut on the range boundary.
+
+**Export (recut)**: `exports/TVALHIJRAH_SHORT_02.mp4` — 1080×1920, 30 fps, 3481 frames, 116.1 s (1:56), 85.6 MB;
+−14.0 LUFS, LRA 1.6 LU, peak −1.5 dBFS, music 16.7 dB under voice. Checked on the export: audio offset vs `cut.mp4`
+0.0 ms at 10 / 60 / 100 s; layout changes land on frames 146, 208, 379, 1440, 2659, 2979, 3171, 3324 (one frame
+before each still shows the previous layout); 26-frame spot sheet clean. The v1 export (137.1 s) is overwritten.
+
+**Open**: the tight joins could only be checked by level and by re-transcription, not by ear — the user should
+listen for any join that feels clipped. Credits used: none.
