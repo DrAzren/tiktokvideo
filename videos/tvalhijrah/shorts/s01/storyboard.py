@@ -353,7 +353,6 @@ c.add(f"""
     <img src="avatar_end.jpg" class="ava" style="width:84px;height:84px" alt="" />
     <div><div class="by2" style="font-size:40px">Dr Azren <span style="font-size:30px">· Doktor Psikiatri</span></div><div class="credit" style="font-size:22px;margin-top:4px">Sumber: Assalamualaikum · TV AlHijrah</div></div>
   </div>
-  <div class="abs glass fhelp" id="fin-help" style="left:60px;top:1466px;width:960px">Perlukan sokongan? <b>Talian HEAL 15555</b> · Befrienders KL <b>03-7627 2929</b></div>
 </div>
 """, f"""
 .fsm{{font-weight:700;font-size:44px;color:{MUTED};}}
@@ -361,8 +360,7 @@ c.add(f"""
 .fbig b{{font-size:178px;letter-spacing:-.02em;line-height:1;display:inline-block;}} .cy{{color:{CYAN};}} .ye{{color:{YELLOW};}}
 .fmid{{display:flex;align-items:center;gap:22px;font-weight:700;font-size:50px;color:{WHITE};}}
 .fmid em{{font-family:{SERIF};font-style:italic;font-size:70px;color:{WHITE};}}
-#fin-mtxt, #fin-b1a, #fin-b1b, #fin-by, #fin-help{{opacity:0;}} #fin-b1a{{display:inline-block;}}
-.fhelp{{padding:16px 22px;font-weight:700;font-size:27px;text-align:center;border-radius:20px;color:{MUTED};}} .fhelp b{{color:{WHITE};font-weight:800;}}
+#fin-mtxt, #fin-b1a, #fin-b1b, #fin-by{{opacity:0;}} #fin-b1a{{display:inline-block;}}
 """)
 c.show("#fin", t_fin, None)
 c.js(f"tl.fromTo('#fin-chip, #fin-a0, #fin-a1', {{opacity:0, y:40}}, {{opacity:1, y:0, duration:0.42, ease:'power3.out', stagger:0.06}}, {t_fin});",
@@ -372,8 +370,7 @@ c.js(f"tl.fromTo('#fin-chip, #fin-a0, #fin-a1', {{opacity:0, y:40}}, {{opacity:1
      f"tl.fromTo('#fin-b1a', {{opacity:0, y:40}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T('D3:100', LEAD)});",
      f"tl.fromTo('#fin-b1b', {{opacity:0, y:60, scale:0.8}}, {{opacity:1, y:0, scale:1, duration:0.5, ease:'back.out(1.8)', transformOrigin:'0% 100%'}}, {T('D3:101', LEAD)});",
      f"tl.to('#fin-storm', {{strokeDashoffset:0, duration:1.1, ease:'power2.inOut'}}, {T('D3:101')});",
-     f"tl.fromTo('#fin-by', {{opacity:0, y:26}}, {{opacity:1, y:0, duration:0.45, ease:'power3.out'}}, {qf(c.speech_end + 0.35)});",
-     f"tl.fromTo('#fin-help', {{opacity:0, y:26}}, {{opacity:1, y:0, duration:0.45, ease:'power3.out'}}, {qf(c.speech_end + 0.75)});")
+     f"tl.fromTo('#fin-by', {{opacity:0, y:26}}, {{opacity:1, y:0, duration:0.45, ease:'power3.out'}}, {qf(c.speech_end + 0.35)});")
 c.sfx(t_fin - 0.9, "riser")
 c.sfx(t_fin, "hit")
 c.sfx(T("D3:101", LEAD), "hit")

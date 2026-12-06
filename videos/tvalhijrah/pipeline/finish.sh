@@ -2,9 +2,9 @@
 # Audio + export for one short: polished voice + SFX cues + a quiet synthesized bed, mastered to
 # -14 LUFS / -1 dBTP over the rendered picture (video stream is copied, not re-encoded).
 #
-#   pipeline/finish.sh shorts/s01 TVALHIJRAH_SHORT_01 [bed_lufs=-21] [key=D] [seed=5]
+#   pipeline/finish.sh shorts/s01 TVALHIJRAH_SHORT_01 [bed_lufs=-17.5] [key=D] [seed=5]
 set -euo pipefail
-S=$(cd "$1" && pwd); NAME=$2; BED=${3:--21}; KEY=${4:-D}; SEED=${5:-5}
+S=$(cd "$1" && pwd); NAME=$2; BED=${3:--17.5}; KEY=${4:-D}; SEED=${5:-5}
 ROOT=$(cd "$(dirname "$0")/../../.." && pwd); PY=$ROOT/.venv/bin/python; T=$ROOT/tools
 OUT=$ROOT/videos/tvalhijrah/exports; mkdir -p "$OUT"
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$S/render.mp4")

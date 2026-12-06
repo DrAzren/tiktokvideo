@@ -39,7 +39,8 @@ The station's name super (source 192.9–200.5 s) is pushed out of frame by a ti
 down; its topic bug is outside every crop.
 
 **Audio** (`pipeline/finish.sh`): `enhance_speech.py` voice, synthesized SFX (`tools/synth_sfx.py`), synthesized
-bed (`ambient_bed.py`, D, 72 bpm) 20.5 dB under the voice, master −14.0 LUFS, true peak −1.3 dBTP.
+bed (`ambient_bed.py`, D, 72 bpm) 17 dB under the voice (raised from 20.5 dB at QC), master −14.0 LUFS,
+true peak −1.3 dBTP.
 
 **Brand**: navy #0A1730 / ink #071226, cyan #2DD4F0 (clinical terms), warm yellow #FFCB45 (emphasis), white;
 Plus Jakarta Sans + Instrument Serif italic accent.
@@ -48,8 +49,6 @@ Plus Jakarta Sans + Instrument Serif italic accent.
 
 ### Open for QC (user)
 - Survey named on screen as "Morbidity Survey 2022 (NHMS)" — he says it quickly; confirm the name.
-- End card carries a helpline strip (Talian HEAL 15555, Befrienders KL 03-7627 2929). It is an addition, not his
-  words — keep, change or remove.
 - Restore "bismillahirrahmanirrahim" at the top of the answer?
 - Q2 as one ~2:20 video, or split into punca / endorfin parts?
 - Q3 (no host question) as a 22 s bonus short, or skip?
@@ -65,3 +64,7 @@ $P/pipeline/prep.sh $S
 (cd $S/comp && npx --yes hyperframes lint && npx --yes hyperframes render . -o ../render.mp4 --quality delivery)
 $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_01
 ```
+
+## QC round 1 (user)
+- Remove the Talian HEAL / Befrienders strip from the end card — done; do not add helplines to later shorts.
+- Music a little louder — bed raised 3.5 dB (now 17 dB under the voice); `finish.sh` default is −17.5 LUFS.
