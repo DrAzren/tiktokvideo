@@ -9,7 +9,7 @@ Also reports how far the music sits below the voice during speech vs. pauses, so
 the balance is measured, not guessed.
 
 Usage:
-    python tools/mix_music.py <video.mp4> <bed.wav> -o <out.mp4> [--bed-lufs -20] [--fade-out 2.5]
+    python tools/mix_music.py <video.mp4> <bed.wav> -o <out.mp4> [--bed-lufs -20] [--fade-out 2.5] [--tp -1]
 """
 
 from __future__ import annotations
@@ -25,7 +25,6 @@ import soundfile as sf
 
 MUSIC_EQ = "highpass=f=120:poles=2,equalizer=f=320:t=q:w=1.2:g=-4"  # phone speakers lose <300Hz anyway
 DUCK = "sidechaincompress=threshold=0.05:ratio=4:attack=30:release=600:knee=6:makeup=1"
-TARGET = "I=-14:TP=-1:LRA=11"
 
 
 def ff(*args: str) -> str:
@@ -44,8 +43,10 @@ def main() -> None:
     ap.add_argument("-o", "--output", required=True)
     ap.add_argument("--bed-lufs", type=float, default=-20.0, help="undocked bed loudness")
     ap.add_argument("--fade-out", type=float, default=2.5)
+    ap.add_argument("--tp", type=float, default=-1.0, help="true-peak ceiling before AAC (the encoder can overshoot ~0.3 dB)")
     args = ap.parse_args()
 
+    TARGET = f"I=-14:TP={args.tp}:LRA=11"
     dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                          "-of", "csv=p=0", args.video], text=True))
     gain = args.bed_lufs - integrated_lufs(args.bed, MUSIC_EQ)

@@ -1,0 +1,212 @@
+{
+ "version": 1,
+ "sources": {
+  "tvah": "/home/user/tiktokvideo/videos/tvalhijrah/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "tvah",
+   "start": 159.0883,
+   "end": 163.5833,
+   "run": 0,
+   "text": "kita menganggapkan mereka yang suka mencederakan diri di kalangan remaja ini, kadang-kadang",
+   "wav_start": 159.055,
+   "wav_end": 163.55,
+   "out": 0.0
+  },
+  {
+   "source": "tvah",
+   "start": 164.0533,
+   "end": 165.1283,
+   "run": 0,
+   "text": "melabelkan",
+   "wav_start": 164.02,
+   "wav_end": 165.095,
+   "out": 4.4667
+  },
+  {
+   "source": "tvah",
+   "start": 166.4333,
+   "end": 167.8583,
+   "run": 1,
+   "text": "ataupun ada kata mengada-ngada,",
+   "wav_start": 166.4,
+   "wav_end": 167.825,
+   "out": 5.5333
+  },
+  {
+   "source": "tvah",
+   "start": 173.2283,
+   "end": 175.3183,
+   "run": 2,
+   "text": "apa definisi sebenar perbuatan ini?",
+   "wav_start": 173.195,
+   "wav_end": 175.285,
+   "out": 6.9667
+  },
+  {
+   "source": "tvah",
+   "start": 185.2733,
+   "end": 191.7733,
+   "run": 3,
+   "text": "sebenarnya mungkin akan ada satu stigma yang saya nak highlight kat sini, yang mungkin masyarakat semua perlu tahu, bahawa",
+   "wav_start": 185.24,
+   "wav_end": 191.74,
+   "out": 9.0667
+  },
+  {
+   "source": "tvah",
+   "start": 192.0833,
+   "end": 194.5733,
+   "run": 3,
+   "text": "tindakan untuk mencederakan diri ini",
+   "wav_start": 192.05,
+   "wav_end": 194.54,
+   "out": 15.5667
+  },
+  {
+   "source": "tvah",
+   "start": 195.1633,
+   "end": 202.3233,
+   "run": 3,
+   "text": "tidak semestinya dengan niat nak mengada-ngada, ataupun nak perhatian, ataupun dengan niat nak mengakhiri riwayatnya.",
+   "wav_start": 195.13,
+   "wav_end": 202.29,
+   "out": 18.0667
+  },
+  {
+   "source": "tvah",
+   "start": 205.0183,
+   "end": 212.1983,
+   "run": 4,
+   "text": "dalam istilah psikiatri ini, tindakan sebegini kita panggil sebagai non-suicidal self-injury, NSSI.",
+   "wav_start": 204.985,
+   "wav_end": 212.165,
+   "out": 25.2333
+  },
+  {
+   "source": "tvah",
+   "start": 213.9133,
+   "end": 215.1733,
+   "run": 5,
+   "text": "dekat Malaysia ni,",
+   "wav_start": 213.88,
+   "wav_end": 215.14,
+   "out": 32.4
+  },
+  {
+   "source": "tvah",
+   "start": 216.6633,
+   "end": 226.2383,
+   "run": 5,
+   "text": "1 daripada 10 remaja di kalangan pelajar sekolah rendah dan sekolah menengah ada perbuatan ni. Dan majoriti di kalangan young adults lah, dalam",
+   "wav_start": 216.63,
+   "wav_end": 226.205,
+   "out": 33.6667
+  },
+  {
+   "source": "tvah",
+   "start": 226.6633,
+   "end": 228.5583,
+   "run": 5,
+   "text": "Morbidity Survey 2022",
+   "wav_start": 226.63,
+   "wav_end": 228.525,
+   "out": 43.2333
+  },
+  {
+   "source": "tvah",
+   "start": 231.1833,
+   "end": 234.1933,
+   "run": 6,
+   "text": "Non-suicidal self-injury ini merujuk kepada tindakan",
+   "wav_start": 231.15,
+   "wav_end": 234.16,
+   "out": 45.1333
+  },
+  {
+   "source": "tvah",
+   "start": 234.5233,
+   "end": 240.9133,
+   "run": 6,
+   "text": "mencederakan tubuh badan sendiri dengan sengaja, tanpa niat untuk mengakhiri riwayat.",
+   "wav_start": 234.49,
+   "wav_end": 240.88,
+   "out": 48.1667
+  },
+  {
+   "source": "tvah",
+   "start": 244.9833,
+   "end": 249.1383,
+   "run": 7,
+   "text": "Tapi selalunya kalau kita tengok dalam kes macam ini, mereka mungkin",
+   "wav_start": 244.95,
+   "wav_end": 249.105,
+   "out": 54.5333
+  },
+  {
+   "source": "tvah",
+   "start": 252.0233,
+   "end": 256.9433,
+   "run": 8,
+   "text": "mengalami fasa emosi yang sangat kuat, yang mereka tak dapat nak kontrol diri mereka itu,",
+   "wav_start": 251.99,
+   "wav_end": 256.91,
+   "out": 58.7
+  },
+  {
+   "source": "tvah",
+   "start": 257.2333,
+   "end": 261.5033,
+   "run": 8,
+   "text": "ataupun tak ada tempat nak meluahkan, ataupun rasa macam diri mereka",
+   "wav_start": 257.2,
+   "wav_end": 261.47,
+   "out": 63.6
+  },
+  {
+   "source": "tvah",
+   "start": 262.4333,
+   "end": 268.6933,
+   "run": 8,
+   "text": "feels like a rejection ke, like a failure ke. Jadi bila mereka terjadi macam itu, mungkin",
+   "wav_start": 262.4,
+   "wav_end": 268.66,
+   "out": 67.8667
+  },
+  {
+   "source": "tvah",
+   "start": 269.2333,
+   "end": 272.6933,
+   "run": 8,
+   "text": "tak ada cara yang mereka boleh buat untuk menanganinya. Mereka menggunakan",
+   "wav_start": 269.2,
+   "wav_end": 272.66,
+   "out": 74.1333
+  },
+  {
+   "source": "tvah",
+   "start": 273.2133,
+   "end": 274.5333,
+   "run": 8,
+   "text": "kesakitan fizikal itu",
+   "wav_start": 273.18,
+   "wav_end": 274.5,
+   "out": 77.6
+  },
+  {
+   "source": "tvah",
+   "start": 278.2983,
+   "end": 281.7533,
+   "run": 9,
+   "text": "untuk dia mengalihkan kesakitan emosi dia itu.",
+   "wav_start": 278.265,
+   "wav_end": 281.72,
+   "out": 78.9333
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 2.6,
+ "overlays": [],
+ "total_duration_s": 85.0
+}

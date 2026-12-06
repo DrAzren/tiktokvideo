@@ -4,9 +4,12 @@
 #   scripts/setup.sh              core pipeline (cut, graphics)
 #   scripts/setup.sh --captions   + CPU torch/torchaudio (MMS forced alignment) and a built
 #                                 hyperframes checkout at ~/hyperframes (embedded-captions needs it)
+#   scripts/setup.sh --reframe    + mediapipe face tracking (tools/track_face.py) for turning 16:9
+#                                 footage into tracked 9:16 framings; combine flags freely
 set -euo pipefail
 ROOT="$(cd "$(dirname "$0")/.." && pwd)"
-CAPTIONS=0; [ "${1:-}" = "--captions" ] && CAPTIONS=1
+CAPTIONS=0; REFRAME=0
+for a in "$@"; do case "$a" in --captions) CAPTIONS=1;; --reframe) REFRAME=1;; esac; done
 
 if ! command -v ffmpeg >/dev/null; then
   if command -v brew >/dev/null; then brew install ffmpeg
@@ -44,6 +47,16 @@ if [ "$CAPTIONS" = 1 ]; then
     chmod +x ~/bin/headless_shell_nosandbox
     echo "export PUPPETEER_EXECUTABLE_PATH=~/bin/headless_shell_nosandbox HYPERFRAMES_BROWSER_PATH=$HS"
   fi
+fi
+
+if [ "$REFRAME" = 1 ]; then
+  uv pip install -q --python .venv/bin/python mediapipe opencv-python-headless
+  # mediapipe loads libEGL/libGLES even for CPU inference
+  if command -v apt-get >/dev/null && ! ldconfig -p | grep -q libEGL.so.1; then
+    SUDO=""; [ "$(id -u)" -ne 0 ] && SUDO="sudo"
+    $SUDO apt-get install -y -qq libegl1 libgles2
+  fi
+  .venv/bin/python -c "import mediapipe, cv2" && echo "face tracking OK (tools/track_face.py)"
 fi
 
 node_major="$(node -p 'process.versions.node.split(".")[0]' 2>/dev/null || echo 0)"

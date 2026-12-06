@@ -28,3 +28,9 @@ videos/**
 !videos/*/yt/package/captions_ms.srt
 !videos/*/yt/package/thumb/*.html
 !videos/*/yt/package/thumb/*.cjs
+!videos/*/pipeline/*.sh
+!videos/*/brand/fonts/*.woff2
+!videos/*/shorts/*/edl.json
+!videos/*/shorts/*/aligned.json
+!videos/*/shorts/*/sfx.json
+!videos/*/brand/vendor/*.js

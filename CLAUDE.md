@@ -26,9 +26,12 @@ music-to-video, …) that are not vendored here; install one with
 
 ```bash
 scripts/setup.sh          # ffmpeg, .venv with video-use deps, hyperframes CLI check, .env
+scripts/setup.sh --captions --reframe   # + forced alignment, built hyperframes checkout, face tracking
 ```
 
 - Use `.venv/bin/python` for every video-use helper.
+- `faster-whisper` with a newer PyAV fails on file paths (`metadata_errors`); `tools/transcribe_fw.py` feeds it
+  16 kHz WAV samples instead, so always hand it the extracted `audio.wav`.
 - HyperFrames runs via `npx --yes hyperframes …` (needs Node 22+). `embedded-captions` additionally
   needs a **built checkout**: `scripts/setup.sh --captions` clones + builds it at `~/hyperframes`.
   Export before any HyperFrames render/snapshot/caption script:
@@ -148,6 +151,26 @@ if the user hasn't given a brand.
   Higgsfield sandbox; that is a policy bypass.
 - Voice polish: `tools/enhance_speech.py` (ffmpeg only). There is no neural de-reverb here, so for an
   echoey room ask the user to run Adobe Podcast on the audio and hand it back.
+
+### 4c. 9:16 shorts from a 16:9 multi-camera interview (worked example: `videos/tvalhijrah/`)
+- One short per host question. `pipeline/align.py` + `edl.py` read a per-short `spec.py` (islands with wording
+  hypotheses, `KEEP` runs of word ids) → `edl.json` + `cut_words.json`; `pipeline/prep.sh` renders the cut, checks
+  sync and builds the comp assets; `pipeline/kit.py` + a per-short `storyboard.py` write one HyperFrames
+  composition (reframing, captions, graphics, SFX cue list); `pipeline/finish.sh` mixes and exports.
+- **Reframing is not a centre crop.** Track the face per shot (`tools/track_face.py`, `scripts/setup.sh --reframe`),
+  then animate a camera wrapper so the face lands on a layout point: speaker to the side he is *not* looking at,
+  captions in the headroom, graphics in the freed space; split screen and picture-in-picture for infographics.
+  Pre-upscale the cut ×1.5 (lanczos) so 1.5–1.8× punch-ins stay crisp. Re-anchor the camera on every jump cut and
+  switch layout on the cut frame, never one frame off: compare `cut.mp4` and the render frame by frame at each cut.
+- **Station graphics burned into the source** (topic bug, name super): time them from the source, choose crops that
+  leave them outside the frame, and cover only what is left, only while it is up. A blanket bottom scrim hides the
+  speaker's hands.
+- **`ffmpeg -ss` vs a from-start decode can differ by one frame** when the audio stream has an edit-list skip
+  (`check_sync` then shows a constant +33 ms on every range). Measure it once, set `SEEK_BIAS` in the EDL builder
+  and pass `--seek-bias-ms` to `check_sync.py`.
+- A chip or label over footage needs a solid backing (`.chip.solid`); translucent fills vanish on a bright set.
+- SFX: `tools/synth_sfx.py` turns the storyboard's `sfx.json` into a quiet synthesized track (no samples needed).
+  `mix_music.py --tp -1.5` leaves room for AAC overshoot so the export stays under −1 dBTP.
 
 ### 5. Captions (embedded-captions)
 - Input: `graphics/output.mp4` (or `edit/cut.mp4` if no graphics). Work dir: `videos/<p>/captions/`.

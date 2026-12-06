@@ -37,8 +37,16 @@ def main() -> None:
         return
 
     model = WhisperModel(args.model, device="cpu", compute_type="int8")
+    # Newer PyAV dropped a keyword faster-whisper's decoder passes, so feed 16 kHz mono WAVs
+    # in as samples; anything else still goes through the built-in decoder.
+    audio: object = str(args.input)
+    if args.input.suffix.lower() == ".wav":
+        import soundfile as sf
+        samples, sr = sf.read(str(args.input), dtype="float32", always_2d=True)
+        if sr == 16000:
+            audio = samples.mean(axis=1)
     segments, info = model.transcribe(
-        str(args.input),
+        audio,
         language=args.language,
         word_timestamps=True,
         vad_filter=False,

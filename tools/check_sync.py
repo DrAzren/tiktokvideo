@@ -34,6 +34,9 @@ def main() -> None:
     ap.add_argument("edl", type=Path)
     ap.add_argument("rendered")
     ap.add_argument("--tolerance-ms", type=float, default=25)
+    ap.add_argument("--seek-bias-ms", type=float, default=0,
+                    help="constant offset between a from-start decode of the source and a seek into it "
+                         "(an audio edit-list skip, e.g. 33.3); subtracted from every lag")
     args = ap.parse_args()
 
     edl = json.loads(args.edl.read_text())
@@ -54,6 +57,7 @@ def main() -> None:
             lo = max(0, int((t_out + 0.05) * SR) - w)
             win = out[lo:int((t_out + 0.05 + m) * SR) + w]
             lag = (int(np.argmax(np.correlate(win, ref, mode="valid"))) + lo) / SR - (t_out + 0.05)
+            lag -= args.seek_bias_ms / 1000
             worst = max(worst, abs(lag))
             print(f"range {i:3d} @ {t_out:7.2f}s  lag {lag * 1000:+6.1f} ms")
         t_out += d
