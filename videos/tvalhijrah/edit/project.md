@@ -68,3 +68,5 @@ $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_01
 ## QC round 1 (user)
 - Remove the Talian HEAL / Befrienders strip from the end card — done; do not add helplines to later shorts.
 - Music a little louder — bed raised 3.5 dB (now 17 dB under the voice); `finish.sh` default is −17.5 LUFS.
+- Remove the "Dijawab oleh Dr Azren" row from the opening question card — done; later shorts open with the
+  question card only (chip, title, host window, captions).

@@ -97,10 +97,6 @@ c.add(f"""
     <div class="qt2">sekadar <span class="qhl" id="qc-hl">mengada-ngada<i id="qc-ul"></i></span><span class="qm">?</span></div>
   </div>
   <div id="qc-host" class="abs tag" style="left:84px;top:1160px">Dewita Susila <b>· Hos</b></div>
-  <div id="qc-by" class="abs" style="left:60px;top:1418px;width:960px;display:flex;align-items:center;gap:22px">
-    <img src="avatar.jpg" class="ava" alt="" />
-    <div><div class="by1">Dijawab oleh</div><div class="by2">Dr Azren <span>· Doktor Psikiatri</span></div></div>
-  </div>
 </div>
 """, f"""
 .credit{{font-weight:700;font-size:25px;letter-spacing:.06em;color:{MUTED};text-transform:uppercase;}}
@@ -123,7 +119,6 @@ c.js(
     f"tl.to('#qc-host', {{opacity:0, duration:0.2, ease:'power2.in'}}, {qf(t_wide - 0.2)});",
     # hand over to the answer: the card clears upward while the window opens onto Dr Azren
     f"tl.to('#qc-top, #qc-title', {{y:-70, opacity:0, duration:0.36, ease:'power3.in', stagger:0.04}}, {qf(t_dr - 0.2)});",
-    f"tl.to('#qc-by', {{y:60, opacity:0, duration:0.3, ease:'power3.in'}}, {qf(t_dr - 0.12)});",
 )
 c.sfx(T("H1:39", LEAD), "tick")
 c.sfx(t_dr - 0.12, "whoosh")
