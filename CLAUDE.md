@@ -169,6 +169,10 @@ if the user hasn't given a brand.
   (`check_sync` then shows a constant +33 ms on every range). Measure it once, set `SEEK_BIAS` in the EDL builder
   and pass `--seek-bias-ms` to `check_sync.py`.
 - A chip or label over footage needs a solid backing (`.chip.solid`); translucent fills vanish on a bright set.
+- **Filler pass** (`pipeline/edl.py`): `spec.DROP` cuts padding words one by one; `MAX_PAUSE`/`MAX_SNAP_IN`/
+  `STRICT_EDGES` close the pauses. A close handheld mic makes "emm"/breaths before a sentence and drawn final vowels
+  as loud as speech (−32…−25 dB), so they never register as silence: trim by distance from the aligned word edge,
+  not by a quiet threshold. Verify by transcribing the assembled cut (large-v3, no prompt) before rendering picture.
 - SFX: `tools/synth_sfx.py` turns the storyboard's `sfx.json` into a quiet synthesized track (no samples needed).
   `mix_music.py --tp -1.5` leaves room for AAC overshoot so the export stays under −1 dBTP.
 

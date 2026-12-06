@@ -142,3 +142,27 @@ $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_02
 - Still open from Short 01: survey name on screen, "bismillahirrahmanirrahim", Q3 bonus short, Klinik Nisa CTA.
 
 **Credits used: none.**
+
+## QC round 2 — Short 02 recut (user: fact-check + "remove all filler words and pauses")
+
+**Fact-check** (user asked whether the endorphin statement holds): β-endorphin binding opioid receptors is textbook;
+"dihasilkan dengan sangat banyak sekali" has no direct support (baseline CSF β-endorphin is *lower* in NSSI, Stanley
+2010; salivary study Störkel 2021), and "kesan yang sama" with substances is stronger than the literature ("similar
+features"; addictive model still debated). Decision: cut the one sentence "Endorfin ni dia dihasilkan dengan sangat
+banyak sekali."; leave "kesan yang sama" as spoken and put the nuance in the description
+(`exports/TVALHIJRAH_SHORT_02_description.txt`).
+
+**Recut** (`shorts/s02/spec.py`: `DROP`, pace settings, pins): 137.1 s → 116.0 s, 30 → 65 ranges.
+- Dropped word by word: "Sebenarnya" ×2 (sentence openers), "sebenarnya" (mid-sentence, before "dia boleh bagi kesan"),
+  "kan" ×3, "lah" ×6 (+ "tu lah" after "Bila dia meletup"), "So" ×2, "And then", "contoh", "ataupun" after
+  "Yang ketiga,". Kept: "Tapi sebenarnya tidak" (carries meaning), "mungkin", "maksudnya", and enclitics that belong
+  to the phrase ("belon tu", "kelegaan tu", "keluarga ke").
+- Every gap over 0.16 s closed. What the first pass missed: the speaker holds the mic close, so sentences start with
+  0.2–0.3 s of "emm" / loud breath at −32…−25 dB, and many words end on a drawn vowel ("kenaaa", "yang aaa"). Neither is
+  ever "quiet", so the energy-snap never cut them. New edge rules (`STRICT_EDGES`): at most 90 ms of lead-in before a
+  word, a tail ends where the level picks up again (but keeps 70 ms of the last vowel), air after a word stops where
+  the next sound starts.
+- Verified by assembling the cut audio and transcribing it with large-v3 (no prompt): text matches, no padding left.
+
+**Storyboard**: camera-change beats are now mapped from source frames (`src_frame`) instead of hard-coded cut frames,
+so a recut does not move them; the "SEMENTARA" card now comes in as a cut on the range boundary.

@@ -103,11 +103,11 @@ pages = c.captions(
     spans=[(0, t_dr, "q"), (t_dr, t_bal, "top"), (t_bal, t_ns, "low"), (t_ns, t_neuro, None), (t_neuro, t_temp, "seam"),
            (t_temp, t_study, None), (t_study, t_cycle, "low"), (t_cycle, t_close, "seam"), (t_close, t_fin, "top"), (t_fin, END, None)],
     marks=marks,
-    breaks={"H1:15", "H1:23", "D1:1", "D1:3", "D1:9", "D1:14", "D1:21", "D2:14", "D2:17", "D2:24", "D2:29", "D2:33", "D2:40", "D3:3", "D3:8",
+    breaks={"H1:15", "H1:23", "D1:1", "D1:3", "D1:9", "D1:14", "D2:14", "D2:17", "D2:24", "D2:29", "D2:33", "D2:40", "D3:3", "D3:8",
             "D3:12", "D3:20", "D3:26", "D4a:4", "D4a:9", "D4a:13", "D4b:0", "D4t:0", "D4c:23", "D4c:29", "D5:3", "D5:8", "D5:12",
             "D5:27", "D5:31", "D5:35", "D5:40", "D5:47", "D5:50", "D5:55", "D5:59", "D5:64", "D5:67", "D5:74", "D5:80", "D5:83",
             "D5:88", "D5:92", "D7:10", "D7:21", "D7:27", "D7:32", "D7:42", "D7:45", "D7:50", "D7:57", "D7:66", "D7:91",
-            "D9:5", "D9:10", "D9:16", "D9:20", "D9:25", "D9:27", "D9:38", "D9:41", "D9:45", "D9:50", "D9:55", "D9:63", "D9:66",
+            "D9:5", "D9:10", "D9:16", "D9:20", "D9:25", "D9:38", "D9:41", "D9:45", "D9:50", "D9:55", "D9:63", "D9:66",
             "D9:72"},
 )
 
@@ -462,18 +462,18 @@ c.js(f"tl.to('#tp-bar', {{opacity:1, duration:0.2, ease:'power2.out'}}, {T('D7:1
 c.sfx(t_temp, "whoosh")
 c.sfx(T("D7:100", LEAD), "hit")
 
-c.show("#st", t_study, t_cycle + 0.25, fade_out=0)
+c.show("#st", t_study, t_cycle, fade_out=0)
 c.js(f"tl.fromTo('#st-chip', {{opacity:0, scale:0.6}}, {{opacity:1, scale:1, duration:0.34, ease:'back.out(2)', transformOrigin:'0% 50%'}}, {T('D9:1', LEAD)});")
 for el, wid in (("0", "D9:5"), ("1", "D9:11"), ("2", "D9:14"), ("3", "D9:17"), ("4", "D9:18"), ("5", "D9:20"), ("6", "D9:21")):
     c.js(f"tl.fromTo('#st-{el}', {{opacity:0, y:44}}, {{opacity:1, y:0, duration:0.4, ease:'power3.out'}}, {T(wid, LEAD)});")
 c.js(f"tl.fromTo('#st-rule', {{scaleX:0}}, {{scaleX:1, duration:0.5, ease:'power3.inOut'}}, {T('D9:20', 0.3)});",
      f"tl.to('#st-loop', {{strokeDashoffset:0, duration:0.7, ease:'power2.inOut'}}, {T('D9:25', LEAD)});",
      f"tl.fromTo('#st-7t', {{opacity:0, x:-20}}, {{opacity:1, x:0, duration:0.4, ease:'power3.out'}}, {T('D9:27', LEAD)});",
-     f"tl.to('#st-chip, #st-0, #st-1, #st-2, #st-3, #st-4, #st-rule, #st-5, #st-6, #st-7', {{y:-60, opacity:0, duration:0.3, ease:'power3.in', stagger:0.015}}, {qf(t_cycle - 0.1)});")
+     f"tl.to('#st-chip, #st-0, #st-1, #st-2, #st-3, #st-4, #st-rule, #st-5, #st-6, #st-7', {{y:-60, opacity:0, duration:0.3, ease:'power3.in', stagger:0.008}}, {qf(t_cycle - 0.4)});")
 c.sfx(T("D9:1", LEAD), "pop")
 c.sfx(T("D9:18", LEAD), "hit", 0.8)
 c.sfx(T("D9:21", LEAD), "hit")
-c.sfx(t_cycle - 0.1, "whoosh")
+c.sfx(t_cycle - 0.3, "whoosh")
 
 # ====================================================================================================
 # 7. THE LOOP   (split screen)
