@@ -34,3 +34,4 @@ videos/**
 !videos/*/shorts/*/aligned.json
 !videos/*/shorts/*/sfx.json
 !videos/*/brand/vendor/*.js
+!videos/*/shorts/*/thumb/*.html

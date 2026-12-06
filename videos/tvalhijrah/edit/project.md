@@ -70,3 +70,10 @@ $P/pipeline/finish.sh $S TVALHIJRAH_SHORT_01
 - Music a little louder — bed raised 3.5 dB (now 17 dB under the voice); `finish.sh` default is −17.5 LUFS.
 - Remove the "Dijawab oleh Dr Azren" row from the opening question card — done; later shorts open with the
   question card only (chip, title, host window, captions).
+
+## Short 01 packaging
+- Thumbnail: `shorts/s01/thumb/thumb.html` (still = cut frame 498, looking at camera) → `exports/TVALHIJRAH_SHORT_01_thumbnail.{png,jpg}`.
+  Same brand: navy, white title, yellow serif accent, cyan chip. Key content sits in the centre 3:4 for grid crops.
+  Local background removal was not available (onnxruntime-node failed to install), so the photo is full-bleed.
+- Title, description and hashtags: `exports/TVALHIJRAH_SHORT_01_description.txt` — only statements from the answer, no helplines.
+- Short 02 was started (large-v3 transcript of 485–700 s in `edit/q2/`) and then paused by the user for this packaging.
