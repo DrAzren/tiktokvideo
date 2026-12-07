@@ -11,7 +11,7 @@ Deliverables: `exports/TVALHIJRAH_SHORT_NN.mp4`, 1080×1920 @30, one host questi
 | # | Question (host) | Source | Est. final | Status |
 |---|---|---|---|---|
 | 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **approved, scheduled** (Metricool, 6 Dec 2026 17:40 MYT) |
-| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 1:56 | **recut delivered, awaiting QC** |
+| 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 1:56 | **approved, scheduled** (Metricool, 7 Dec 2026 19:15 MYT) |
 | 03 | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | planned, optional |
 | 04 | Apa faktor pendorong utama? (trauma, depresi/anxiety, ADHD, autisme; Program Minda Sihat) | 14:34–17:30 | ~2:10 | planned |
 | 05 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
@@ -174,3 +174,13 @@ before each still shows the previous layout); 26-frame spot sheet clean. The v1 
 
 **Open**: the tight joins could only be checked by level and by re-transcription, not by ear — the user should
 listen for any join that feels clipped. Credits used: none.
+
+## Short 02 scheduling (Metricool)
+- Thumbnail: `shorts/s02/thumb/thumb.html` (still = source 587.8 s, looking at camera, mouth closed; the first pick
+  from the cut was mid-word) → `exports/TVALHIJRAH_SHORT_02_thumbnail.{png,jpg}`. Title "Cederakan diri boleh jadi
+  ketagih?", box "Lega sekejap, tapi masalah tak hilang".
+- Two posts, both 7 Dec 2026 19:15 MYT (asked for 19:00; the Drive file only became readable at 19:09): FB Reel +
+  YouTube Short + TikTok + Threads in one, Instagram Reel (fakrulazren) in a second. Short description chosen by the
+  user ("Cederakan diri boleh jadi ketagih?" + two lines), no hashtags; see `exports/TVALHIJRAH_SHORT_02_description.txt`.
+- Same Drive limits as Short 01: the MP4 has to be uploaded by the user, and it must be set to "Anyone with the link"
+  by the user too (the connector cannot change sharing on a file it did not create). Ask for both in one message.
