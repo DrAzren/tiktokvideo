@@ -5,7 +5,8 @@ Everything between runs is cut. Inside a run, pauses longer than MAX_PAUSE are s
 
 spec.DROP is a set of (island, word) inside the runs that are cut out word by word (padding words such as
 "sebenarnya", "kan", "lah", "so"); those cuts are never merged back. A spec can also tighten the pace with
-MAX_PAUSE / MIN_SAVE / MICRO / MAX_SNAP / TAIL_COMMA / TAIL_STOP / SNAP_FALLBACK (out, in) and QUIET_DB.
+MAX_PAUSE / MIN_SAVE / MICRO / MAX_SNAP / TAIL_COMMA / TAIL_STOP / SNAP_FALLBACK (out, in), QUIET_DB and ONSET_GUARD.
+After any change, read `hear_cut.py <short>`: it prints what each range actually sounds like.
 
 Edge rules (CTC word ends run early, so edges snap to real audio energy):
   OUT: first point after the word where energy stays quiet, plus a short tail (longer after
@@ -57,6 +58,7 @@ def main() -> None:
     # when the audio never goes quiet next to a word (a voiced "aaa", a drawn vowel): how far from the
     # word's own edge the cut may sit (it lands on the deepest dip inside that window)
     fb_out, fb_in = getattr(spec, "SNAP_FALLBACK", (max_snap, max_snap))
+    onset_guard = getattr(spec, "ONSET_GUARD", 0.0)          # keep at least this much before a word's aligned start
     drop = set(getattr(spec, "DROP", ()))
     al = json.loads((short / "aligned.json").read_text())
     flat = sorted(({"iid": iid, "i": i, **w} for iid, v in al.items() for i, w in enumerate(v["words"])),
@@ -114,8 +116,11 @@ def main() -> None:
         w = flat[k]
         prev = flat[k - 1] if k > 0 else None
         if prev and w["start"] - prev["end"] < TIGHT:
-            return emin(prev["end"] - 0.04, w["start"] + 0.005) if strict else between(prev, w)
-        return snap_in(w["start"], prev["end"] + 0.02 if prev else 0.0)
+            t = emin(prev["end"] - 0.04, w["start"] + 0.005) if strict else between(prev, w)
+        else:
+            t = snap_in(w["start"], prev["end"] + 0.02 if prev else 0.0)
+        # the renderer fades every range in over 30 ms: a cut on the word's first sample eats its first consonant
+        return min(t, w["start"] - onset_guard) if onset_guard else t
 
     def cut_out(k):
         w = flat[k]

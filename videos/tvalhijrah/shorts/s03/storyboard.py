@@ -60,7 +60,7 @@ t_dr = src_frame(26889)                      # 896.30 s: wide -> Dr Azren single
 t_fk = rng_out("D2:0")                       # "Antara faktor-faktor ..."
 t_tr = rng_out("D2:16")                      # "trauma pada masa lalu"                 -> split
 t_mh = rng_out("D3:0")                       # "mungkin mereka ni mengalami masalah kesihatan mental"  -> full
-t_au = rng_out("D4:0")                       # "Ataupun autism ni"                    -> split
+t_au = rng_out("D4:0")                       # "Ataupun autism,"                      -> split
 t_look = rng_out("D5:0")                     # "Jadi kita kena tengok dulu"            -> close
 t_stmt = rng_out("D5:23")                    # "Sebab orang yang trauma tak semestinya ..."  -> full-screen statement
 t_cause = rng_out("D5:40")                   # "Boleh jadi disebabkan oleh ..."        -> split
@@ -117,9 +117,9 @@ marks = {
     "D1:6": C, "D1:8": C, "D1:18": Y, "D1:19": Y, "D1:20": Y, "D1:23": Y,
     "D2:1": C, "D2:7": Y, "D2:16": "bar", "D2:32": Y, "D2:38": Y,
     "D2b:1": Y, "D2b:11": C, "D2b:14": C, "D2b:15": C, "D2b:27": Y, "D2b:28": Y, "D2b:33": C,
-    "D3:5": Y, "D3:6": Y, "D3:10": C, "D3:12": C, "D3:15": Y, "D3:20": C, "D3:22": "bar", "D3:31": Y, "D3:32": Y, "D3:33": Y,
-    "D3:43": C, "D3:44": C,
-    "D4:2": "bar", "D4:6": Y, "D4:7": Y, "D4:26": Y, "D4:32": C, "D4:33": C,
+    "D3:5": Y, "D3:6": Y, "D3:10": C, "D3:12": C, "D3:15": Y, "D3:20": C, "D3:23": "bar", "D3:32": Y, "D3:33": Y, "D3:34": Y,
+    "D3:44": C, "D3:45": C,
+    "D4:1": "bar", "D4:6": Y, "D4:7": Y, "D4:27": Y, "D4:33": C, "D4:34": C,
     "D4b:4": Y, "D4b:11": C, "D4b:12": C,
     "D5:7": Y, "D5:15": C, "D5:16": C, "D5:21": Y, "D5:22": Y,
     "D5:45": Y, "D5:49": C, "D5:50": C, "D5:54": Y, "D5:55": Y, "D5:60": C, "D5:61": C,
@@ -129,8 +129,8 @@ pages = c.captions(
            (t_look, t_stmt, "top"), (t_stmt, t_cause, None), (t_cause, t_fin, "seam"), (t_fin, END, None)],
     marks=marks,
     breaks={"H1:14", "D1:3", "D1:10", "D1:15", "D1:18", "D1:20", "D2:0", "D2:8", "D2:13", "D2:16", "D2:26", "D2:30", "D2:34",
-            "D2b:0", "D2b:3", "D2b:12", "D2b:20", "D2b:25", "D2b:30", "D2b:32", "D3:4", "D3:9", "D3:13", "D3:16", "D3:21",
-            "D3:23", "D3:27", "D3:31", "D3:34", "D3:39", "D3:42", "D4:0", "D4:8", "D4:12", "D4:15", "D4:20", "D4:27", "D4:32",
+            "D2b:0", "D2b:3", "D2b:12", "D2b:20", "D2b:25", "D2b:30", "D2b:32", "D3:4", "D3:9", "D3:14", "D3:20", "D3:21",
+            "D3:24", "D3:28", "D3:32", "D3:35", "D3:40", "D3:43", "D4:0", "D4:8", "D4:12", "D4:19", "D4:21", "D4:28", "D4:33",
             "D4b:0", "D4b:5", "D4b:8", "D4b:11", "D5:0", "D5:5", "D5:9", "D5:15", "D5:18", "D5:40", "D5:44", "D5:47", "D5:52",
             "D5:56", "D5:59"},
 )
@@ -298,20 +298,20 @@ c.js(pop("#mh-chip", t_mh + 0.03),
      slide("#mh-r0", T("D3:4", LEAD)), rise("#mh-s0", T("D3:10", LEAD), 8, 0.3), rise("#mh-s1", T("D3:12", LEAD), 8, 0.3),
      slide("#mh-r1", T("D3:15", LEAD)), rise("#mh-s2", T("D3:20", LEAD), 8, 0.3),
      slide("#mh-r2", T("D3:21", LEAD)),
-     f"tl.fromTo('#mh-r2 .m3', {{scale:0.7}}, {{scale:1, duration:0.4, ease:'back.out(2.4)', transformOrigin:'0% 60%'}}, {T('D3:22', LEAD)});",
-     f"tl.to('#mh-r0, #mh-r1', {{opacity:0.6, duration:0.3, ease:'power2.out'}}, {T('D3:23', LEAD)});",
-     rise("#mh-l0", T("D3:26", LEAD), 8, 0.3), rise("#mh-l1", T("D3:32", LEAD), 8, 0.3), rise("#mh-l2", T("D3:33", LEAD), 8, 0.3),
-     f"tl.fromTo('#mh-note', {{opacity:0, y:-14}}, {{opacity:1, y:0, duration:0.38, ease:'back.out(1.8)'}}, {T('D3:43', LEAD)});")
+     f"tl.fromTo('#mh-r2 .m3', {{scale:0.7}}, {{scale:1, duration:0.4, ease:'back.out(2.4)', transformOrigin:'0% 60%'}}, {T('D3:23', LEAD)});",
+     f"tl.to('#mh-r0, #mh-r1', {{opacity:0.6, duration:0.3, ease:'power2.out'}}, {T('D3:24', LEAD)});",
+     rise("#mh-l0", T("D3:27", LEAD), 8, 0.3), rise("#mh-l1", T("D3:33", LEAD), 8, 0.3), rise("#mh-l2", T("D3:34", LEAD), 8, 0.3),
+     f"tl.fromTo('#mh-note', {{opacity:0, y:-14}}, {{opacity:1, y:0, duration:0.38, ease:'back.out(1.8)'}}, {T('D3:44', LEAD)});")
 c.sfx(t_mh, "whoosh", 0.7)
 c.sfx(t_mh + 0.03, "pop")
-for wid, g in (("D3:4", 0.8), ("D3:15", 0.8), ("D3:22", 1.0), ("D3:32", 0.6), ("D3:33", 0.6)):
+for wid, g in (("D3:4", 0.8), ("D3:15", 0.8), ("D3:23", 1.0), ("D3:33", 0.6), ("D3:34", 0.6)):
     c.sfx(T(wid, LEAD), "pop", g)
-c.sfx(T("D3:43", LEAD), "tick")
+c.sfx(T("D3:44", LEAD), "tick")
 
 # ====================================================================================================
 # 5. AUTISM   (split screen)
 # ====================================================================================================
-au_rows = [("D4:6", "Sensory overload"), ("D4:24", "Sukar berkomunikasi"), ("D4:32", "Perubahan rutin")]
+au_rows = [("D4:6", "Sensory overload"), ("D4:25", "Sukar berkomunikasi"), ("D4:33", "Perubahan rutin")]
 c.add(f"""
 <div id="au" class="abs" style="left:60px;top:1050px;width:960px;height:480px;visibility:hidden">
   <span class="chip" id="au-chip" style="font-size:23px">Neuroperkembangan</span>
@@ -324,9 +324,9 @@ c.add(f"""
 """)
 c.show("#au", t_au, t_look, fade_out=0.15)
 c.js(pop("#au-chip", t_au + 0.03),
-     f"tl.fromTo('#au-big span', {{opacity:0, y:40, scale:0.7}}, {{opacity:1, y:0, scale:1, duration:0.4, ease:'back.out(2)', stagger:0.045}}, {T('D4:2', LEAD)});")
+     f"tl.fromTo('#au-big span', {{opacity:0, y:40, scale:0.7}}, {{opacity:1, y:0, scale:1, duration:0.4, ease:'back.out(2)', stagger:0.045}}, {T('D4:1', LEAD)});")
 c.sfx(t_au, "whoosh", 0.7)
-c.sfx(T("D4:2", LEAD), "hit")
+c.sfx(T("D4:1", LEAD), "hit")
 for i, (wid, _) in enumerate(au_rows):
     c.js(slide(f"#au-r{i}", T(wid, LEAD), 36))
     c.sfx(T(wid, LEAD), "pop", 0.8)
