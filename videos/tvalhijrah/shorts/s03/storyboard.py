@@ -108,6 +108,9 @@ for i, k in enumerate(keys):
 print(f"topic bug: left edge never left of canvas x = {worst:.0f} (frame is 1080 wide)")
 
 # ---- captions -------------------------------------------------------------------------------------------
+# "dan statistik" straddles the cut to his single: both words go to the new shot's caption position, so the
+# question-card page is gone before the cut (a page never ends sooner than 0.12 s after its last word starts)
+t_capdr = min(t_dr, c.w("D1:7")["start"] - 0.001)
 Y, C = "y", "c"
 marks = {
     "H1:8": Y, "H1:17": Y, "H1:18": Y,
@@ -122,7 +125,7 @@ marks = {
     "D5:45": Y, "D5:49": C, "D5:50": C, "D5:54": Y, "D5:55": Y, "D5:60": C, "D5:61": C,
 }
 pages = c.captions(
-    spans=[(0, t_dr, "q"), (t_dr, t_tr, "top"), (t_tr, t_mh, "seam"), (t_mh, t_au, "top"), (t_au, t_look, "seam"),
+    spans=[(0, t_capdr, "q"), (t_capdr, t_tr, "top"), (t_tr, t_mh, "seam"), (t_mh, t_au, "top"), (t_au, t_look, "seam"),
            (t_look, t_stmt, "top"), (t_stmt, t_cause, None), (t_cause, t_fin, "seam"), (t_fin, END, None)],
     marks=marks,
     breaks={"H1:14", "D1:3", "D1:10", "D1:15", "D1:18", "D1:20", "D2:0", "D2:8", "D2:13", "D2:16", "D2:26", "D2:30", "D2:34",
@@ -170,11 +173,11 @@ c.js(
     f"tl.to('#qc-host', {{opacity:1, duration:0.25, ease:'power2.out'}}, {qf(t_win + 0.45)});",
     f"tl.set('#qc-host', {{opacity:0}}, {t_wide});",
     # hand over to the answer: the card clears upward as the picture cuts to Dr Azren
-    f"tl.to('#qc-top, #qc-title', {{y:-70, opacity:0, duration:0.36, ease:'power3.in', stagger:0.04}}, {qf(t_dr - 0.44)});",
+    f"tl.to('#qc-top, #qc-title', {{y:-70, opacity:0, duration:0.36, ease:'power3.in', stagger:0.04}}, {qf(t_dr - 0.62)});",
 )
 c.sfx(t_lift, "whoosh", 0.7)
 c.sfx(T("H1:17", LEAD), "tick")
-c.sfx(t_dr - 0.3, "whoosh")
+c.sfx(t_dr - 0.4, "whoosh")
 
 # ====================================================================================================
 # 2. NAME LOWER-THIRD + WHO IT AFFECTS   (left of the speaker)
@@ -377,7 +380,7 @@ c.show("#sm", t_stmt, t_cause + 0.05, fade_out=0)
 for k, wid, _, _, _ in sm:
     c.js(rise(f"#sm-{k}", max(t_stmt, T(wid, LEAD)), 44))
 c.js(f"tl.fromTo('#sm-rule', {{scaleX:0}}, {{scaleX:1, duration:0.5, ease:'power3.inOut'}}, {T('D5:31', 0.3)});",
-     f"tl.to('#sm > *', {{y:-60, opacity:0, duration:0.2, ease:'power3.in', stagger:0.004}}, {qf(t_cause - 0.2)});")
+     f"tl.to('#sm > *', {{y:-60, opacity:0, duration:0.24, ease:'power2.in'}}, {qf(t_cause - 0.3)});")
 c.sfx(t_stmt, "whoosh")
 c.sfx(T("D5:26", LEAD), "hit")
 c.sfx(T("D5:33", LEAD), "hit", 0.9)
