@@ -12,11 +12,11 @@ Deliverables: `exports/TVALHIJRAH_SHORT_NN.mp4`, 1080×1920 @30, one host questi
 |---|---|---|---|---|
 | 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **approved, scheduled** (Metricool, 6 Dec 2026 17:40 MYT) |
 | 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 1:56 | **approved, scheduled** (Metricool, 7 Dec 2026 19:15 MYT) |
-| 03 | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | planned, optional |
-| 04 | Apa faktor pendorong utama? (trauma, depresi/anxiety, ADHD, autisme; Program Minda Sihat) | 14:34–17:30 | ~2:10 | planned |
-| 05 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
-| 06 | Apa tanda-tanda anak perlukan rawatan? (3 tanda) | 26:14–27:21 | ~0:55 | planned |
-| 07 | Kata-kata terakhir: apa yang doktor nak tekankan? (safe space, jangan kata "kau gila", dapatkan bantuan profesional) | 30:19–32:13 | ~1:20 | planned |
+| — | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | skipped (no host question); possible bonus clip |
+| 03 | Apa faktor seseorang mudah cederakan diri? (statistik, trauma, depresi/anxiety, ADHD, autism → "kena tengok dulu mana satu punca"; Program Minda Sihat part left out) | 14:34–16:50 | 1:30 | **built, with user for QC** |
+| 04 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
+| 05 | Apa tanda-tanda anak perlukan rawatan? (3 tanda) | 26:14–27:21 | ~0:55 | planned |
+| 06 | Kata-kata terakhir: apa yang doktor nak tekankan? (safe space, jangan kata "kau gila", dapatkan bantuan profesional) | 30:19–32:13 | ~1:20 | planned |
 | — | Di mana nak jumpa doktor (Klinik Nisa, Nilai) | 32:13–32:42 | 0:20 | not a short; possible CTA |
 
 ## Session 1 — pipeline + Short 01

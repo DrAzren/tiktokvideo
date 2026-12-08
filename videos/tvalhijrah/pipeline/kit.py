@@ -43,12 +43,17 @@ LAYOUTS = {
     # speaker in the top window, captions on the seam, infographic panel below
     "split": {"win": (0, 0, W, 850, 0), "face": (560, 470), "s": 1.27},
     "split2": {"win": (0, 0, W, 850, 0), "face": (556, 478), "s": 1.36},
+    # the same with the face higher in the window: free hands (no handheld mic) stay above the seam
+    "splitb": {"win": (0, 0, W, 850, 0), "face": (560, 425), "s": 1.12},
+    "splitb2": {"win": (0, 0, W, 850, 0), "face": (556, 432), "s": 1.2},
+    "offsb": {"win": (0, 0, W, 850, 0), "face": (560, 425), "s": 1.12},
     # the split window, invisible: fade the speaker in/out of a full-screen card without a zoom
     "offs":  {"win": (0, 0, W, 850, 0), "face": (560, 470), "s": 1.27},
     # full-screen infographic with the speaker as a small picture-in-picture
     "pip":   {"win": (60, 1130, 440, 400, 36), "face": (220, 185), "s": 0.74},
     # question card: the host in a framed window
     "q":     {"win": (60, 610, 960, 620, 40), "face": (480, 250), "s": 0.92},
+    "qh":    {"win": (60, 610, 960, 620, 40), "face": (480, 330), "s": 0.92},     # a closer host single: topic bug stays below the window
     "qwide": {"win": (60, 610, 960, 620, 40), "face": (480, 310), "s": 1.0, "fixed": (750, 430)},
     # the studio wide cropped onto the middle chair (Dr Azren answering before his single comes up)
     "qdr":   {"win": (60, 610, 960, 620, 40), "face": (480, 300), "s": 1.9, "fixed": (975, 395)},
@@ -57,7 +62,7 @@ LAYOUTS = {
 }
 # chrome per layout: (top scrim, bottom scrim, window rim, seam fade, window opacity)
 CHROME = {"med": (1, 1, 0, 0, 1), "med2": (1, 1, 0, 0, 1), "med3": (1, 1, 0, 0, 1), "close": (1, 1, 0, 0, 1), "split": (0, 0, 0, 1, 1),
-          "split2": (0, 0, 0, 1, 1),
+          "split2": (0, 0, 0, 1, 1), "splitb": (0, 0, 0, 1, 1), "splitb2": (0, 0, 0, 1, 1), "offsb": (0, 0, 0, 0, 0), "qh": (0, 0, 1, 0, 1),
           "pip": (0, 0, 1, 0, 1), "q": (0, 0, 1, 0, 1), "qwide": (0, 0, 1, 0, 1), "qdr": (0, 0, 1, 0, 1), "off": (0, 0, 0, 0, 0), "offs": (0, 0, 0, 0, 0)}
 CAP_POS = {      # caption block: centre x, top y, max width, font px
     "top":  (540, 172, 940, 66),

@@ -1,0 +1,612 @@
+{
+ "version": 1,
+ "sources": {
+  "tvah": "/home/user/tiktokvideo/videos/tvalhijrah/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "tvah",
+   "start": 874.2683,
+   "end": 875.9533,
+   "run": 0,
+   "text": "doktor boleh kongsikan juga berkaitan",
+   "wav_start": 874.235,
+   "wav_end": 875.92,
+   "out": 0.0
+  },
+  {
+   "source": "tvah",
+   "start": 876.0383,
+   "end": 876.4333,
+   "run": 0,
+   "text": "dengan",
+   "wav_start": 876.005,
+   "wav_end": 876.4,
+   "out": 1.7
+  },
+  {
+   "source": "tvah",
+   "start": 877.1033,
+   "end": 877.8183,
+   "run": 0,
+   "text": "faktor-faktor",
+   "wav_start": 877.07,
+   "wav_end": 877.785,
+   "out": 2.1
+  },
+  {
+   "source": "tvah",
+   "start": 879.3833,
+   "end": 881.0133,
+   "run": 1,
+   "text": "seseorang mudah bertindak",
+   "wav_start": 879.35,
+   "wav_end": 880.98,
+   "out": 2.8333
+  },
+  {
+   "source": "tvah",
+   "start": 881.2633,
+   "end": 882.4233,
+   "run": 1,
+   "text": "mencederakan diri.",
+   "wav_start": 881.23,
+   "wav_end": 882.39,
+   "out": 4.4667
+  },
+  {
+   "source": "tvah",
+   "start": 895.2783,
+   "end": 896.7983,
+   "run": 2,
+   "text": "kalau kita tengok data dan statistik",
+   "wav_start": 895.245,
+   "wav_end": 896.765,
+   "out": 5.6333
+  },
+  {
+   "source": "tvah",
+   "start": 897.2433,
+   "end": 898.5833,
+   "run": 2,
+   "text": "kebanyakan tindakan",
+   "wav_start": 897.21,
+   "wav_end": 898.55,
+   "out": 7.1667
+  },
+  {
+   "source": "tvah",
+   "start": 898.7333,
+   "end": 900.6633,
+   "run": 2,
+   "text": "mencederakan diri ni adalah di kalangan",
+   "wav_start": 898.7,
+   "wav_end": 900.63,
+   "out": 8.5
+  },
+  {
+   "source": "tvah",
+   "start": 901.0283,
+   "end": 901.6733,
+   "run": 2,
+   "text": "young adults,",
+   "wav_start": 900.995,
+   "wav_end": 901.64,
+   "out": 10.4333
+  },
+  {
+   "source": "tvah",
+   "start": 902.0583,
+   "end": 903.3883,
+   "run": 2,
+   "text": "remaja dan juga kanak-kanak",
+   "wav_start": 902.025,
+   "wav_end": 903.355,
+   "out": 11.0667
+  },
+  {
+   "source": "tvah",
+   "start": 904.4433,
+   "end": 904.9683,
+   "run": 3,
+   "text": "Antara",
+   "wav_start": 904.41,
+   "wav_end": 904.935,
+   "out": 12.4
+  },
+  {
+   "source": "tvah",
+   "start": 905.1483,
+   "end": 905.8083,
+   "run": 3,
+   "text": "faktor-faktor",
+   "wav_start": 905.115,
+   "wav_end": 905.775,
+   "out": 12.9333
+  },
+  {
+   "source": "tvah",
+   "start": 906.1383,
+   "end": 908.4333,
+   "run": 3,
+   "text": "yang kita kata boleh mencenderungkan mereka ni",
+   "wav_start": 906.105,
+   "wav_end": 908.4,
+   "out": 13.6
+  },
+  {
+   "source": "tvah",
+   "start": 908.6133,
+   "end": 910.8133,
+   "run": 3,
+   "text": "melakukan tindakan sedemikian adalah dengan satu,",
+   "wav_start": 908.58,
+   "wav_end": 910.78,
+   "out": 15.9
+  },
+  {
+   "source": "tvah",
+   "start": 910.9333,
+   "end": 911.9983,
+   "run": 3,
+   "text": "trauma pada masa lalu",
+   "wav_start": 910.9,
+   "wav_end": 911.965,
+   "out": 18.1
+  },
+  {
+   "source": "tvah",
+   "start": 913.8483,
+   "end": 914.7483,
+   "run": 3,
+   "text": "kalau kita ada",
+   "wav_start": 913.815,
+   "wav_end": 914.715,
+   "out": 19.1667
+  },
+  {
+   "source": "tvah",
+   "start": 915.0933,
+   "end": 916.6483,
+   "run": 3,
+   "text": "keluarga yang kucar-kacir ke",
+   "wav_start": 915.06,
+   "wav_end": 916.615,
+   "out": 20.0667
+  },
+  {
+   "source": "tvah",
+   "start": 916.7783,
+   "end": 919.0683,
+   "run": 3,
+   "text": "ataupun ibu ayah yang bercerai-berai",
+   "wav_start": 916.745,
+   "wav_end": 919.035,
+   "out": 21.6
+  },
+  {
+   "source": "tvah",
+   "start": 919.7783,
+   "end": 921.0833,
+   "run": 4,
+   "text": "ataupun penderaan",
+   "wav_start": 919.745,
+   "wav_end": 921.05,
+   "out": 23.9
+  },
+  {
+   "source": "tvah",
+   "start": 921.2733,
+   "end": 921.8983,
+   "run": 4,
+   "text": "tertentu,",
+   "wav_start": 921.24,
+   "wav_end": 921.865,
+   "out": 25.2
+  },
+  {
+   "source": "tvah",
+   "start": 922.0383,
+   "end": 922.4583,
+   "run": 4,
+   "text": "mereka",
+   "wav_start": 922.005,
+   "wav_end": 922.425,
+   "out": 25.8333
+  },
+  {
+   "source": "tvah",
+   "start": 923.8733,
+   "end": 924.0483,
+   "run": 4,
+   "text": "tak",
+   "wav_start": 923.84,
+   "wav_end": 924.015,
+   "out": 26.2667
+  },
+  {
+   "source": "tvah",
+   "start": 924.0583,
+   "end": 924.4533,
+   "run": 4,
+   "text": "tahu",
+   "wav_start": 924.025,
+   "wav_end": 924.42,
+   "out": 26.4333
+  },
+  {
+   "source": "tvah",
+   "start": 924.6333,
+   "end": 926.0533,
+   "run": 4,
+   "text": "siapa tempat nak meluah,",
+   "wav_start": 924.6,
+   "wav_end": 926.02,
+   "out": 26.8333
+  },
+  {
+   "source": "tvah",
+   "start": 926.1933,
+   "end": 927.2183,
+   "run": 4,
+   "text": "tak ada safe space",
+   "wav_start": 926.16,
+   "wav_end": 927.185,
+   "out": 28.2667
+  },
+  {
+   "source": "tvah",
+   "start": 928.5383,
+   "end": 929.1483,
+   "run": 4,
+   "text": "mereka akan",
+   "wav_start": 928.505,
+   "wav_end": 929.115,
+   "out": 29.3
+  },
+  {
+   "source": "tvah",
+   "start": 930.0533,
+   "end": 931.4783,
+   "run": 4,
+   "text": "cenderung untuk menggunakan tindakan",
+   "wav_start": 930.02,
+   "wav_end": 931.445,
+   "out": 29.9
+  },
+  {
+   "source": "tvah",
+   "start": 931.8633,
+   "end": 934.2633,
+   "run": 4,
+   "text": "kesakitan fizikal ini. Itu satulah. Yang kedua adalah",
+   "wav_start": 931.83,
+   "wav_end": 934.23,
+   "out": 31.3
+  },
+  {
+   "source": "tvah",
+   "start": 934.8083,
+   "end": 935.9683,
+   "run": 5,
+   "text": "mungkin mereka ni mengalami",
+   "wav_start": 934.775,
+   "wav_end": 935.935,
+   "out": 33.7
+  },
+  {
+   "source": "tvah",
+   "start": 936.7083,
+   "end": 937.9383,
+   "run": 5,
+   "text": "masalah kesihatan mental tertentu",
+   "wav_start": 936.675,
+   "wav_end": 937.905,
+   "out": 34.8667
+  },
+  {
+   "source": "tvah",
+   "start": 938.4083,
+   "end": 938.8583,
+   "run": 5,
+   "text": "seperti",
+   "wav_start": 938.375,
+   "wav_end": 938.825,
+   "out": 36.1
+  },
+  {
+   "source": "tvah",
+   "start": 939.0733,
+   "end": 940.4183,
+   "run": 5,
+   "text": "depression ataupun anxiety,",
+   "wav_start": 939.04,
+   "wav_end": 940.385,
+   "out": 36.5667
+  },
+  {
+   "source": "tvah",
+   "start": 940.8883,
+   "end": 942.5133,
+   "run": 5,
+   "text": "macam isu neuroperkembangan",
+   "wav_start": 940.855,
+   "wav_end": 942.48,
+   "out": 37.9333
+  },
+  {
+   "source": "tvah",
+   "start": 942.6333,
+   "end": 943.3083,
+   "run": 5,
+   "text": "yang kita kata",
+   "wav_start": 942.6,
+   "wav_end": 943.275,
+   "out": 39.5333
+  },
+  {
+   "source": "tvah",
+   "start": 944.2783,
+   "end": 946.2183,
+   "run": 5,
+   "text": "neurodevelopmental. Contohnya ADHD,",
+   "wav_start": 944.245,
+   "wav_end": 946.185,
+   "out": 40.2
+  },
+  {
+   "source": "tvah",
+   "start": 946.8483,
+   "end": 950.2333,
+   "run": 5,
+   "text": "mereka mungkin mengalami kesukaran untuk kawal dia punya",
+   "wav_start": 946.815,
+   "wav_end": 950.2,
+   "out": 42.1667
+  },
+  {
+   "source": "tvah",
+   "start": 950.4533,
+   "end": 950.9783,
+   "run": 5,
+   "text": "emosi,",
+   "wav_start": 950.42,
+   "wav_end": 950.945,
+   "out": 45.5667
+  },
+  {
+   "source": "tvah",
+   "start": 951.5283,
+   "end": 952.5883,
+   "run": 5,
+   "text": "impulsiviti,",
+   "wav_start": 951.495,
+   "wav_end": 952.555,
+   "out": 46.0667
+  },
+  {
+   "source": "tvah",
+   "start": 953.1383,
+   "end": 954.0693,
+   "run": 5,
+   "text": "hiperaktif.",
+   "wav_start": 953.105,
+   "wav_end": 954.036,
+   "out": 47.1333
+  },
+  {
+   "source": "tvah",
+   "start": 954.1983,
+   "end": 958.2433,
+   "run": 5,
+   "text": "Jadi mereka mungkin menggunakan tindakan cederakan diri itu untuk alihkan perhatian mereka.",
+   "wav_start": 954.165,
+   "wav_end": 958.21,
+   "out": 48.0667
+  },
+  {
+   "source": "tvah",
+   "start": 958.7633,
+   "end": 959.3083,
+   "run": 6,
+   "text": "Ataupun",
+   "wav_start": 958.73,
+   "wav_end": 959.275,
+   "out": 52.1
+  },
+  {
+   "source": "tvah",
+   "start": 959.8083,
+   "end": 960.5283,
+   "run": 6,
+   "text": "autism ni",
+   "wav_start": 959.775,
+   "wav_end": 960.495,
+   "out": 52.6333
+  },
+  {
+   "source": "tvah",
+   "start": 961.2483,
+   "end": 962.1333,
+   "run": 6,
+   "text": "sensory overload,",
+   "wav_start": 961.215,
+   "wav_end": 962.1,
+   "out": 53.3667
+  },
+  {
+   "source": "tvah",
+   "start": 962.4283,
+   "end": 964.5313,
+   "run": 6,
+   "text": "tak dapat nak tahan dengan pengalaman sensory",
+   "wav_start": 962.395,
+   "wav_end": 964.498,
+   "out": 54.2667
+  },
+  {
+   "source": "tvah",
+   "start": 964.7183,
+   "end": 965.0333,
+   "run": 6,
+   "text": "yang",
+   "wav_start": 964.685,
+   "wav_end": 965.0,
+   "out": 56.3667
+  },
+  {
+   "source": "tvah",
+   "start": 966.6483,
+   "end": 967.3033,
+   "run": 6,
+   "text": "terlalu kuat,",
+   "wav_start": 966.615,
+   "wav_end": 967.27,
+   "out": 56.6667
+  },
+  {
+   "source": "tvah",
+   "start": 967.5133,
+   "end": 967.9583,
+   "run": 6,
+   "text": "ataupun",
+   "wav_start": 967.48,
+   "wav_end": 967.925,
+   "out": 57.3333
+  },
+  {
+   "source": "tvah",
+   "start": 969.3933,
+   "end": 972.0533,
+   "run": 6,
+   "text": "kesukaran untuk berkomunikasi dengan baik dengan orang lain,",
+   "wav_start": 969.36,
+   "wav_end": 972.02,
+   "out": 57.8
+  },
+  {
+   "source": "tvah",
+   "start": 972.4733,
+   "end": 973.3483,
+   "run": 6,
+   "text": "perubahan rutin.",
+   "wav_start": 972.44,
+   "wav_end": 973.315,
+   "out": 60.4667
+  },
+  {
+   "source": "tvah",
+   "start": 973.5033,
+   "end": 978.3333,
+   "run": 7,
+   "text": "Jadi mereka akan mengalami distress yang sangat kuat. Jadi mereka menggunakan kesakitan fizikal untuk ni.",
+   "wav_start": 973.47,
+   "wav_end": 978.3,
+   "out": 61.3333
+  },
+  {
+   "source": "tvah",
+   "start": 985.2883,
+   "end": 985.6733,
+   "run": 8,
+   "text": "Jadi",
+   "wav_start": 985.255,
+   "wav_end": 985.64,
+   "out": 66.1667
+  },
+  {
+   "source": "tvah",
+   "start": 986.0333,
+   "end": 986.6183,
+   "run": 8,
+   "text": "kita kena",
+   "wav_start": 986.0,
+   "wav_end": 986.585,
+   "out": 66.5333
+  },
+  {
+   "source": "tvah",
+   "start": 987.5733,
+   "end": 990.8833,
+   "run": 8,
+   "text": "tengok dulu mana satu punca dia. Kita tak boleh kata orang yang",
+   "wav_start": 987.54,
+   "wav_end": 990.85,
+   "out": 67.1333
+  },
+  {
+   "source": "tvah",
+   "start": 991.4083,
+   "end": 993.8133,
+   "run": 8,
+   "text": "non-suicidal self-injury ni hanya buat untuk",
+   "wav_start": 991.375,
+   "wav_end": 993.78,
+   "out": 70.4333
+  },
+  {
+   "source": "tvah",
+   "start": 994.6333,
+   "end": 995.8833,
+   "run": 8,
+   "text": "trauma semata-mata.",
+   "wav_start": 994.6,
+   "wav_end": 995.85,
+   "out": 72.8333
+  },
+  {
+   "source": "tvah",
+   "start": 996.0933,
+   "end": 998.2833,
+   "run": 8,
+   "text": "Sebab orang yang trauma tak semestinya akan",
+   "wav_start": 996.06,
+   "wav_end": 998.25,
+   "out": 74.0667
+  },
+  {
+   "source": "tvah",
+   "start": 998.4133,
+   "end": 1001.2433,
+   "run": 8,
+   "text": "self-injury. Orang yang self-injury pun tak semestinya disebabkan oleh trauma.",
+   "wav_start": 998.38,
+   "wav_end": 1001.21,
+   "out": 76.2333
+  },
+  {
+   "source": "tvah",
+   "start": 1001.4983,
+   "end": 1002.6933,
+   "run": 8,
+   "text": "Boleh jadi disebabkan oleh",
+   "wav_start": 1001.465,
+   "wav_end": 1002.66,
+   "out": 79.0667
+  },
+  {
+   "source": "tvah",
+   "start": 1002.9433,
+   "end": 1006.2983,
+   "run": 8,
+   "text": "masalah neuroperkembangan tadi ataupun masalah kesihatan mental tertentu,",
+   "wav_start": 1002.91,
+   "wav_end": 1006.265,
+   "out": 80.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1006.6933,
+   "end": 1009.8933,
+   "run": 8,
+   "text": "cara nak alihkan perhatian, kesukaran diri dia untuk mengawal emosi.",
+   "wav_start": 1006.66,
+   "wav_end": 1009.86,
+   "out": 83.6333
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 90.233
+}
