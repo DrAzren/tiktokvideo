@@ -223,3 +223,43 @@ LRA 1.5 LU, peak −1.3 dBFS, music 17.1 dB under voice. Checked on the export: 
 shows the previous layout); 27-frame spot sheet clean.
 
 **Open**: joins checked by level and re-transcription only, not by ear. Credits used: none.
+
+## QC round 1 — Short 03 recut (user: "ada beberapa filler word… perkataan yang tak habis sebut, contohnya ADHD hanya disebut ADH")
+
+**Why words were clipped**
+- The aligner's word ENDS run early (up to ~0.25 s; an acronym aligned as letters is worst), and `MAX_SNAP` then
+  pulled the cut inside the last syllable: "ADHD" lost its final "di", "rutin" → "ruti", the closing "emosi" → "emos"
+  (island D5 ended at 1009.90, before the word did).
+- The renderer fades every range in and out over 30 ms, so a cut placed exactly on a word edge eats a consonant.
+- Wrong wording hypotheses hid real words: a "macam" before ADHD, "sensory yang, yang… deria yang".
+- Whisper re-transcription did not show any of this: it repairs clipped words and drops hesitations.
+
+**Fixes** (`shorts/s03/spec.py`, `pipeline/edl.py`)
+- ADHD aligned in its spoken form (`ADHD|edihesdi`) and cut as its own run, 945.715–946.43 (start before the "e",
+  end in the dip after "di"; the "aa" that follows is dropped). Ends pinned to the envelope dip after the word for
+  rutin (973.46), final emosi (1010.14; island extended to 1010.16), autism (959.79), "sensory yang" (964.66),
+  914.64, 921.76, 929.155; starts pinned at 922.03, 966.595, 1006.775.
+- New `ONSET_GUARD` (0.03 s here): a cut-in never sits closer than that to the word's first sample.
+- Padding dropped: "kita kata" (D2), "ke", "macam" ×3 (incl. the one before ADHD), "yang kita kata macam", the
+  "yang, deria yang" restart, "autism ni macam contoh" (the first clean "Ataupun autism," is kept), "aa" before
+  "mereka" / "cara", the "ka" burst between "mengawal" and "emosi". Kept on purpose: "Jadi" connectives, "mungkin"
+  hedges, "Itu satulah", enclitics, "dia punya", "untuk ni" (a cut after "fizikal" would land inside voiced sound).
+- 17 runs → 58 ranges, 230 words, 85.50 s + 3.4 s hold.
+
+**New checks**
+- `pipeline/hear_cut.py`: assembles the cut audio and greedy-decodes it with the aligner's acoustic model, one line
+  per range (letters actually audible vs intended text). Catches clipped syllables and hesitations.
+  `pipeline/hear_joins.py`: the same on the source around every cut edge (kept | cut-away).
+- Read both, plus the level row across each doubtful join, before `prep.sh`. Spelled-out acronyms decode badly in
+  greedy CTC; judge those from the source letters + envelope (and Whisper heard "contohnya ADHD", p 0.999).
+- `check_sync`: worst |lag| 0.1 ms.
+
+**Storyboard**: word ids re-pointed (D3 ≥ 22 shifted by one, ADHD = `D3:23`; D4 autism = `D4:1`, rows at `D4:6` /
+`D4:25` / `D4:33`); 26 snapshots reviewed, no layout change needed.
+
+**Export**: `exports/TVALHIJRAH_SHORT_03.mp4` — 1080×1920, 30 fps, 2667 frames, 89.0 s, 80.0 MB; −14.0 LUFS, LRA
+1.5 LU, peak −1.4 dBFS, music 17.2 dB under voice. Audio offset vs `cut.mp4` 0.0 ms at 10 / 45 / 80 s; layout
+changes land on frames 88, 204, 535, 994, 1521, 1939, 2178 (frame before each still shows the previous layout).
+
+**Open**: still checked by decode, level and transcription, not by ear: ask for timestamps of anything left.
+Credits used: none.
