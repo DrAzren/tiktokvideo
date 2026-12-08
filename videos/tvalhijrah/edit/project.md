@@ -184,3 +184,42 @@ listen for any join that feels clipped. Credits used: none.
   user ("Cederakan diri boleh jadi ketagih?" + two lines), no hashtags; see `exports/TVALHIJRAH_SHORT_02_description.txt`.
 - Same Drive limits as Short 01: the MP4 has to be uploaded by the user, and it must be set to "Anyone with the link"
   by the user too (the connector cannot change sharing on a file it did not create). Ask for both in one message.
+
+## Session 3 — Short 03 ("Apa faktor seseorang mudah cederakan diri?")
+Source 14:34–16:50 (host question at 874 s, answer 895–1010 s). Built straight to the Short 02 QC standard: no
+helplines, bed at −17.5 LUFS, no "Dijawab oleh" row, every padding word and pause out.
+
+**Cut** (`shorts/s03/spec.py`): 9 runs → 60 ranges, 238 words, 86.8 s of speech + 3.4 s hold = 90.2 s (1:30).
+- Host: "doktor boleh kongsikan juga berkaitan dengan faktor-faktor … seseorang mudah bertindak mencederakan diri".
+  Dropped "yang turut menjadi penduduk utama" (a slip for "pendorong"); the join sits on the source camera change.
+- Dropped sentence: "Tapi fungsi pengalaman untuk orang autism ni dia berbeza sikit … dengan … suicidal tadi tu kan"
+  (points back to a part that is not in this short).
+- Ends on "kesukaran diri dia untuk mengawal emosi". The Program Minda Sihat part (16:50–17:33) is left out: separate
+  topic, and he hedges it ("kalau saya tak silap"). The 22 s "negative reinforcement" aside (13:31) is skipped too
+  (no host question) — both offered to the user as optional.
+- Padding dropped: "Okey, sebenarnya", "lah" ×3, "sebenarnya", "di mana of course", "like", "kan", "boleh" + a
+  hesitation, "dekat satu kawasan itu", false starts ("menggunakan", "tak dapat nak", "autism,", "deria yang"),
+  "macam contoh", "ataupun" before "seperti", "macam" before "neurodevelopmental". Kept: the "mungkin" hedges,
+  "Itu satulah", "untuk ni", enclitics.
+- New `pipeline/verify_cut.py`: assembles the cut audio from the EDL and transcribes it (large-v3, no prompt). Text
+  matched the intended cut; no "emm"/fillers left. `check_sync`: worst |lag| 0.1 ms.
+
+**Storyboard** (`shorts/s03/storyboard.py`): question card (host single → studio wide) → Dr Azren full-bleed with
+name lower-third and a "Statistik" stack (young adults / remaja / kanak-kanak) → split screen "Faktor 01 TRAUMA"
+(keluarga kucar-kacir, ibu ayah bercerai-berai, penderaan → tak tahu tempat nak meluah, tak ada safe space →
+kesakitan fizikal) → full-bleed "Faktor 02" stack (kesihatan mental, neuroperkembangan, ADHD) → split "AUTISM" →
+close-up "mana satu punca dia?" → full-screen "tak semestinya" statement → split "Boleh jadi disebabkan oleh" (4
+cards) → end card with his own sentence "Kita kena tengok dulu mana satu punca dia."
+- He wears a lapel mic and talks with both hands in this answer, so the split screens use new layouts `splitb` /
+  `splitb2` (face higher, smaller scale: hands stay above the seam, hair keeps ~110 px of headroom) and a host
+  window `qh` that keeps the station's topic bug below the frame. Topic bug in the full-bleed layouts: left edge
+  never left of canvas x = 1161 (off-frame).
+- A caption word that straddles a layout cut goes to the new shot's position (`t_capdr`); full-screen cards finish
+  fading before the next caption page starts.
+
+**Export**: `exports/TVALHIJRAH_SHORT_03.mp4` — 1080×1920, 30 fps, 2707 frames, 90.3 s (1:30), 81.4 MB; −14.0 LUFS,
+LRA 1.5 LU, peak −1.3 dBFS, music 17.1 dB under voice. Checked on the export: audio offset vs `cut.mp4` 0.0 ms at
+10 / 45 / 80 s; layout changes land on frames 85, 200, 543, 1011, 1563, 1985, 2222, 2372 (the frame before each still
+shows the previous layout); 27-frame spot sheet clean.
+
+**Open**: joins checked by level and re-transcription only, not by ear. Credits used: none.
