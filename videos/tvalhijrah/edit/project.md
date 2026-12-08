@@ -263,3 +263,11 @@ changes land on frames 88, 204, 535, 994, 1521, 1939, 2178 (frame before each st
 
 **Open**: still checked by decode, level and transcription, not by ear: ask for timestamps of anything left.
 Credits used: none.
+
+## Short 03 packaging
+- Thumbnail: `shorts/s03/thumb/thumb.html` (still = cut 73.00 s, frame 2190, ×1.5; he looks at the host throughout
+  this answer, so there is no to-camera frame) → `exports/TVALHIJRAH_SHORT_03_thumbnail.{png,jpg}`. Title "Cederakan
+  diri: bukan trauma semata-mata.", box "ADHD, autism, kesihatan mental pun boleh jadi faktor".
+- Title and descriptions (short, in the style the user chose for Short 02, plus a fuller one; no hashtags, no
+  helplines): `exports/TVALHIJRAH_SHORT_03_description.txt`. Only statements from the answer.
+- Not scheduled yet. Credits used: none.
