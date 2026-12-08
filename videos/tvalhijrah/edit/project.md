@@ -271,3 +271,10 @@ Credits used: none.
 - Title and descriptions (short, in the style the user chose for Short 02, plus a fuller one; no hashtags, no
   helplines): `exports/TVALHIJRAH_SHORT_03_description.txt`. Only statements from the answer.
 - Not scheduled yet. Credits used: none.
+
+## Short 03 scheduling (Metricool)
+- Two posts, both 8 Dec 2026 19:49 MYT (asked at 19:38 for "the next 10 minutes"): FB Reel + YouTube Short + TikTok +
+  Threads in one (id 459182085), Instagram Reel in a second (id 459182344). The user had already uploaded the MP4 and
+  the thumbnail to Drive with link sharing on, so both went through first time.
+- Text: the short description from `exports/TVALHIJRAH_SHORT_03_description.txt`. YouTube title "Cederakan diri:
+  bukan trauma semata-mata | Dr Azren, Doktor Psikiatri"; FB/TikTok title without the byline.
