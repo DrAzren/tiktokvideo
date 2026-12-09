@@ -57,13 +57,17 @@ LAYOUTS = {
     "qwide": {"win": (60, 610, 960, 620, 40), "face": (480, 310), "s": 1.0, "fixed": (750, 430)},
     # the studio wide cropped onto the middle chair (Dr Azren answering before his single comes up)
     "qdr":   {"win": (60, 610, 960, 620, 40), "face": (480, 300), "s": 1.9, "fixed": (975, 395)},
+    # the studio wide cropped onto the middle chair in a framed window near the top, infographic panel below
+    # (shows source x 728-1198: the host and the second guest stay outside)
+    "wdr":   {"win": (140, 210, 800, 600, 40), "face": (420, 215), "s": 1.7, "fixed": (975, 352)},
+    "wdr2":  {"win": (140, 210, 800, 600, 40), "face": (420, 222), "s": 1.8, "fixed": (975, 352)},
     # video fully covered by a full-screen card
     "off":   {"win": (0, 0, W, H, 0), "face": (540, 830), "s": 1.0, "fixed": (960, 420)},
 }
 # chrome per layout: (top scrim, bottom scrim, window rim, seam fade, window opacity)
 CHROME = {"med": (1, 1, 0, 0, 1), "med2": (1, 1, 0, 0, 1), "med3": (1, 1, 0, 0, 1), "close": (1, 1, 0, 0, 1), "split": (0, 0, 0, 1, 1),
           "split2": (0, 0, 0, 1, 1), "splitb": (0, 0, 0, 1, 1), "splitb2": (0, 0, 0, 1, 1), "offsb": (0, 0, 0, 0, 0), "qh": (0, 0, 1, 0, 1),
-          "pip": (0, 0, 1, 0, 1), "q": (0, 0, 1, 0, 1), "qwide": (0, 0, 1, 0, 1), "qdr": (0, 0, 1, 0, 1), "off": (0, 0, 0, 0, 0), "offs": (0, 0, 0, 0, 0)}
+          "pip": (0, 0, 1, 0, 1), "q": (0, 0, 1, 0, 1), "qwide": (0, 0, 1, 0, 1), "qdr": (0, 0, 1, 0, 1), "wdr": (0, 0, 1, 0, 1), "wdr2": (0, 0, 1, 0, 1), "off": (0, 0, 0, 0, 0), "offs": (0, 0, 0, 0, 0)}
 CAP_POS = {      # caption block: centre x, top y, max width, font px
     "top":  (540, 172, 940, 66),
     "seam": (540, 872, 960, 62),

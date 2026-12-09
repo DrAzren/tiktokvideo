@@ -1,0 +1,2426 @@
+{
+ "H1": {
+  "hyp": "So * sejauh mana rawatan perubatan * sokongan psikiatri|saikiatri ini bantu * membantu mereka untuk memulihkan * mungkin keadaan emosi mereka doktor",
+  "score": 0.758,
+  "words": [
+   {
+    "text": "So",
+    "start": 1427.601,
+    "end": 1427.682,
+    "score": 0.952
+   },
+   {
+    "text": "*",
+    "start": 1427.682,
+    "end": 1427.942,
+    "score": 1.0
+   },
+   {
+    "text": "sejauh",
+    "start": 1427.942,
+    "end": 1428.163,
+    "score": 0.881
+   },
+   {
+    "text": "mana",
+    "start": 1428.183,
+    "end": 1428.343,
+    "score": 0.683
+   },
+   {
+    "text": "rawatan",
+    "start": 1428.403,
+    "end": 1428.744,
+    "score": 0.99
+   },
+   {
+    "text": "perubatan",
+    "start": 1428.784,
+    "end": 1429.345,
+    "score": 0.978
+   },
+   {
+    "text": "*",
+    "start": 1429.345,
+    "end": 1430.648,
+    "score": 1.0
+   },
+   {
+    "text": "sokongan",
+    "start": 1430.648,
+    "end": 1431.049,
+    "score": 0.803
+   },
+   {
+    "text": "psikiatri",
+    "start": 1431.049,
+    "end": 1431.39,
+    "score": 0.658
+   },
+   {
+    "text": "ini",
+    "start": 1431.41,
+    "end": 1431.49,
+    "score": 0.811
+   },
+   {
+    "text": "bantu",
+    "start": 1431.53,
+    "end": 1431.791,
+    "score": 0.828
+   },
+   {
+    "text": "*",
+    "start": 1431.791,
+    "end": 1431.851,
+    "score": 1.0
+   },
+   {
+    "text": "membantu",
+    "start": 1431.851,
+    "end": 1432.312,
+    "score": 0.997
+   },
+   {
+    "text": "mereka",
+    "start": 1432.372,
+    "end": 1432.693,
+    "score": 0.974
+   },
+   {
+    "text": "untuk",
+    "start": 1432.793,
+    "end": 1433.054,
+    "score": 0.997
+   },
+   {
+    "text": "memulihkan",
+    "start": 1433.194,
+    "end": 1433.956,
+    "score": 0.956
+   },
+   {
+    "text": "*",
+    "start": 1433.956,
+    "end": 1434.216,
+    "score": 1.0
+   },
+   {
+    "text": "mungkin",
+    "start": 1434.216,
+    "end": 1434.477,
+    "score": 0.006
+   },
+   {
+    "text": "keadaan",
+    "start": 1434.477,
+    "end": 1434.697,
+    "score": 0.212
+   },
+   {
+    "text": "emosi",
+    "start": 1434.778,
+    "end": 1435.138,
+    "score": 0.619
+   },
+   {
+    "text": "mereka",
+    "start": 1435.219,
+    "end": 1435.439,
+    "score": 0.735
+   },
+   {
+    "text": "doktor",
+    "start": 1435.479,
+    "end": 1435.7,
+    "score": 0.459
+   }
+  ]
+ },
+ "D1": {
+  "hyp": "Itulah sebab kadang-kadang kalau kita tengok mereka yang mengalami tindakan yang mencederakan tubuh badan mereka ni, * mereka susah nak dapatkan bantuan daripada profesional kesihatan mental sebab macam saya beritahu tadi kebanyakannya di kalangan kanak-kanak ataupun",
+  "score": 0.8,
+  "words": [
+   {
+    "text": "Itulah",
+    "start": 1436.22,
+    "end": 1436.541,
+    "score": 0.766
+   },
+   {
+    "text": "sebab",
+    "start": 1436.821,
+    "end": 1436.961,
+    "score": 0.611
+   },
+   {
+    "text": "kadang-kadang",
+    "start": 1436.961,
+    "end": 1437.262,
+    "score": 0.515
+   },
+   {
+    "text": "kalau",
+    "start": 1437.282,
+    "end": 1437.402,
+    "score": 0.388
+   },
+   {
+    "text": "kita",
+    "start": 1437.442,
+    "end": 1437.562,
+    "score": 0.982
+   },
+   {
+    "text": "tengok",
+    "start": 1437.602,
+    "end": 1437.903,
+    "score": 0.941
+   },
+   {
+    "text": "mereka",
+    "start": 1437.923,
+    "end": 1438.243,
+    "score": 0.998
+   },
+   {
+    "text": "yang",
+    "start": 1438.323,
+    "end": 1438.443,
+    "score": 0.996
+   },
+   {
+    "text": "mengalami",
+    "start": 1438.443,
+    "end": 1438.924,
+    "score": 0.994
+   },
+   {
+    "text": "tindakan",
+    "start": 1439.485,
+    "end": 1439.966,
+    "score": 0.996
+   },
+   {
+    "text": "yang",
+    "start": 1440.026,
+    "end": 1440.146,
+    "score": 0.936
+   },
+   {
+    "text": "mencederakan",
+    "start": 1440.186,
+    "end": 1440.767,
+    "score": 0.767
+   },
+   {
+    "text": "tubuh",
+    "start": 1440.927,
+    "end": 1441.107,
+    "score": 0.973
+   },
+   {
+    "text": "badan",
+    "start": 1441.127,
+    "end": 1441.328,
+    "score": 0.707
+   },
+   {
+    "text": "mereka",
+    "start": 1441.348,
+    "end": 1441.628,
+    "score": 0.984
+   },
+   {
+    "text": "ni,",
+    "start": 1441.708,
+    "end": 1441.788,
+    "score": 0.97
+   },
+   {
+    "text": "*",
+    "start": 1441.788,
+    "end": 1442.81,
+    "score": 1.0
+   },
+   {
+    "text": "mereka",
+    "start": 1442.81,
+    "end": 1443.131,
+    "score": 0.995
+   },
+   {
+    "text": "susah",
+    "start": 1443.251,
+    "end": 1443.631,
+    "score": 0.995
+   },
+   {
+    "text": "nak",
+    "start": 1443.671,
+    "end": 1443.771,
+    "score": 0.876
+   },
+   {
+    "text": "dapatkan",
+    "start": 1443.812,
+    "end": 1444.172,
+    "score": 0.994
+   },
+   {
+    "text": "bantuan",
+    "start": 1444.212,
+    "end": 1444.613,
+    "score": 0.998
+   },
+   {
+    "text": "daripada",
+    "start": 1444.773,
+    "end": 1445.013,
+    "score": 0.761
+   },
+   {
+    "text": "profesional",
+    "start": 1445.053,
+    "end": 1445.394,
+    "score": 0.747
+   },
+   {
+    "text": "kesihatan",
+    "start": 1445.414,
+    "end": 1445.654,
+    "score": 0.377
+   },
+   {
+    "text": "mental",
+    "start": 1445.674,
+    "end": 1446.015,
+    "score": 0.821
+   },
+   {
+    "text": "sebab",
+    "start": 1446.115,
+    "end": 1446.275,
+    "score": 0.568
+   },
+   {
+    "text": "macam",
+    "start": 1446.516,
+    "end": 1446.716,
+    "score": 0.788
+   },
+   {
+    "text": "saya",
+    "start": 1446.736,
+    "end": 1446.816,
+    "score": 0.405
+   },
+   {
+    "text": "beritahu",
+    "start": 1446.816,
+    "end": 1447.056,
+    "score": 0.449
+   },
+   {
+    "text": "tadi",
+    "start": 1447.056,
+    "end": 1447.217,
+    "score": 0.614
+   },
+   {
+    "text": "kebanyakannya",
+    "start": 1447.517,
+    "end": 1447.958,
+    "score": 0.852
+   },
+   {
+    "text": "di",
+    "start": 1447.978,
+    "end": 1448.018,
+    "score": 0.982
+   },
+   {
+    "text": "kalangan",
+    "start": 1448.038,
+    "end": 1448.298,
+    "score": 0.799
+   },
+   {
+    "text": "kanak-kanak",
+    "start": 1448.318,
+    "end": 1448.739,
+    "score": 0.87
+   },
+   {
+    "text": "ataupun",
+    "start": 1448.779,
+    "end": 1449.12,
+    "score": 0.989
+   }
+  ]
+ },
+ "D2": {
+  "hyp": "pelajar sekolah menengah. Jadi mereka mungkin berfikir bahawa mereka kena dapatkan apa panggil persetujuan daripada ibu bapa dulu untuk pergi kan. Tapi setengah ibu bapa pula mereka memang tak nak, kata * anak aku tak gila, anak aku tak gila, tak nak rekod semua masuk dekat sekolah, nanti susah dapat kerja.",
+  "score": 0.825,
+  "words": [
+   {
+    "text": "pelajar",
+    "start": 1449.44,
+    "end": 1449.7,
+    "score": 0.834
+   },
+   {
+    "text": "sekolah",
+    "start": 1449.72,
+    "end": 1449.92,
+    "score": 0.66
+   },
+   {
+    "text": "menengah.",
+    "start": 1449.92,
+    "end": 1450.201,
+    "score": 0.761
+   },
+   {
+    "text": "Jadi",
+    "start": 1450.281,
+    "end": 1450.441,
+    "score": 0.999
+   },
+   {
+    "text": "mereka",
+    "start": 1450.501,
+    "end": 1450.841,
+    "score": 0.998
+   },
+   {
+    "text": "mungkin",
+    "start": 1451.341,
+    "end": 1451.681,
+    "score": 0.998
+   },
+   {
+    "text": "berfikir",
+    "start": 1452.362,
+    "end": 1452.722,
+    "score": 0.743
+   },
+   {
+    "text": "bahawa",
+    "start": 1452.742,
+    "end": 1453.042,
+    "score": 0.964
+   },
+   {
+    "text": "mereka",
+    "start": 1453.102,
+    "end": 1453.322,
+    "score": 0.997
+   },
+   {
+    "text": "kena",
+    "start": 1453.382,
+    "end": 1453.583,
+    "score": 0.983
+   },
+   {
+    "text": "dapatkan",
+    "start": 1453.703,
+    "end": 1454.203,
+    "score": 0.995
+   },
+   {
+    "text": "apa",
+    "start": 1454.763,
+    "end": 1455.103,
+    "score": 0.363
+   },
+   {
+    "text": "panggil",
+    "start": 1455.204,
+    "end": 1455.464,
+    "score": 0.747
+   },
+   {
+    "text": "persetujuan",
+    "start": 1455.504,
+    "end": 1455.904,
+    "score": 0.793
+   },
+   {
+    "text": "daripada",
+    "start": 1455.924,
+    "end": 1456.144,
+    "score": 0.746
+   },
+   {
+    "text": "ibu",
+    "start": 1456.184,
+    "end": 1456.264,
+    "score": 0.851
+   },
+   {
+    "text": "bapa",
+    "start": 1456.304,
+    "end": 1456.564,
+    "score": 0.986
+   },
+   {
+    "text": "dulu",
+    "start": 1456.624,
+    "end": 1456.804,
+    "score": 0.942
+   },
+   {
+    "text": "untuk",
+    "start": 1456.865,
+    "end": 1457.025,
+    "score": 0.992
+   },
+   {
+    "text": "pergi",
+    "start": 1457.045,
+    "end": 1457.225,
+    "score": 0.845
+   },
+   {
+    "text": "kan.",
+    "start": 1457.305,
+    "end": 1457.465,
+    "score": 0.711
+   },
+   {
+    "text": "Tapi",
+    "start": 1457.805,
+    "end": 1457.985,
+    "score": 0.996
+   },
+   {
+    "text": "setengah",
+    "start": 1458.045,
+    "end": 1458.305,
+    "score": 0.823
+   },
+   {
+    "text": "ibu",
+    "start": 1458.305,
+    "end": 1458.425,
+    "score": 0.927
+   },
+   {
+    "text": "bapa",
+    "start": 1458.465,
+    "end": 1458.646,
+    "score": 0.944
+   },
+   {
+    "text": "pula",
+    "start": 1458.706,
+    "end": 1458.846,
+    "score": 0.99
+   },
+   {
+    "text": "mereka",
+    "start": 1459.326,
+    "end": 1459.546,
+    "score": 0.993
+   },
+   {
+    "text": "memang",
+    "start": 1459.566,
+    "end": 1459.766,
+    "score": 0.555
+   },
+   {
+    "text": "tak",
+    "start": 1459.766,
+    "end": 1459.846,
+    "score": 0.809
+   },
+   {
+    "text": "nak,",
+    "start": 1459.926,
+    "end": 1460.086,
+    "score": 0.985
+   },
+   {
+    "text": "kata",
+    "start": 1460.407,
+    "end": 1460.587,
+    "score": 0.732
+   },
+   {
+    "text": "*",
+    "start": 1460.587,
+    "end": 1460.927,
+    "score": 1.0
+   },
+   {
+    "text": "anak",
+    "start": 1460.927,
+    "end": 1461.067,
+    "score": 0.688
+   },
+   {
+    "text": "aku",
+    "start": 1461.107,
+    "end": 1461.247,
+    "score": 0.988
+   },
+   {
+    "text": "tak",
+    "start": 1461.287,
+    "end": 1461.367,
+    "score": 0.788
+   },
+   {
+    "text": "gila,",
+    "start": 1461.427,
+    "end": 1461.667,
+    "score": 0.916
+   },
+   {
+    "text": "anak",
+    "start": 1462.228,
+    "end": 1462.368,
+    "score": 0.611
+   },
+   {
+    "text": "aku",
+    "start": 1462.388,
+    "end": 1462.488,
+    "score": 0.971
+   },
+   {
+    "text": "tak",
+    "start": 1462.528,
+    "end": 1462.608,
+    "score": 0.814
+   },
+   {
+    "text": "gila,",
+    "start": 1462.648,
+    "end": 1462.868,
+    "score": 0.98
+   },
+   {
+    "text": "tak",
+    "start": 1463.008,
+    "end": 1463.108,
+    "score": 0.72
+   },
+   {
+    "text": "nak",
+    "start": 1463.188,
+    "end": 1463.288,
+    "score": 0.98
+   },
+   {
+    "text": "rekod",
+    "start": 1463.348,
+    "end": 1463.669,
+    "score": 0.742
+   },
+   {
+    "text": "semua",
+    "start": 1463.749,
+    "end": 1463.909,
+    "score": 0.908
+   },
+   {
+    "text": "masuk",
+    "start": 1463.929,
+    "end": 1464.149,
+    "score": 0.771
+   },
+   {
+    "text": "dekat",
+    "start": 1464.149,
+    "end": 1464.309,
+    "score": 0.63
+   },
+   {
+    "text": "sekolah,",
+    "start": 1464.329,
+    "end": 1464.629,
+    "score": 0.85
+   },
+   {
+    "text": "nanti",
+    "start": 1464.669,
+    "end": 1464.829,
+    "score": 0.386
+   },
+   {
+    "text": "susah",
+    "start": 1464.869,
+    "end": 1465.009,
+    "score": 0.461
+   },
+   {
+    "text": "dapat",
+    "start": 1465.029,
+    "end": 1465.209,
+    "score": 0.723
+   },
+   {
+    "text": "kerja.",
+    "start": 1465.25,
+    "end": 1465.47,
+    "score": 0.83
+   }
+  ]
+ },
+ "D3": {
+  "hyp": "Jadi sebenarnya kita kena faham bahawa rawatan dekat psikiatri|saikiatri ni kita tak adalah simpan apa * release|rilis rekod-rekod anak-anak kepada sesiapa tanpa kebenaran waris lah sebenarnya.",
+  "score": 0.852,
+  "words": [
+   {
+    "text": "Jadi",
+    "start": 1466.05,
+    "end": 1466.21,
+    "score": 0.997
+   },
+   {
+    "text": "sebenarnya",
+    "start": 1466.27,
+    "end": 1466.571,
+    "score": 0.717
+   },
+   {
+    "text": "kita",
+    "start": 1466.851,
+    "end": 1466.991,
+    "score": 0.995
+   },
+   {
+    "text": "kena",
+    "start": 1467.011,
+    "end": 1467.131,
+    "score": 0.749
+   },
+   {
+    "text": "faham",
+    "start": 1467.171,
+    "end": 1467.431,
+    "score": 0.985
+   },
+   {
+    "text": "bahawa",
+    "start": 1467.471,
+    "end": 1467.812,
+    "score": 0.975
+   },
+   {
+    "text": "rawatan",
+    "start": 1468.552,
+    "end": 1468.913,
+    "score": 0.995
+   },
+   {
+    "text": "dekat",
+    "start": 1468.953,
+    "end": 1469.053,
+    "score": 0.123
+   },
+   {
+    "text": "psikiatri",
+    "start": 1469.073,
+    "end": 1469.453,
+    "score": 0.725
+   },
+   {
+    "text": "ni",
+    "start": 1469.533,
+    "end": 1469.593,
+    "score": 0.99
+   },
+   {
+    "text": "kita",
+    "start": 1469.654,
+    "end": 1469.854,
+    "score": 0.996
+   },
+   {
+    "text": "tak",
+    "start": 1469.914,
+    "end": 1470.034,
+    "score": 0.745
+   },
+   {
+    "text": "adalah",
+    "start": 1470.034,
+    "end": 1470.274,
+    "score": 0.674
+   },
+   {
+    "text": "simpan",
+    "start": 1470.374,
+    "end": 1470.815,
+    "score": 0.91
+   },
+   {
+    "text": "apa",
+    "start": 1470.895,
+    "end": 1471.035,
+    "score": 0.988
+   },
+   {
+    "text": "*",
+    "start": 1471.035,
+    "end": 1471.535,
+    "score": 1.0
+   },
+   {
+    "text": "release",
+    "start": 1471.535,
+    "end": 1471.876,
+    "score": 0.956
+   },
+   {
+    "text": "rekod-rekod",
+    "start": 1472.036,
+    "end": 1472.516,
+    "score": 0.813
+   },
+   {
+    "text": "anak-anak",
+    "start": 1472.576,
+    "end": 1472.917,
+    "score": 0.961
+   },
+   {
+    "text": "kepada",
+    "start": 1472.957,
+    "end": 1473.157,
+    "score": 0.997
+   },
+   {
+    "text": "sesiapa",
+    "start": 1473.197,
+    "end": 1473.557,
+    "score": 0.917
+   },
+   {
+    "text": "tanpa",
+    "start": 1473.697,
+    "end": 1473.938,
+    "score": 0.833
+   },
+   {
+    "text": "kebenaran",
+    "start": 1473.998,
+    "end": 1474.478,
+    "score": 0.99
+   },
+   {
+    "text": "waris",
+    "start": 1474.959,
+    "end": 1475.239,
+    "score": 0.948
+   },
+   {
+    "text": "lah",
+    "start": 1475.299,
+    "end": 1475.419,
+    "score": 0.941
+   },
+   {
+    "text": "sebenarnya.",
+    "start": 1475.679,
+    "end": 1475.98,
+    "score": 0.693
+   }
+  ]
+ },
+ "D4": {
+  "hyp": "Dan apa yang doktor akan assess|eses bila doktor tengok seseorang pesakit tu, doktor akan duduk sit down|daun dengan patient|pesen selama satu hingga dua jam untuk kita tanya, * sebelum dia mengalami * * apa tu kesakitan fizikal tu, tanya apa episod yang berlaku sebelum dia buat benda tu. Ada apa-apa tak yang berlaku, trigger|triger dia kan.",
+  "score": 0.869,
+  "words": [
+   {
+    "text": "Dan",
+    "start": 1476.44,
+    "end": 1476.64,
+    "score": 0.996
+   },
+   {
+    "text": "apa",
+    "start": 1477.261,
+    "end": 1477.461,
+    "score": 0.997
+   },
+   {
+    "text": "yang",
+    "start": 1477.541,
+    "end": 1477.681,
+    "score": 0.979
+   },
+   {
+    "text": "doktor",
+    "start": 1477.701,
+    "end": 1478.021,
+    "score": 0.596
+   },
+   {
+    "text": "akan",
+    "start": 1478.061,
+    "end": 1478.321,
+    "score": 0.994
+   },
+   {
+    "text": "assess",
+    "start": 1478.461,
+    "end": 1478.801,
+    "score": 0.885
+   },
+   {
+    "text": "bila",
+    "start": 1478.921,
+    "end": 1479.082,
+    "score": 0.996
+   },
+   {
+    "text": "doktor",
+    "start": 1479.102,
+    "end": 1479.322,
+    "score": 0.649
+   },
+   {
+    "text": "tengok",
+    "start": 1479.342,
+    "end": 1479.562,
+    "score": 0.917
+   },
+   {
+    "text": "seseorang",
+    "start": 1479.722,
+    "end": 1480.182,
+    "score": 0.84
+   },
+   {
+    "text": "pesakit",
+    "start": 1480.182,
+    "end": 1480.502,
+    "score": 0.946
+   },
+   {
+    "text": "tu,",
+    "start": 1480.542,
+    "end": 1480.602,
+    "score": 0.913
+   },
+   {
+    "text": "doktor",
+    "start": 1480.662,
+    "end": 1480.903,
+    "score": 0.553
+   },
+   {
+    "text": "akan",
+    "start": 1481.463,
+    "end": 1481.663,
+    "score": 0.989
+   },
+   {
+    "text": "duduk",
+    "start": 1481.683,
+    "end": 1481.943,
+    "score": 0.975
+   },
+   {
+    "text": "sit",
+    "start": 1482.003,
+    "end": 1482.143,
+    "score": 0.677
+   },
+   {
+    "text": "down",
+    "start": 1482.223,
+    "end": 1482.363,
+    "score": 0.945
+   },
+   {
+    "text": "dengan",
+    "start": 1482.383,
+    "end": 1482.563,
+    "score": 0.978
+   },
+   {
+    "text": "patient",
+    "start": 1482.583,
+    "end": 1482.964,
+    "score": 0.851
+   },
+   {
+    "text": "selama",
+    "start": 1483.064,
+    "end": 1483.344,
+    "score": 0.989
+   },
+   {
+    "text": "satu",
+    "start": 1483.444,
+    "end": 1483.744,
+    "score": 0.925
+   },
+   {
+    "text": "hingga",
+    "start": 1483.844,
+    "end": 1484.024,
+    "score": 0.992
+   },
+   {
+    "text": "dua",
+    "start": 1484.064,
+    "end": 1484.204,
+    "score": 0.974
+   },
+   {
+    "text": "jam",
+    "start": 1484.284,
+    "end": 1484.444,
+    "score": 0.996
+   },
+   {
+    "text": "untuk",
+    "start": 1484.825,
+    "end": 1484.985,
+    "score": 0.996
+   },
+   {
+    "text": "kita",
+    "start": 1485.005,
+    "end": 1485.165,
+    "score": 0.997
+   },
+   {
+    "text": "tanya,",
+    "start": 1485.205,
+    "end": 1485.465,
+    "score": 0.956
+   },
+   {
+    "text": "*",
+    "start": 1485.465,
+    "end": 1486.165,
+    "score": 1.0
+   },
+   {
+    "text": "sebelum",
+    "start": 1486.165,
+    "end": 1486.466,
+    "score": 0.996
+   },
+   {
+    "text": "dia",
+    "start": 1486.546,
+    "end": 1486.726,
+    "score": 0.976
+   },
+   {
+    "text": "mengalami",
+    "start": 1486.926,
+    "end": 1487.346,
+    "score": 0.979
+   },
+   {
+    "text": "*",
+    "start": 1487.346,
+    "end": 1488.046,
+    "score": 1.0
+   },
+   {
+    "text": "*",
+    "start": 1488.066,
+    "end": 1488.247,
+    "score": 1.0
+   },
+   {
+    "text": "apa",
+    "start": 1488.247,
+    "end": 1488.387,
+    "score": 0.776
+   },
+   {
+    "text": "tu",
+    "start": 1488.427,
+    "end": 1488.467,
+    "score": 0.891
+   },
+   {
+    "text": "kesakitan",
+    "start": 1488.527,
+    "end": 1488.827,
+    "score": 0.855
+   },
+   {
+    "text": "fizikal",
+    "start": 1488.847,
+    "end": 1489.167,
+    "score": 0.623
+   },
+   {
+    "text": "tu,",
+    "start": 1489.227,
+    "end": 1489.307,
+    "score": 0.949
+   },
+   {
+    "text": "tanya",
+    "start": 1489.507,
+    "end": 1489.687,
+    "score": 0.955
+   },
+   {
+    "text": "apa",
+    "start": 1489.767,
+    "end": 1489.928,
+    "score": 0.996
+   },
+   {
+    "text": "episod",
+    "start": 1490.008,
+    "end": 1490.288,
+    "score": 0.653
+   },
+   {
+    "text": "yang",
+    "start": 1490.308,
+    "end": 1490.388,
+    "score": 0.995
+   },
+   {
+    "text": "berlaku",
+    "start": 1490.388,
+    "end": 1490.748,
+    "score": 0.848
+   },
+   {
+    "text": "sebelum",
+    "start": 1490.868,
+    "end": 1491.208,
+    "score": 0.997
+   },
+   {
+    "text": "dia",
+    "start": 1491.268,
+    "end": 1491.368,
+    "score": 0.961
+   },
+   {
+    "text": "buat",
+    "start": 1491.388,
+    "end": 1491.528,
+    "score": 0.973
+   },
+   {
+    "text": "benda",
+    "start": 1491.548,
+    "end": 1491.708,
+    "score": 0.799
+   },
+   {
+    "text": "tu.",
+    "start": 1491.749,
+    "end": 1491.829,
+    "score": 0.992
+   },
+   {
+    "text": "Ada",
+    "start": 1492.069,
+    "end": 1492.189,
+    "score": 0.992
+   },
+   {
+    "text": "apa-apa",
+    "start": 1492.209,
+    "end": 1492.429,
+    "score": 0.493
+   },
+   {
+    "text": "tak",
+    "start": 1492.469,
+    "end": 1492.569,
+    "score": 0.933
+   },
+   {
+    "text": "yang",
+    "start": 1492.609,
+    "end": 1492.709,
+    "score": 0.961
+   },
+   {
+    "text": "berlaku,",
+    "start": 1492.709,
+    "end": 1492.989,
+    "score": 0.855
+   },
+   {
+    "text": "trigger",
+    "start": 1493.089,
+    "end": 1493.55,
+    "score": 0.66
+   },
+   {
+    "text": "dia",
+    "start": 1493.63,
+    "end": 1493.71,
+    "score": 0.315
+   },
+   {
+    "text": "kan.",
+    "start": 1493.75,
+    "end": 1493.87,
+    "score": 0.54
+   }
+  ]
+ },
+ "D5": {
+  "hyp": "Lepas tu kita tanya gejala-gejala anxiety|enzaiti ataupun depression|dipresyen yang menyebabkan jadinya macam tu. Ada tak trauma pada masa lalu? Ada * apa panggil masalah neuroperkembangan ke? Dan lain-lain lagi lah, banyak benda doktor akan tanya sebenarnya, daripada kecik punya zaman lagi. And|en then|den",
+  "score": 0.772,
+  "words": [
+   {
+    "text": "Lepas",
+    "start": 1494.45,
+    "end": 1494.63,
+    "score": 0.867
+   },
+   {
+    "text": "tu",
+    "start": 1494.69,
+    "end": 1494.73,
+    "score": 0.613
+   },
+   {
+    "text": "kita",
+    "start": 1494.751,
+    "end": 1494.871,
+    "score": 0.836
+   },
+   {
+    "text": "tanya",
+    "start": 1494.911,
+    "end": 1495.131,
+    "score": 0.898
+   },
+   {
+    "text": "gejala-gejala",
+    "start": 1496.312,
+    "end": 1496.873,
+    "score": 0.951
+   },
+   {
+    "text": "anxiety",
+    "start": 1496.953,
+    "end": 1497.294,
+    "score": 0.843
+   },
+   {
+    "text": "ataupun",
+    "start": 1497.394,
+    "end": 1497.654,
+    "score": 0.979
+   },
+   {
+    "text": "depression",
+    "start": 1497.674,
+    "end": 1498.235,
+    "score": 0.729
+   },
+   {
+    "text": "yang",
+    "start": 1498.415,
+    "end": 1498.495,
+    "score": 0.934
+   },
+   {
+    "text": "menyebabkan",
+    "start": 1498.495,
+    "end": 1498.916,
+    "score": 0.886
+   },
+   {
+    "text": "jadinya",
+    "start": 1498.956,
+    "end": 1499.316,
+    "score": 0.96
+   },
+   {
+    "text": "macam",
+    "start": 1499.336,
+    "end": 1499.517,
+    "score": 0.316
+   },
+   {
+    "text": "tu.",
+    "start": 1499.577,
+    "end": 1499.657,
+    "score": 0.966
+   },
+   {
+    "text": "Ada",
+    "start": 1500.278,
+    "end": 1500.398,
+    "score": 0.986
+   },
+   {
+    "text": "tak",
+    "start": 1500.438,
+    "end": 1500.558,
+    "score": 0.923
+   },
+   {
+    "text": "trauma",
+    "start": 1500.578,
+    "end": 1500.858,
+    "score": 0.772
+   },
+   {
+    "text": "pada",
+    "start": 1500.938,
+    "end": 1501.079,
+    "score": 0.994
+   },
+   {
+    "text": "masa",
+    "start": 1501.119,
+    "end": 1501.279,
+    "score": 0.988
+   },
+   {
+    "text": "lalu?",
+    "start": 1501.339,
+    "end": 1501.559,
+    "score": 0.994
+   },
+   {
+    "text": "Ada",
+    "start": 1502.16,
+    "end": 1502.36,
+    "score": 0.81
+   },
+   {
+    "text": "*",
+    "start": 1502.36,
+    "end": 1503.522,
+    "score": 1.0
+   },
+   {
+    "text": "apa",
+    "start": 1503.522,
+    "end": 1503.682,
+    "score": 0.901
+   },
+   {
+    "text": "panggil",
+    "start": 1503.802,
+    "end": 1504.022,
+    "score": 0.425
+   },
+   {
+    "text": "masalah",
+    "start": 1504.062,
+    "end": 1504.403,
+    "score": 0.949
+   },
+   {
+    "text": "neuroperkembangan",
+    "start": 1504.423,
+    "end": 1505.164,
+    "score": 0.784
+   },
+   {
+    "text": "ke?",
+    "start": 1505.244,
+    "end": 1505.324,
+    "score": 0.861
+   },
+   {
+    "text": "Dan",
+    "start": 1505.604,
+    "end": 1505.724,
+    "score": 0.829
+   },
+   {
+    "text": "lain-lain",
+    "start": 1505.745,
+    "end": 1505.925,
+    "score": 0.259
+   },
+   {
+    "text": "lagi",
+    "start": 1505.925,
+    "end": 1506.065,
+    "score": 0.739
+   },
+   {
+    "text": "lah,",
+    "start": 1506.085,
+    "end": 1506.165,
+    "score": 0.816
+   },
+   {
+    "text": "banyak",
+    "start": 1506.185,
+    "end": 1506.526,
+    "score": 0.905
+   },
+   {
+    "text": "benda",
+    "start": 1506.546,
+    "end": 1506.686,
+    "score": 0.606
+   },
+   {
+    "text": "doktor",
+    "start": 1506.726,
+    "end": 1506.946,
+    "score": 0.541
+   },
+   {
+    "text": "akan",
+    "start": 1506.946,
+    "end": 1507.066,
+    "score": 0.672
+   },
+   {
+    "text": "tanya",
+    "start": 1507.086,
+    "end": 1507.266,
+    "score": 0.944
+   },
+   {
+    "text": "sebenarnya,",
+    "start": 1507.307,
+    "end": 1507.547,
+    "score": 0.559
+   },
+   {
+    "text": "daripada",
+    "start": 1507.567,
+    "end": 1507.867,
+    "score": 0.834
+   },
+   {
+    "text": "kecik",
+    "start": 1508.007,
+    "end": 1508.388,
+    "score": 0.942
+   },
+   {
+    "text": "punya",
+    "start": 1508.428,
+    "end": 1508.568,
+    "score": 0.732
+   },
+   {
+    "text": "zaman",
+    "start": 1508.608,
+    "end": 1508.889,
+    "score": 0.794
+   },
+   {
+    "text": "lagi.",
+    "start": 1508.929,
+    "end": 1509.049,
+    "score": 0.499
+   },
+   {
+    "text": "And",
+    "start": 1509.129,
+    "end": 1509.169,
+    "score": 0.025
+   },
+   {
+    "text": "then",
+    "start": 1509.189,
+    "end": 1509.289,
+    "score": 0.27
+   }
+  ]
+ },
+ "D6": {
+  "hyp": "kita akan provide|provaid like|laik some|sam psikoterapi|saikoterapi, * terapi-terapi tertentu seperti CBT|sibiti. * CBT|sibiti ni maksudnya Cognitive|kognitif Behavioural|bihavioral Therapy|terapi lah, di mana kita akan ajar patient-patient|pesenpesen bahawa tindakan tersebut tidak sihat, dan pemikiran mereka tu kita akan cuba",
+  "score": 0.898,
+  "words": [
+   {
+    "text": "kita",
+    "start": 1510.371,
+    "end": 1510.571,
+    "score": 0.995
+   },
+   {
+    "text": "akan",
+    "start": 1510.631,
+    "end": 1510.791,
+    "score": 0.985
+   },
+   {
+    "text": "provide",
+    "start": 1510.831,
+    "end": 1511.192,
+    "score": 0.816
+   },
+   {
+    "text": "like",
+    "start": 1511.232,
+    "end": 1511.392,
+    "score": 0.752
+   },
+   {
+    "text": "some",
+    "start": 1511.532,
+    "end": 1511.732,
+    "score": 0.823
+   },
+   {
+    "text": "psikoterapi",
+    "start": 1512.013,
+    "end": 1512.613,
+    "score": 0.867
+   },
+   {
+    "text": "*",
+    "start": 1512.613,
+    "end": 1513.154,
+    "score": 1.0
+   },
+   {
+    "text": "terapi-terapi",
+    "start": 1513.154,
+    "end": 1513.675,
+    "score": 0.967
+   },
+   {
+    "text": "tertentu",
+    "start": 1513.735,
+    "end": 1514.055,
+    "score": 0.976
+   },
+   {
+    "text": "seperti",
+    "start": 1514.155,
+    "end": 1514.516,
+    "score": 0.92
+   },
+   {
+    "text": "CBT",
+    "start": 1514.576,
+    "end": 1514.976,
+    "score": 0.955
+   },
+   {
+    "text": "*",
+    "start": 1514.976,
+    "end": 1515.617,
+    "score": 1.0
+   },
+   {
+    "text": "CBT",
+    "start": 1515.617,
+    "end": 1515.938,
+    "score": 0.955
+   },
+   {
+    "text": "ni",
+    "start": 1515.978,
+    "end": 1516.038,
+    "score": 0.846
+   },
+   {
+    "text": "maksudnya",
+    "start": 1516.078,
+    "end": 1516.418,
+    "score": 0.94
+   },
+   {
+    "text": "Cognitive",
+    "start": 1516.899,
+    "end": 1517.279,
+    "score": 0.651
+   },
+   {
+    "text": "Behavioural",
+    "start": 1517.299,
+    "end": 1517.64,
+    "score": 0.46
+   },
+   {
+    "text": "Therapy",
+    "start": 1517.68,
+    "end": 1517.94,
+    "score": 0.936
+   },
+   {
+    "text": "lah,",
+    "start": 1518.0,
+    "end": 1518.1,
+    "score": 0.947
+   },
+   {
+    "text": "di",
+    "start": 1518.12,
+    "end": 1518.18,
+    "score": 0.991
+   },
+   {
+    "text": "mana",
+    "start": 1518.22,
+    "end": 1518.401,
+    "score": 0.996
+   },
+   {
+    "text": "kita",
+    "start": 1518.461,
+    "end": 1518.681,
+    "score": 0.997
+   },
+   {
+    "text": "akan",
+    "start": 1518.721,
+    "end": 1518.881,
+    "score": 0.993
+   },
+   {
+    "text": "ajar",
+    "start": 1519.001,
+    "end": 1519.342,
+    "score": 0.767
+   },
+   {
+    "text": "patient-patient",
+    "start": 1519.722,
+    "end": 1520.223,
+    "score": 0.749
+   },
+   {
+    "text": "bahawa",
+    "start": 1520.263,
+    "end": 1520.583,
+    "score": 0.991
+   },
+   {
+    "text": "tindakan",
+    "start": 1520.984,
+    "end": 1521.384,
+    "score": 0.991
+   },
+   {
+    "text": "tersebut",
+    "start": 1521.424,
+    "end": 1521.745,
+    "score": 0.992
+   },
+   {
+    "text": "tidak",
+    "start": 1521.825,
+    "end": 1522.025,
+    "score": 0.992
+   },
+   {
+    "text": "sihat,",
+    "start": 1522.065,
+    "end": 1522.366,
+    "score": 0.908
+   },
+   {
+    "text": "dan",
+    "start": 1522.506,
+    "end": 1522.626,
+    "score": 0.985
+   },
+   {
+    "text": "pemikiran",
+    "start": 1523.167,
+    "end": 1523.587,
+    "score": 0.988
+   },
+   {
+    "text": "mereka",
+    "start": 1523.607,
+    "end": 1523.847,
+    "score": 0.962
+   },
+   {
+    "text": "tu",
+    "start": 1523.888,
+    "end": 1523.948,
+    "score": 0.981
+   },
+   {
+    "text": "kita",
+    "start": 1524.008,
+    "end": 1524.148,
+    "score": 0.98
+   },
+   {
+    "text": "akan",
+    "start": 1524.208,
+    "end": 1524.348,
+    "score": 0.965
+   },
+   {
+    "text": "cuba",
+    "start": 1524.388,
+    "end": 1524.709,
+    "score": 0.899
+   }
+  ]
+ },
+ "D7": {
+  "hyp": "* ubah daripada pemikiran negatif kepada alternative|alternatif thoughts|tots yang lebih sihat lah, supaya mereka dapat perbuatan mereka tu akan menjadi lebih sihat pada masa akan datang. Tapi dia adalah structure|strakce structured|strakced yang terbuat. Itu adalah satulah.",
+  "score": 0.901,
+  "words": [
+   {
+    "text": "*",
+    "start": 1525.6,
+    "end": 1526.121,
+    "score": 1.0
+   },
+   {
+    "text": "ubah",
+    "start": 1526.121,
+    "end": 1526.361,
+    "score": 0.994
+   },
+   {
+    "text": "daripada",
+    "start": 1526.401,
+    "end": 1526.722,
+    "score": 0.989
+   },
+   {
+    "text": "pemikiran",
+    "start": 1526.782,
+    "end": 1527.162,
+    "score": 0.956
+   },
+   {
+    "text": "negatif",
+    "start": 1527.443,
+    "end": 1527.863,
+    "score": 0.994
+   },
+   {
+    "text": "kepada",
+    "start": 1527.943,
+    "end": 1528.244,
+    "score": 0.997
+   },
+   {
+    "text": "alternative",
+    "start": 1528.364,
+    "end": 1528.865,
+    "score": 0.977
+   },
+   {
+    "text": "thoughts",
+    "start": 1528.965,
+    "end": 1529.145,
+    "score": 0.801
+   },
+   {
+    "text": "yang",
+    "start": 1529.185,
+    "end": 1529.305,
+    "score": 0.902
+   },
+   {
+    "text": "lebih",
+    "start": 1529.305,
+    "end": 1529.486,
+    "score": 0.984
+   },
+   {
+    "text": "sihat",
+    "start": 1529.526,
+    "end": 1529.806,
+    "score": 0.742
+   },
+   {
+    "text": "lah,",
+    "start": 1529.846,
+    "end": 1529.946,
+    "score": 0.99
+   },
+   {
+    "text": "supaya",
+    "start": 1530.527,
+    "end": 1530.888,
+    "score": 0.999
+   },
+   {
+    "text": "mereka",
+    "start": 1531.088,
+    "end": 1531.328,
+    "score": 0.995
+   },
+   {
+    "text": "dapat",
+    "start": 1531.368,
+    "end": 1531.569,
+    "score": 0.983
+   },
+   {
+    "text": "perbuatan",
+    "start": 1532.229,
+    "end": 1532.63,
+    "score": 0.886
+   },
+   {
+    "text": "mereka",
+    "start": 1532.65,
+    "end": 1532.87,
+    "score": 0.996
+   },
+   {
+    "text": "tu",
+    "start": 1532.951,
+    "end": 1533.011,
+    "score": 0.936
+   },
+   {
+    "text": "akan",
+    "start": 1533.171,
+    "end": 1533.451,
+    "score": 0.988
+   },
+   {
+    "text": "menjadi",
+    "start": 1533.992,
+    "end": 1534.252,
+    "score": 0.99
+   },
+   {
+    "text": "lebih",
+    "start": 1534.312,
+    "end": 1534.513,
+    "score": 0.995
+   },
+   {
+    "text": "sihat",
+    "start": 1534.553,
+    "end": 1534.853,
+    "score": 0.71
+   },
+   {
+    "text": "pada",
+    "start": 1534.893,
+    "end": 1535.033,
+    "score": 0.992
+   },
+   {
+    "text": "masa",
+    "start": 1535.054,
+    "end": 1535.214,
+    "score": 0.991
+   },
+   {
+    "text": "akan",
+    "start": 1535.274,
+    "end": 1535.414,
+    "score": 0.949
+   },
+   {
+    "text": "datang.",
+    "start": 1535.434,
+    "end": 1535.734,
+    "score": 0.98
+   },
+   {
+    "text": "Tapi",
+    "start": 1536.516,
+    "end": 1536.716,
+    "score": 0.993
+   },
+   {
+    "text": "dia",
+    "start": 1536.776,
+    "end": 1536.876,
+    "score": 0.942
+   },
+   {
+    "text": "adalah",
+    "start": 1536.936,
+    "end": 1537.217,
+    "score": 0.978
+   },
+   {
+    "text": "structure",
+    "start": 1537.257,
+    "end": 1537.557,
+    "score": 0.749
+   },
+   {
+    "text": "structured",
+    "start": 1537.617,
+    "end": 1538.018,
+    "score": 0.745
+   },
+   {
+    "text": "yang",
+    "start": 1538.078,
+    "end": 1538.198,
+    "score": 0.804
+   },
+   {
+    "text": "terbuat.",
+    "start": 1538.218,
+    "end": 1538.478,
+    "score": 0.836
+   },
+   {
+    "text": "Itu",
+    "start": 1538.498,
+    "end": 1538.579,
+    "score": 0.569
+   },
+   {
+    "text": "adalah",
+    "start": 1538.599,
+    "end": 1538.759,
+    "score": 0.236
+   },
+   {
+    "text": "satulah.",
+    "start": 1538.759,
+    "end": 1539.139,
+    "score": 0.924
+   }
+  ]
+ },
+ "D8": {
+  "hyp": "And|en then|den of course|kos kita akan melibatkan juga orang sekeliling dia, sebab remaja ni dia tak boleh dia sorang je. Dia bukan individualis macam dewasa. * Remaja ni mestilah melibatkan keseluruhan struktur dekat dia punya *",
+  "score": 0.899,
+  "words": [
+   {
+    "text": "And",
+    "start": 1539.58,
+    "end": 1539.64,
+    "score": 0.603
+   },
+   {
+    "text": "then",
+    "start": 1539.68,
+    "end": 1539.841,
+    "score": 0.918
+   },
+   {
+    "text": "of",
+    "start": 1540.041,
+    "end": 1540.141,
+    "score": 0.969
+   },
+   {
+    "text": "course",
+    "start": 1540.201,
+    "end": 1540.381,
+    "score": 0.991
+   },
+   {
+    "text": "kita",
+    "start": 1540.461,
+    "end": 1540.682,
+    "score": 0.997
+   },
+   {
+    "text": "akan",
+    "start": 1540.742,
+    "end": 1540.922,
+    "score": 0.998
+   },
+   {
+    "text": "melibatkan",
+    "start": 1540.962,
+    "end": 1541.443,
+    "score": 0.996
+   },
+   {
+    "text": "juga",
+    "start": 1541.483,
+    "end": 1541.683,
+    "score": 0.998
+   },
+   {
+    "text": "orang",
+    "start": 1542.124,
+    "end": 1542.304,
+    "score": 0.974
+   },
+   {
+    "text": "sekeliling",
+    "start": 1542.304,
+    "end": 1542.725,
+    "score": 0.924
+   },
+   {
+    "text": "dia,",
+    "start": 1542.745,
+    "end": 1542.845,
+    "score": 0.504
+   },
+   {
+    "text": "sebab",
+    "start": 1543.366,
+    "end": 1543.566,
+    "score": 0.962
+   },
+   {
+    "text": "remaja",
+    "start": 1543.606,
+    "end": 1543.947,
+    "score": 0.892
+   },
+   {
+    "text": "ni",
+    "start": 1544.067,
+    "end": 1544.167,
+    "score": 0.865
+   },
+   {
+    "text": "dia",
+    "start": 1544.267,
+    "end": 1544.367,
+    "score": 0.953
+   },
+   {
+    "text": "tak",
+    "start": 1544.387,
+    "end": 1544.467,
+    "score": 0.931
+   },
+   {
+    "text": "boleh",
+    "start": 1544.487,
+    "end": 1544.628,
+    "score": 0.643
+   },
+   {
+    "text": "dia",
+    "start": 1544.648,
+    "end": 1544.708,
+    "score": 0.531
+   },
+   {
+    "text": "sorang",
+    "start": 1544.728,
+    "end": 1545.028,
+    "score": 0.922
+   },
+   {
+    "text": "je.",
+    "start": 1545.068,
+    "end": 1545.148,
+    "score": 0.655
+   },
+   {
+    "text": "Dia",
+    "start": 1545.469,
+    "end": 1545.569,
+    "score": 0.97
+   },
+   {
+    "text": "bukan",
+    "start": 1545.609,
+    "end": 1545.809,
+    "score": 0.939
+   },
+   {
+    "text": "individualis",
+    "start": 1545.87,
+    "end": 1546.37,
+    "score": 0.815
+   },
+   {
+    "text": "macam",
+    "start": 1546.41,
+    "end": 1546.691,
+    "score": 0.878
+   },
+   {
+    "text": "dewasa.",
+    "start": 1546.811,
+    "end": 1547.171,
+    "score": 0.841
+   },
+   {
+    "text": "*",
+    "start": 1547.171,
+    "end": 1547.552,
+    "score": 1.0
+   },
+   {
+    "text": "Remaja",
+    "start": 1547.552,
+    "end": 1547.852,
+    "score": 0.89
+   },
+   {
+    "text": "ni",
+    "start": 1547.933,
+    "end": 1547.993,
+    "score": 0.99
+   },
+   {
+    "text": "mestilah",
+    "start": 1548.033,
+    "end": 1548.313,
+    "score": 0.992
+   },
+   {
+    "text": "melibatkan",
+    "start": 1548.333,
+    "end": 1548.814,
+    "score": 0.992
+   },
+   {
+    "text": "keseluruhan",
+    "start": 1549.134,
+    "end": 1549.896,
+    "score": 0.974
+   },
+   {
+    "text": "struktur",
+    "start": 1550.797,
+    "end": 1551.338,
+    "score": 0.983
+   },
+   {
+    "text": "dekat",
+    "start": 1551.378,
+    "end": 1551.638,
+    "score": 0.681
+   },
+   {
+    "text": "dia",
+    "start": 1551.658,
+    "end": 1551.758,
+    "score": 0.976
+   },
+   {
+    "text": "punya",
+    "start": 1551.798,
+    "end": 1551.999,
+    "score": 0.726
+   },
+   {
+    "text": "*",
+    "start": 1551.999,
+    "end": 1552.9,
+    "score": 1.0
+   }
+  ]
+ },
+ "D9": {
+  "hyp": "Contohnya ibu bapa, kawan-kawan dia, organisasi sekolah dan lain-lain lagi lah. Yang tu antara kepentingan lah * kepentingan rawatan tu sebenarnya. Jadi penting kepada ibu bapa lah untuk aware|ewer bahawa jika gejala-gejala ini tidak dirawat, ia boleh mendatangkan komplikasi yang lebih berbahaya kepada kanak-kanak dan boleh bawa kepada dewasa nanti sebenarnya.",
+  "score": 0.9,
+  "words": [
+   {
+    "text": "Contohnya",
+    "start": 1552.86,
+    "end": 1553.2,
+    "score": 0.963
+   },
+   {
+    "text": "ibu",
+    "start": 1553.26,
+    "end": 1553.38,
+    "score": 0.982
+   },
+   {
+    "text": "bapa,",
+    "start": 1553.42,
+    "end": 1553.7,
+    "score": 0.985
+   },
+   {
+    "text": "kawan-kawan",
+    "start": 1554.361,
+    "end": 1554.781,
+    "score": 0.772
+   },
+   {
+    "text": "dia,",
+    "start": 1554.821,
+    "end": 1554.981,
+    "score": 0.966
+   },
+   {
+    "text": "organisasi",
+    "start": 1556.182,
+    "end": 1556.602,
+    "score": 0.969
+   },
+   {
+    "text": "sekolah",
+    "start": 1556.662,
+    "end": 1557.122,
+    "score": 0.963
+   },
+   {
+    "text": "dan",
+    "start": 1557.522,
+    "end": 1557.622,
+    "score": 0.969
+   },
+   {
+    "text": "lain-lain",
+    "start": 1557.662,
+    "end": 1557.862,
+    "score": 0.372
+   },
+   {
+    "text": "lagi",
+    "start": 1557.862,
+    "end": 1558.002,
+    "score": 0.802
+   },
+   {
+    "text": "lah.",
+    "start": 1558.062,
+    "end": 1558.162,
+    "score": 0.976
+   },
+   {
+    "text": "Yang",
+    "start": 1559.063,
+    "end": 1559.203,
+    "score": 0.837
+   },
+   {
+    "text": "tu",
+    "start": 1559.223,
+    "end": 1559.263,
+    "score": 0.995
+   },
+   {
+    "text": "antara",
+    "start": 1559.363,
+    "end": 1559.683,
+    "score": 0.995
+   },
+   {
+    "text": "kepentingan",
+    "start": 1560.003,
+    "end": 1560.524,
+    "score": 0.989
+   },
+   {
+    "text": "lah",
+    "start": 1560.564,
+    "end": 1560.664,
+    "score": 0.994
+   },
+   {
+    "text": "*",
+    "start": 1560.664,
+    "end": 1560.864,
+    "score": 1.0
+   },
+   {
+    "text": "kepentingan",
+    "start": 1560.864,
+    "end": 1561.424,
+    "score": 0.871
+   },
+   {
+    "text": "rawatan",
+    "start": 1561.644,
+    "end": 1562.024,
+    "score": 0.994
+   },
+   {
+    "text": "tu",
+    "start": 1562.064,
+    "end": 1562.124,
+    "score": 0.536
+   },
+   {
+    "text": "sebenarnya.",
+    "start": 1562.184,
+    "end": 1562.504,
+    "score": 0.668
+   },
+   {
+    "text": "Jadi",
+    "start": 1562.685,
+    "end": 1562.865,
+    "score": 0.95
+   },
+   {
+    "text": "penting",
+    "start": 1562.925,
+    "end": 1563.265,
+    "score": 0.982
+   },
+   {
+    "text": "kepada",
+    "start": 1563.265,
+    "end": 1563.485,
+    "score": 0.991
+   },
+   {
+    "text": "ibu",
+    "start": 1563.525,
+    "end": 1563.645,
+    "score": 0.99
+   },
+   {
+    "text": "bapa",
+    "start": 1563.685,
+    "end": 1563.945,
+    "score": 0.994
+   },
+   {
+    "text": "lah",
+    "start": 1564.025,
+    "end": 1564.145,
+    "score": 0.995
+   },
+   {
+    "text": "untuk",
+    "start": 1564.225,
+    "end": 1564.585,
+    "score": 0.939
+   },
+   {
+    "text": "aware",
+    "start": 1565.006,
+    "end": 1565.326,
+    "score": 0.5
+   },
+   {
+    "text": "bahawa",
+    "start": 1565.386,
+    "end": 1565.706,
+    "score": 0.982
+   },
+   {
+    "text": "jika",
+    "start": 1566.686,
+    "end": 1566.946,
+    "score": 0.971
+   },
+   {
+    "text": "gejala-gejala",
+    "start": 1568.027,
+    "end": 1568.467,
+    "score": 0.867
+   },
+   {
+    "text": "ini",
+    "start": 1568.507,
+    "end": 1568.607,
+    "score": 0.991
+   },
+   {
+    "text": "tidak",
+    "start": 1568.647,
+    "end": 1568.847,
+    "score": 0.997
+   },
+   {
+    "text": "dirawat,",
+    "start": 1568.867,
+    "end": 1569.247,
+    "score": 0.993
+   },
+   {
+    "text": "ia",
+    "start": 1569.408,
+    "end": 1569.488,
+    "score": 0.992
+   },
+   {
+    "text": "boleh",
+    "start": 1569.528,
+    "end": 1569.688,
+    "score": 0.986
+   },
+   {
+    "text": "mendatangkan",
+    "start": 1569.708,
+    "end": 1570.088,
+    "score": 0.95
+   },
+   {
+    "text": "komplikasi",
+    "start": 1570.108,
+    "end": 1570.628,
+    "score": 0.954
+   },
+   {
+    "text": "yang",
+    "start": 1570.668,
+    "end": 1570.768,
+    "score": 0.997
+   },
+   {
+    "text": "lebih",
+    "start": 1570.788,
+    "end": 1570.968,
+    "score": 0.999
+   },
+   {
+    "text": "berbahaya",
+    "start": 1571.008,
+    "end": 1571.428,
+    "score": 0.946
+   },
+   {
+    "text": "kepada",
+    "start": 1571.489,
+    "end": 1571.669,
+    "score": 0.997
+   },
+   {
+    "text": "kanak-kanak",
+    "start": 1571.689,
+    "end": 1572.069,
+    "score": 0.614
+   },
+   {
+    "text": "dan",
+    "start": 1572.189,
+    "end": 1572.289,
+    "score": 0.997
+   },
+   {
+    "text": "boleh",
+    "start": 1572.309,
+    "end": 1572.489,
+    "score": 0.992
+   },
+   {
+    "text": "bawa",
+    "start": 1572.509,
+    "end": 1572.809,
+    "score": 0.997
+   },
+   {
+    "text": "kepada",
+    "start": 1572.929,
+    "end": 1573.189,
+    "score": 0.997
+   },
+   {
+    "text": "dewasa",
+    "start": 1573.229,
+    "end": 1573.629,
+    "score": 0.97
+   },
+   {
+    "text": "nanti",
+    "start": 1573.69,
+    "end": 1573.85,
+    "score": 0.933
+   },
+   {
+    "text": "sebenarnya.",
+    "start": 1573.91,
+    "end": 1574.21,
+    "score": 0.723
+   }
+  ]
+ }
+}

@@ -1,0 +1,672 @@
+{
+ "version": 1,
+ "sources": {
+  "tvah": "/home/user/tiktokvideo/videos/tvalhijrah/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "tvah",
+   "start": 1427.9453,
+   "end": 1429.4733,
+   "run": 0,
+   "text": "sejauh mana rawatan perubatan",
+   "wav_start": 1427.912,
+   "wav_end": 1429.44,
+   "out": 0.0
+  },
+  {
+   "source": "tvah",
+   "start": 1430.6483,
+   "end": 1431.4433,
+   "run": 1,
+   "text": "sokongan psikiatri",
+   "wav_start": 1430.615,
+   "wav_end": 1431.41,
+   "out": 1.5333
+  },
+  {
+   "source": "tvah",
+   "start": 1431.8533,
+   "end": 1434.0333,
+   "run": 2,
+   "text": "membantu mereka untuk memulihkan",
+   "wav_start": 1431.82,
+   "wav_end": 1434.0,
+   "out": 2.3333
+  },
+  {
+   "source": "tvah",
+   "start": 1434.4983,
+   "end": 1435.8033,
+   "run": 3,
+   "text": "keadaan emosi mereka doktor",
+   "wav_start": 1434.465,
+   "wav_end": 1435.77,
+   "out": 4.5
+  },
+  {
+   "source": "tvah",
+   "start": 1437.0083,
+   "end": 1439.1083,
+   "run": 4,
+   "text": "kadang-kadang kalau kita tengok mereka yang mengalami",
+   "wav_start": 1436.975,
+   "wav_end": 1439.075,
+   "out": 5.8
+  },
+  {
+   "source": "tvah",
+   "start": 1439.4633,
+   "end": 1441.8383,
+   "run": 4,
+   "text": "tindakan yang mencederakan tubuh badan mereka ni,",
+   "wav_start": 1439.43,
+   "wav_end": 1441.805,
+   "out": 7.9
+  },
+  {
+   "source": "tvah",
+   "start": 1442.8133,
+   "end": 1446.3783,
+   "run": 5,
+   "text": "mereka susah nak dapatkan bantuan daripada profesional kesihatan mental sebab",
+   "wav_start": 1442.78,
+   "wav_end": 1446.345,
+   "out": 10.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1447.4933,
+   "end": 1449.2633,
+   "run": 6,
+   "text": "kebanyakannya di kalangan kanak-kanak ataupun",
+   "wav_start": 1447.46,
+   "wav_end": 1449.23,
+   "out": 13.8333
+  },
+  {
+   "source": "tvah",
+   "start": 1449.4233,
+   "end": 1451.0933,
+   "run": 7,
+   "text": "pelajar sekolah menengah. Jadi mereka",
+   "wav_start": 1449.39,
+   "wav_end": 1451.06,
+   "out": 15.6
+  },
+  {
+   "source": "tvah",
+   "start": 1451.3233,
+   "end": 1451.8833,
+   "run": 7,
+   "text": "mungkin",
+   "wav_start": 1451.29,
+   "wav_end": 1451.85,
+   "out": 17.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1452.3133,
+   "end": 1454.4333,
+   "run": 7,
+   "text": "berfikir bahawa mereka kena dapatkan",
+   "wav_start": 1452.28,
+   "wav_end": 1454.4,
+   "out": 17.8
+  },
+  {
+   "source": "tvah",
+   "start": 1455.4983,
+   "end": 1457.3283,
+   "run": 8,
+   "text": "persetujuan daripada ibu bapa dulu untuk pergi",
+   "wav_start": 1455.465,
+   "wav_end": 1457.295,
+   "out": 19.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1457.7833,
+   "end": 1459.0033,
+   "run": 9,
+   "text": "Tapi setengah ibu bapa pula",
+   "wav_start": 1457.75,
+   "wav_end": 1458.97,
+   "out": 21.7667
+  },
+  {
+   "source": "tvah",
+   "start": 1459.3033,
+   "end": 1460.6433,
+   "run": 9,
+   "text": "mereka memang tak nak, kata",
+   "wav_start": 1459.27,
+   "wav_end": 1460.61,
+   "out": 23.0
+  },
+  {
+   "source": "tvah",
+   "start": 1462.2333,
+   "end": 1465.6333,
+   "run": 10,
+   "text": "anak aku tak gila, tak nak rekod semua masuk dekat sekolah, nanti susah dapat kerja.",
+   "wav_start": 1462.2,
+   "wav_end": 1465.6,
+   "out": 24.3333
+  },
+  {
+   "source": "tvah",
+   "start": 1466.0533,
+   "end": 1466.2833,
+   "run": 11,
+   "text": "Jadi",
+   "wav_start": 1466.02,
+   "wav_end": 1466.25,
+   "out": 27.7333
+  },
+  {
+   "source": "tvah",
+   "start": 1466.8333,
+   "end": 1468.0333,
+   "run": 12,
+   "text": "kita kena faham bahawa",
+   "wav_start": 1466.8,
+   "wav_end": 1468.0,
+   "out": 27.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1468.5553,
+   "end": 1470.3783,
+   "run": 12,
+   "text": "rawatan dekat psikiatri ni kita tak adalah",
+   "wav_start": 1468.522,
+   "wav_end": 1470.345,
+   "out": 29.1333
+  },
+  {
+   "source": "tvah",
+   "start": 1471.5383,
+   "end": 1474.6583,
+   "run": 13,
+   "text": "release rekod-rekod anak-anak kepada sesiapa tanpa kebenaran",
+   "wav_start": 1471.505,
+   "wav_end": 1474.625,
+   "out": 30.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1474.9483,
+   "end": 1475.3083,
+   "run": 13,
+   "text": "waris",
+   "wav_start": 1474.915,
+   "wav_end": 1475.275,
+   "out": 34.0667
+  },
+  {
+   "source": "tvah",
+   "start": 1476.3933,
+   "end": 1476.8633,
+   "run": 14,
+   "text": "Dan",
+   "wav_start": 1476.36,
+   "wav_end": 1476.83,
+   "out": 34.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1477.2643,
+   "end": 1481.0733,
+   "run": 14,
+   "text": "apa yang doktor akan assess bila doktor tengok seseorang pesakit tu, doktor",
+   "wav_start": 1477.231,
+   "wav_end": 1481.04,
+   "out": 34.9
+  },
+  {
+   "source": "tvah",
+   "start": 1481.4333,
+   "end": 1484.6033,
+   "run": 14,
+   "text": "akan duduk sit down dengan patient selama satu hingga dua jam",
+   "wav_start": 1481.4,
+   "wav_end": 1484.57,
+   "out": 38.7
+  },
+  {
+   "source": "tvah",
+   "start": 1484.8283,
+   "end": 1485.5183,
+   "run": 14,
+   "text": "untuk kita tanya,",
+   "wav_start": 1484.795,
+   "wav_end": 1485.485,
+   "out": 41.8667
+  },
+  {
+   "source": "tvah",
+   "start": 1486.1683,
+   "end": 1486.8083,
+   "run": 15,
+   "text": "sebelum dia",
+   "wav_start": 1486.135,
+   "wav_end": 1486.775,
+   "out": 42.5667
+  },
+  {
+   "source": "tvah",
+   "start": 1486.9283,
+   "end": 1487.3983,
+   "run": 15,
+   "text": "mengalami",
+   "wav_start": 1486.895,
+   "wav_end": 1487.365,
+   "out": 43.2
+  },
+  {
+   "source": "tvah",
+   "start": 1488.5233,
+   "end": 1489.4933,
+   "run": 16,
+   "text": "kesakitan fizikal tu,",
+   "wav_start": 1488.49,
+   "wav_end": 1489.46,
+   "out": 43.6667
+  },
+  {
+   "source": "tvah",
+   "start": 1489.7583,
+   "end": 1492.0823,
+   "run": 17,
+   "text": "apa episod yang berlaku sebelum dia buat benda tu.",
+   "wav_start": 1489.725,
+   "wav_end": 1492.049,
+   "out": 44.6333
+  },
+  {
+   "source": "tvah",
+   "start": 1491.9833,
+   "end": 1493.6633,
+   "run": 18,
+   "text": "Ada apa-apa tak yang berlaku, trigger",
+   "wav_start": 1491.95,
+   "wav_end": 1493.63,
+   "out": 46.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1494.4533,
+   "end": 1495.3133,
+   "run": 19,
+   "text": "Lepas tu kita tanya",
+   "wav_start": 1494.42,
+   "wav_end": 1495.28,
+   "out": 48.6333
+  },
+  {
+   "source": "tvah",
+   "start": 1496.3153,
+   "end": 1499.7603,
+   "run": 19,
+   "text": "gejala-gejala anxiety ataupun depression yang menyebabkan jadinya macam tu.",
+   "wav_start": 1496.282,
+   "wav_end": 1499.727,
+   "out": 49.4667
+  },
+  {
+   "source": "tvah",
+   "start": 1500.2433,
+   "end": 1501.7383,
+   "run": 19,
+   "text": "Ada tak trauma pada masa lalu?",
+   "wav_start": 1500.21,
+   "wav_end": 1501.705,
+   "out": 52.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1502.1033,
+   "end": 1502.4533,
+   "run": 19,
+   "text": "Ada",
+   "wav_start": 1502.07,
+   "wav_end": 1502.42,
+   "out": 54.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1504.0383,
+   "end": 1505.5083,
+   "run": 20,
+   "text": "masalah neuroperkembangan ke?",
+   "wav_start": 1504.005,
+   "wav_end": 1505.475,
+   "out": 54.8
+  },
+  {
+   "source": "tvah",
+   "start": 1506.1883,
+   "end": 1507.3183,
+   "run": 21,
+   "text": "banyak benda doktor akan tanya",
+   "wav_start": 1506.155,
+   "wav_end": 1507.285,
+   "out": 56.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1507.5703,
+   "end": 1509.1083,
+   "run": 22,
+   "text": "daripada kecik punya zaman lagi.",
+   "wav_start": 1507.537,
+   "wav_end": 1509.075,
+   "out": 57.4
+  },
+  {
+   "source": "tvah",
+   "start": 1510.3933,
+   "end": 1511.2483,
+   "run": 23,
+   "text": "kita akan provide",
+   "wav_start": 1510.36,
+   "wav_end": 1511.215,
+   "out": 58.9333
+  },
+  {
+   "source": "tvah",
+   "start": 1511.9933,
+   "end": 1512.6483,
+   "run": 24,
+   "text": "psikoterapi",
+   "wav_start": 1511.96,
+   "wav_end": 1512.615,
+   "out": 59.7667
+  },
+  {
+   "source": "tvah",
+   "start": 1513.1573,
+   "end": 1515.0083,
+   "run": 25,
+   "text": "terapi-terapi tertentu seperti CBT",
+   "wav_start": 1513.124,
+   "wav_end": 1514.975,
+   "out": 60.4
+  },
+  {
+   "source": "tvah",
+   "start": 1515.6203,
+   "end": 1516.5833,
+   "run": 26,
+   "text": "CBT ni maksudnya",
+   "wav_start": 1515.587,
+   "wav_end": 1516.55,
+   "out": 62.2333
+  },
+  {
+   "source": "tvah",
+   "start": 1516.9233,
+   "end": 1517.9983,
+   "run": 27,
+   "text": "Cognitive Behavioural Therapy",
+   "wav_start": 1516.89,
+   "wav_end": 1517.965,
+   "out": 63.1667
+  },
+  {
+   "source": "tvah",
+   "start": 1518.1233,
+   "end": 1519.4833,
+   "run": 28,
+   "text": "di mana kita akan ajar",
+   "wav_start": 1518.09,
+   "wav_end": 1519.45,
+   "out": 64.2333
+  },
+  {
+   "source": "tvah",
+   "start": 1519.7033,
+   "end": 1520.7933,
+   "run": 28,
+   "text": "patient-patient bahawa",
+   "wav_start": 1519.67,
+   "wav_end": 1520.76,
+   "out": 65.5667
+  },
+  {
+   "source": "tvah",
+   "start": 1520.9633,
+   "end": 1522.8133,
+   "run": 28,
+   "text": "tindakan tersebut tidak sihat, dan",
+   "wav_start": 1520.93,
+   "wav_end": 1522.78,
+   "out": 66.6667
+  },
+  {
+   "source": "tvah",
+   "start": 1523.1433,
+   "end": 1524.8883,
+   "run": 28,
+   "text": "pemikiran mereka tu kita akan cuba",
+   "wav_start": 1523.11,
+   "wav_end": 1524.855,
+   "out": 68.5
+  },
+  {
+   "source": "tvah",
+   "start": 1526.1183,
+   "end": 1527.2933,
+   "run": 29,
+   "text": "ubah daripada pemikiran",
+   "wav_start": 1526.085,
+   "wav_end": 1527.26,
+   "out": 70.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1527.4033,
+   "end": 1529.8383,
+   "run": 29,
+   "text": "negatif kepada alternative thoughts yang lebih sihat",
+   "wav_start": 1527.37,
+   "wav_end": 1529.805,
+   "out": 71.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1530.5033,
+   "end": 1531.0583,
+   "run": 30,
+   "text": "supaya",
+   "wav_start": 1530.47,
+   "wav_end": 1531.025,
+   "out": 73.8667
+  },
+  {
+   "source": "tvah",
+   "start": 1532.2033,
+   "end": 1533.6833,
+   "run": 31,
+   "text": "perbuatan mereka tu akan",
+   "wav_start": 1532.17,
+   "wav_end": 1533.65,
+   "out": 74.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1533.9733,
+   "end": 1535.9333,
+   "run": 31,
+   "text": "menjadi lebih sihat pada masa akan datang.",
+   "wav_start": 1533.94,
+   "wav_end": 1535.9,
+   "out": 75.9
+  },
+  {
+   "source": "tvah",
+   "start": 1540.4643,
+   "end": 1541.8633,
+   "run": 32,
+   "text": "kita akan melibatkan juga",
+   "wav_start": 1540.431,
+   "wav_end": 1541.83,
+   "out": 77.8667
+  },
+  {
+   "source": "tvah",
+   "start": 1542.0933,
+   "end": 1543.0033,
+   "run": 32,
+   "text": "orang sekeliling dia,",
+   "wav_start": 1542.06,
+   "wav_end": 1542.97,
+   "out": 79.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1543.3433,
+   "end": 1547.2283,
+   "run": 32,
+   "text": "sebab remaja ni dia tak boleh dia sorang je. Dia bukan individualis macam dewasa.",
+   "wav_start": 1543.31,
+   "wav_end": 1547.195,
+   "out": 80.1667
+  },
+  {
+   "source": "tvah",
+   "start": 1547.5553,
+   "end": 1548.9333,
+   "run": 33,
+   "text": "Remaja ni mestilah melibatkan",
+   "wav_start": 1547.522,
+   "wav_end": 1548.9,
+   "out": 84.0667
+  },
+  {
+   "source": "tvah",
+   "start": 1549.1133,
+   "end": 1550.1133,
+   "run": 33,
+   "text": "keseluruhan",
+   "wav_start": 1549.08,
+   "wav_end": 1550.08,
+   "out": 85.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1550.7733,
+   "end": 1551.7983,
+   "run": 33,
+   "text": "struktur dekat dia",
+   "wav_start": 1550.74,
+   "wav_end": 1551.765,
+   "out": 86.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1552.8633,
+   "end": 1553.8183,
+   "run": 34,
+   "text": "Contohnya ibu bapa,",
+   "wav_start": 1552.83,
+   "wav_end": 1553.785,
+   "out": 87.4667
+  },
+  {
+   "source": "tvah",
+   "start": 1554.3433,
+   "end": 1555.1583,
+   "run": 34,
+   "text": "kawan-kawan dia,",
+   "wav_start": 1554.31,
+   "wav_end": 1555.125,
+   "out": 88.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1556.1433,
+   "end": 1557.2633,
+   "run": 34,
+   "text": "organisasi sekolah",
+   "wav_start": 1556.11,
+   "wav_end": 1557.23,
+   "out": 89.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1559.0433,
+   "end": 1559.9133,
+   "run": 35,
+   "text": "Yang tu antara",
+   "wav_start": 1559.01,
+   "wav_end": 1559.88,
+   "out": 90.4
+  },
+  {
+   "source": "tvah",
+   "start": 1560.8673,
+   "end": 1562.2033,
+   "run": 36,
+   "text": "kepentingan rawatan tu",
+   "wav_start": 1560.834,
+   "wav_end": 1562.17,
+   "out": 91.2667
+  },
+  {
+   "source": "tvah",
+   "start": 1562.6633,
+   "end": 1564.0583,
+   "run": 37,
+   "text": "Jadi penting kepada ibu bapa",
+   "wav_start": 1562.63,
+   "wav_end": 1564.025,
+   "out": 92.6
+  },
+  {
+   "source": "tvah",
+   "start": 1564.1883,
+   "end": 1564.7133,
+   "run": 38,
+   "text": "untuk",
+   "wav_start": 1564.155,
+   "wav_end": 1564.68,
+   "out": 94.0
+  },
+  {
+   "source": "tvah",
+   "start": 1564.9633,
+   "end": 1565.9033,
+   "run": 38,
+   "text": "aware bahawa",
+   "wav_start": 1564.93,
+   "wav_end": 1565.87,
+   "out": 94.5
+  },
+  {
+   "source": "tvah",
+   "start": 1566.6133,
+   "end": 1567.1283,
+   "run": 38,
+   "text": "jika",
+   "wav_start": 1566.58,
+   "wav_end": 1567.095,
+   "out": 95.4333
+  },
+  {
+   "source": "tvah",
+   "start": 1568.0303,
+   "end": 1573.9333,
+   "run": 38,
+   "text": "gejala-gejala ini tidak dirawat, ia boleh mendatangkan komplikasi yang lebih berbahaya kepada kanak-kanak dan boleh bawa kepada dewasa nanti",
+   "wav_start": 1567.997,
+   "wav_end": 1573.9,
+   "out": 95.9667
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 105.267
+}

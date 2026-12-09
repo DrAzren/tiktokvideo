@@ -13,8 +13,8 @@ Deliverables: `exports/TVALHIJRAH_SHORT_NN.mp4`, 1080×1920 @30, one host questi
 | 01 | Apa definisi sebenar perbuatan mencederakan diri? (dilabel "mengada-ngada") | 02:39–04:42 | 1:25 | **approved, scheduled** (Metricool, 6 Dec 2026 17:40 MYT) |
 | 02 | Kenapa sanggup tanggung sakit fizikal untuk tutup rasa sedih / tertekan / kosong? (punca, analogi belon, endorfin → ketagihan) | 08:14–11:25 | 1:56 | **approved, scheduled** (Metricool, 7 Dec 2026 19:15 MYT) |
 | — | (Dr Azren adds, no host question) "Negative reinforcement" | 13:31–13:56 | ~0:22 | skipped (no host question); possible bonus clip |
-| 03 | Apa faktor seseorang mudah cederakan diri? (statistik, trauma, depresi/anxiety, ADHD, autism → "kena tengok dulu mana satu punca"; Program Minda Sihat part left out) | 14:34–16:50 | 1:30 | **built, with user for QC** |
-| 04 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:33–26:11 | ~1:55 | planned |
+| 03 | Apa faktor seseorang mudah cederakan diri? (statistik, trauma, depresi/anxiety, ADHD, autism → "kena tengok dulu mana satu punca"; Program Minda Sihat part left out) | 14:34–16:50 | 1:29 | **approved, scheduled** (Metricool, 8 Dec 2026 19:49 MYT) |
+| 04 | Sejauh mana rawatan psikiatri membantu? (halangan ibu bapa, kerahsiaan rekod, penilaian 1–2 jam, CBT, libatkan keluarga/sekolah) | 23:47–26:14 | 1:45 | **built, with user for QC** |
 | 05 | Apa tanda-tanda anak perlukan rawatan? (3 tanda) | 26:14–27:21 | ~0:55 | planned |
 | 06 | Kata-kata terakhir: apa yang doktor nak tekankan? (safe space, jangan kata "kau gila", dapatkan bantuan profesional) | 30:19–32:13 | ~1:20 | planned |
 | — | Di mana nak jumpa doktor (Klinik Nisa, Nilai) | 32:13–32:42 | 0:20 | not a short; possible CTA |
@@ -278,3 +278,51 @@ Credits used: none.
   the thumbnail to Drive with link sharing on, so both went through first time.
 - Text: the short description from `exports/TVALHIJRAH_SHORT_03_description.txt`. YouTube title "Cederakan diri:
   bukan trauma semata-mata | Dr Azren, Doktor Psikiatri"; FB/TikTok title without the byline.
+
+## Session 4 — Short 04 ("Sejauh mana rawatan psikiatri membantu?")
+Source 1427.9–1573.9 s (23:47–26:14). Cameras: host single to 1431.73, studio wide (all three) to 1441.63, Dr Azren
+single to 1550.33, then the wide again to the end (the last ~15 s of the answer exist only on the wide).
+
+**Cut** (`shorts/s04/spec.py`): 10 islands, 39 runs → 66 ranges, 311 words, 101.9 s + 3.4 s hold. Same thresholds as
+the Short 03 recut (`MAX_PAUSE 0.16`, `ONSET_GUARD 0.03`, `STRICT_EDGES`).
+- Host question trimmed to "sejauh mana rawatan perubatan, sokongan psikiatri membantu mereka untuk memulihkan
+  keadaan emosi mereka, doktor?" (dropped "So, aa", a long "aaa", "ini bantu-", "ah, mungkin"). The join
+  psikiatri → membantu is pinned on the "m" (1431.82): 1431.745 left the "tu" of "bantu" in ("…itu membantu").
+  Whisper hears her "psikiatri" as "sakitari" in the untouched source as well (p 0.42): her pronunciation, not the cut.
+- Dropped from the answer: "Itulah sebab", "macam saya beritahu tadi", "apa panggil" ×2, "kan" ×2, the first of
+  two "anak aku tak gila", "sebenarnya" ×5, "simpan, apa", "lah" ×4, "aa … apa tu", a repeated "tanya", "dia kan",
+  "Dan lain-lain lagi lah" ×2, "And then" ×2, "like some", a stray "aa" before "Cognitive", the false start "mereka
+  dapat", "of course", "punya …", "kepentingan lah, a".
+- Dropped as unclear (could not be transcribed with confidence): "Tapi dia adalah structure, structured yang
+  terbuat. Itu adalah satulah."
+- Kept on purpose: "Jadi", "ni", "tu", "mungkin", "Yang tu antara kepentingan rawatan tu".
+- Pins from the 20 ms letter/level rows (`scratchpad/s04/isl.py`, `q4/fine.py`): "Jadi" ends 1466.25 (before the
+  "s" of "sebenarnya"), "kesakitan" starts 1488.49 (after the "tu" of "apa tu"), "maksudnya" ends 1516.55 and
+  "Cognitive" starts 1516.89 (a stray "aa" between), "rawatan tu" ends 1562.17.
+- Checks: `hear_cut.py` per range; `verify_cut.py` (large-v3, no prompt) reads the intended text. Whisper variants
+  on untouched source words: "Nak susah" for "nanti susah", "tak berada seorang" for "tak boleh dia sorang",
+  "kepada dekat kanak" for "kepada kanak-kanak". `check_sync`: worst |lag| 0.1 ms.
+
+**Picture** (`shorts/s04/storyboard.py`; new kit layouts `wdr` / `wdr2`):
+- Question card "Soalan 04 · Sejauh mana rawatan psikiatri membantu?" (no "Dijawab oleh" row): host single →
+  `qwide` at the source cut → `qdr` (wide cropped on his chair) while he starts the answer on the wide.
+- His single: Halangan stack → split "Anak aku tak gila." → Kena faham (rekod, tanpa kebenaran waris) → split
+  "Doktor akan assess · 1–2 jam" checklist → Rawatan stack (Psikoterapi, CBT) → split CBT flow (pemikiran negatif →
+  alternative thoughts) → stack "Libatkan orang sekeliling".
+- The closing wide: `wdr` = an 800×600 framed window near the top showing source x 728–1198 (host and the second
+  guest outside), diagram below (Remaja ↔ ibu bapa / kawan-kawan / organisasi sekolah), then "Penting kepada ibu
+  bapa: gejala tidak dirawat → komplikasi lebih berbahaya; kanak-kanak → dewasa". The face is only ~75 px wide in
+  the source here, so the window is deliberately small (×1.7) rather than full-bleed.
+- End card, his words: "Penting kepada ibu bapa untuk aware." + "Jika gejala-gejala ini tidak dirawat, ia boleh
+  bawa kepada dewasa."
+- "mereka ni," straddles the cut to his single: both words go to the new shot's caption position (`t_capdr`).
+- Station topic bug: left edge never left of canvas x 1078 in the full-bleed layouts (under the bottom scrim);
+  outside every framed window. 30 snapshots reviewed; fixed two label overlaps.
+
+**Export**: `exports/TVALHIJRAH_SHORT_04.mp4` — 1080×1920, 30 fps, 3159 frames, 105.3 s, 88.7 MB; −14.0 LUFS, LRA
+1.5 LU, peak −1.5 dBFS, music 17.0 dB under voice. Audio offset vs `cut.mp4` 0.0 ms at 10 / 45 / 80 / 98 s; layout
+changes land on frames 70, 174, 302, 653, 832, 1033, 1768, 1927, 2336, 2593, 2778, 3058 (frame before each still
+shows the previous layout).
+
+**Open**: checked by decode, level and transcription, not by ear: ask for timestamps of anything left. Thumbnail,
+description and scheduling not done yet. Credits used: none.
