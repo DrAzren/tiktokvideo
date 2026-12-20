@@ -13,3 +13,5 @@
 - Higgsfield MAGI-2 1080p 9:16 5 s: 8 clips × 12.5 = 100 credits (b1–b8); reused Epilim b8 (journal) and b10 (clinic).
 - Word timings: Whisper medium WITHOUT initial prompt (the prompted run hallucinated the first 30 s), match 0.90.
 - Composition: graphics/build.py (23 scenes), bed tools/ambient_bed.py key D 84 bpm.
+- Render 132.6 s 1080×1920@30; final.mp4 −14.0 LUFS, true peak −2.9 dBFS, music −20.4 dB under voice, 0 black frames.
+- Outstanding: thumbnail + description + Metricool schedule when the user asks.
