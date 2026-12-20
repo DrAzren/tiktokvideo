@@ -32,3 +32,10 @@ take 2 941 credits (used; user rewrote intro/book lines). Higgsfield MAGI-2, 10 
   `audio/tighten.py` no longer used. Scenes re-anchored from new words.json.
 - B-roll slots now up to 7.2 s: `fit_clip()` in build.py slows clips with motion interpolation
   (minterpolate mci) from the 25 fps originals (b3 ×1.38, b4 ×1.41, b9 ×1.52, b10 ×1.32).
+
+## Publishing (2026-12-20)
+- Scheduled in Metricool, brand "Dr Azren | Spread Positivity" (7812551), post id 476965078.
+- 2026-12-20 21:30 MYT on Facebook (Reel), TikTok (public) and YouTube (Short, Education).
+- Thumbnail B, short description with 5 hashtags (#spreadpositivity first).
+- At the user's request: AI-generated label OFF (TikTok isAigc, YouTube altered content) and made-for-kids OFF.
+- Outstanding: the dose line ("200 atau 500 mg") is still below the label start dose; the user hasn't decided on a change.
