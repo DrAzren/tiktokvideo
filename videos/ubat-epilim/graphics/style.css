@@ -11,7 +11,7 @@ html,body{margin:0;background:var(--deep);}
 .fsv{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;}
 .shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(3,18,19,.78) 0%,rgba(3,18,19,.25) 34%,rgba(3,18,19,.05) 50%,rgba(3,18,19,.55) 68%,rgba(3,18,19,.85) 100%);}
 .shade.heavy{background:rgba(4,24,25,.62);}
-.ai-tag{position:absolute;right:28px;top:120px;font:700 22px "Jakarta";color:rgba(255,255,255,.8);background:rgba(0,0,0,.35);padding:6px 14px;border-radius:30px;letter-spacing:.04em;}
+.ai-tag{position:absolute;right:28px;top:140px;font:700 22px "Jakarta";color:rgba(255,255,255,.8);background:rgba(0,0,0,.35);padding:6px 14px;border-radius:30px;letter-spacing:.04em;}
 .mgbg{background:radial-gradient(120% 70% at 50% 30%,#14605f 0%,var(--teal) 45%,var(--deep) 100%);}
 .mgbg.red{background:radial-gradient(110% 70% at 50% 35%,#7a1414 0%,#3a0909 55%,#170303 100%);}
 .mgbg.yellow{background:radial-gradient(110% 70% at 50% 35%,#FFE45C 0%,#FFD23F 45%,#E8A900 100%);}
@@ -102,7 +102,11 @@ html,body{margin:0;background:var(--deep);}
 .cap{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;flex-wrap:nowrap;gap:0 30px;opacity:0;text-align:center;}
 .w{display:inline-block;font:800 74px/1.1 "Jakarta";color:#fff;-webkit-text-stroke:12px #0a0a0a;paint-order:stroke fill;text-shadow:0 8px 24px rgba(0,0,0,.55);white-space:nowrap;}
 .w.em{color:var(--yellow);}
-.brand{position:absolute;left:0;right:0;top:64px;text-align:center;font:800 26px "Jakarta";letter-spacing:.18em;color:rgba(255,255,255,.75);z-index:95;text-transform:uppercase;}
+.brand{position:absolute;left:0;right:0;top:56px;display:flex;justify-content:center;z-index:95;}
+.brand-pill{display:inline-flex;align-items:center;gap:16px;padding:12px 30px;border-radius:999px;background:rgba(4,22,23,.55);border:2px solid rgba(255,210,63,.55);font:800 32px "Jakarta";letter-spacing:.06em;text-transform:uppercase;}
+.brand-pill b{color:#fff;font-weight:800;}
+.brand-pill span{color:var(--yellow);}
+.brand-pill .dot{width:10px;height:10px;border-radius:50%;background:var(--mint);}
 .mgbg.navy{background:radial-gradient(110% 70% at 50% 35%,#3a4aa8 0%,#25306E 50%,#0f1433 100%);}
 .kicker.yel{color:var(--yellow);}
 .pill.sm{font-size:36px;padding:16px 30px;}

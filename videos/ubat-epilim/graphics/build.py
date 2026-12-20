@@ -3,7 +3,7 @@
 Every scene, card element, caption and SFX cue is anchored to a spoken word, so a new
 voice take only needs a new words.json. Writes sfx_cues.json for the audio mix.
 """
-import json, re, html
+import json, re, html, subprocess
 from pathlib import Path
 
 HERE = Path(__file__).parent
@@ -24,6 +24,20 @@ def at(word, after=0.0, end=False):
 def fq(t):  # snap to the 30 fps grid
     return round(round(t * 30) / 30, 4)
 
+
+
+def fit_clip(src, need, have=5.15):
+    """Return a B-roll file at least `need` s long: slow it down (motion-interpolated) if needed."""
+    if need <= have:
+        return src
+    f = round(need / have + 0.02, 3)
+    out = f"{src}_x{f}"
+    path = HERE / f"public/broll/{out}.mp4"
+    if not path.exists():
+        vf = f"setpts={f}*PTS" + (",minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:me_mode=bidir" if f > 1.12 else ",fps=30")
+        subprocess.run(["ffmpeg", "-v", "error", "-y", "-i", str(HERE.parent / f"broll/{src}.mp4"), "-vf", vf, "-an",
+                        "-c:v", "libx264", "-crf", "17", "-g", "15", "-pix_fmt", "yuv420p", str(path)], check=True)
+    return out
 
 E = html.escape
 SFX = []          # (time, kind)
@@ -98,12 +112,12 @@ scene("s04", "mg", t_hai + 0.3, t_e1, "whip", dict(html=
       '<div class="pill" id="s04c">Doktor Psikiatri</div></div>',
       anim=[("#s04a", t_hai + 0.3, "rise"), ("#s04b", at("Azren", t_hai), "slam"), ("#s04c", at("Azren", t_hai) + 0.3, "pop")]))
 # 5 what is it
-scene("s05", "broll", t_e1, t_dalam, "zoom", dict(src="b3s", ai=True, html=
+scene("s05", "broll", t_e1, t_dalam, "zoom", dict(src="b3", ai=True, html=
       '<div class="stack top">' + chip("s05a", "Sodium Valproate", "chip big") +
       chip("s05b", "Penstabil Mood", "chip mint") + chip("s05c", "Mood Stabiliser", "chip") + '</div>',
       anim=[("#s05a", at("sodium"), "pop"), ("#s05b", at("penstabil"), "pop"), ("#s05c", at("stabiliser"), "pop")]))
 # 6 mania / bipolar
-scene("s06", "broll", t_dalam, t_iajuga, "whip", dict(src="b4s", ai=True, html=
+scene("s06", "broll", t_dalam, t_iajuga, "whip", dict(src="b4", ai=True, html=
       '<div class="stack top"><div class="hk-b" id="s06a">MANIA</div>' + chip("s06b", "dalam Bipolar", "chip big") +
       chip("s06c", "Cegah mood naik turun", "chip mint") + '</div>',
       anim=[("#s06a", at("mania"), "slam"), ("#s06b", at("bipolar"), "pop"), ("#s06c", at("mencegah", t_dalam), "pop")]))
@@ -166,7 +180,7 @@ scene("s15", "mg", t_paling, t_epi2, "flash", dict(red=True, html=
       '<div class="hk-b" id="s15a">PALING PENTING</div></div>',
       anim=[("#s15i", t_paling, "stamp"), ("#s15a", at("penting", t_paling), "slam")]))
 # 16 pregnancy warning
-scene("s16", "broll", t_epi2, t_video, "zoom", dict(src="b9s", ai=True, html=
+scene("s16", "broll", t_epi2, t_video, "zoom", dict(src="b9", ai=True, html=
       '<div class="stack top"><div class="warnbox" id="s16a">' + ICON["warn"] + ' Risiko kecacatan pada bayi</div>'
       '<div class="chip big" id="s16b">Wanita boleh hamil:</div>'
       '<div class="hk-b small" id="s16c">WAJIB BINCANG DENGAN DOKTOR</div></div>',
@@ -279,7 +293,8 @@ for z, s in enumerate(SC):
     bgcls = "mgbg" + (" red" if p.get("red") else "") + (" yellow" if p.get("yellow") else "") + (" navy" if p.get("navy") else "")
     if s["kind"] == "broll":
         d = round(hold - st, 3)
-        media = (f'<video class="clip fsv" id="{i}-v" src="broll/{p["src"]}.mp4" muted playsinline '
+        src = fit_clip(p["src"], d)
+        media = (f'<video class="clip fsv" id="{i}-v" src="broll/{src}.mp4" muted playsinline '
                  f'data-start="{st}" data-duration="{d}" data-track-index="{2 + z % 2}"></video>'
                  '<div class="shade"></div><div class="ai-tag">Ilustrasi AI</div>')
         JS.append(f"tl.fromTo('#{i}-v',{{scale:1.0}},{{scale:1.1,duration:{d},ease:'sine.inOut'}},{st});")
@@ -347,7 +362,7 @@ page = f"""<!doctype html>
 {chr(10).join(BODY)}
 <div id="flash"></div>
 <div class="caps">{chr(10).join(CAP)}</div>
-<div class="brand">Dr Azren · Psikiatri</div>
+<div class="brand"><div class="brand-pill"><b>Dr Azren</b><span class="dot"></span><span>Spread Positivity</span></div></div>
 </div>
 <script>
 const tl = gsap.timeline({{ paused: true }});

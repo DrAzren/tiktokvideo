@@ -1,6 +1,6 @@
 # Siri Ubat Psikiatri #1 — Epilim (TikTok 9:16)
 
-Deliverable: `videos/ubat-epilim/final.mp4`, 1080×1920 @ 30, 89.5 s, −13.9 LUFS, peak −1.2 dBFS.
+Deliverable: `videos/ubat-epilim/final.mp4`, 1080×1920 @ 30, 111.8 s, −14.0 LUFS, peak −3.4 dBFS.
 
 ## Session 1 — 2026-12-20
 **Ask:** faceless explainer in Dr Azren's ElevenLabs voice: hook → intro → what Epilim is → starting dose →
@@ -25,3 +25,10 @@ take 2 941 credits (used; user rewrote intro/book lines). Higgsfield MAGI-2, 10 
 - Study shown: Bowden et al., JAMA 1994 (divalproex 48%, lithium 49%, placebo 25%, acute mania, 3 weeks).
 
 **Outstanding:** user review; switch on TikTok's AI-generated content label (B-roll is AI).
+
+### Round 2 — 2026-12-20
+- Top badge "DR AZREN • SPREAD POSITIVITY" replaces "Dr Azren · Psikiatri" (user ask).
+- User: don't speed up the voice, >2 min is fine → VO at natural speed (110.96 s, no pause trim / tempo);
+  `audio/tighten.py` no longer used. Scenes re-anchored from new words.json.
+- B-roll slots now up to 7.2 s: `fit_clip()` in build.py slows clips with motion interpolation
+  (minterpolate mci) from the 25 fps originals (b3 ×1.38, b4 ×1.41, b9 ×1.52, b10 ×1.32).
