@@ -164,7 +164,7 @@ scene("s06", "broll", t_guna, t_dos, "stack", dict(src="b4", html=
 # 7 starting dose dial
 scene("s07", "mg", t_dos, t_malam_s, "blinds", dict(html=
       '<div class="center col"><div class="kicker" id="s07k">DOS PERMULAAN</div>' +
-      dial("d1", '<div class="dlbl" id="s07l">sehari</div>') + '</div>',
+      dial("d1", '<div class="dlbl" id="s07l">selalunya waktu malam</div>') + '</div>',
       anim=[("#s07k", t_dos, "up"), ("d1", at("50"), "needle:0:50"), ("#s07l", at("sehari", t_dos), "up")]))
 # 8 at night: peaceful sleep
 scene("s08", "broll", t_malam_s, t_kemud, "spin", dict(src="b5", html=
@@ -172,7 +172,7 @@ scene("s08", "broll", t_malam_s, t_kemud, "spin", dict(src="b5", html=
       anim=[("#s08a", at("malam", t_malam_s), "pop")]))
 # 9 titration: glass stairs
 scene("s09", "broll", t_kemud, t_untuk1, "stack", dict(src="b6", html=
-      '<div class="stack top">' + hl("s09a", "NAIK PERLAHAN-LAHAN", "hl md") +
+      '<div class="stack top">' + hl("s09a", "NAIK<br>PERLAHAN-LAHAN", "hl md") +
       chip("s09b", "dalam beberapa hari", "chip big") + '</div>',
       anim=[("#s09a", at("naikkan"), "hl"), ("#s09b", at("beberapa"), "pop")]))
 # 10 target doses dial
@@ -189,7 +189,7 @@ scene("s11", "broll", t_dalam, t_58, "spin", dict(src="b7", html=
       anim=[("#s11k", t_dalam, "up"), ("#s11a", at("American"), "stamp")]))
 # 12 progress rings
 scene("s12", "mg", t_58, t_kesan, "glitch", dict(html=
-      '<div class="center col"><div class="kicker" id="s12k">Kemurungan bipolar · bertambah baik</div><div class="rings">' +
+      '<div class="center col"><div class="kicker" id="s12k">Bertambah baik · bipolar</div><div class="rings">' +
       ring("r1", "Quetiapine", "#FF7A59") + ring("r2", "Plasebo", "#8b90c9") +
       '</div><div class="foot" id="s12f">Calabrese et al., Am J Psychiatry 2005 (BOLDER I) · 8 minggu</div></div>',
       anim=[("#s12k", t_58, "up"), ("r1", t_58, "ring:58"), ("r2", at("36"), "ring:36"), ("#s12f", at("36") + 0.5, "up")]))
@@ -203,7 +203,7 @@ scene("s13", "broll", t_kesan, t_jadi, "stack", dict(src="b8", html=
       anim=[("#s13g", t_kesan, "pop")] + [(f"s13{i}", t, "check") for i, (_, t) in enumerate(fx)]))
 # 14 get up slowly
 scene("s14", "broll", t_jadi, t_paling, "spin", dict(src="b9", html=
-      '<div class="stack top">' + hl("s14a", "BANGUN PERLAHAN-LAHAN", "hl md") + '</div>',
+      '<div class="stack top">' + hl("s14a", "BANGUN<br>PERLAHAN-LAHAN", "hl md") + '</div>',
       anim=[("#s14a", at("bangun", t_jadi), "hl")]))
 # 15 most important: coral alert
 scene("s15", "mg", t_paling, t_qwarn, "glitch", dict(alert=True, html=
