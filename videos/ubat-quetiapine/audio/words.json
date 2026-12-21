@@ -1,0 +1,1320 @@
+{
+"language_code": "ms",
+"words": [
+{
+"text": "Ubat",
+"start": 0.0,
+"end": 0.4
+},
+{
+"text": "tidur?",
+"start": 0.4,
+"end": 1.24
+},
+{
+"text": "Ramai",
+"start": 1.44,
+"end": 1.74
+},
+{
+"text": "orang",
+"start": 1.74,
+"end": 1.9
+},
+{
+"text": "ingat",
+"start": 1.9,
+"end": 2.2
+},
+{
+"text": "ubat",
+"start": 2.2,
+"end": 2.5
+},
+{
+"text": "ni",
+"start": 2.5,
+"end": 2.64
+},
+{
+"text": "ubat",
+"start": 2.64,
+"end": 2.84
+},
+{
+"text": "tidur.",
+"start": 2.84,
+"end": 3.5
+},
+{
+"text": "Tapi",
+"start": 3.64,
+"end": 4.04
+},
+{
+"text": "sebenarnya,",
+"start": 4.04,
+"end": 4.78
+},
+{
+"text": "ia",
+"start": 5.04,
+"end": 5.12
+},
+{
+"text": "ubat",
+"start": 5.12,
+"end": 5.46
+},
+{
+"text": "antipsikotik",
+"start": 5.46,
+"end": 6.3
+},
+{
+"text": "untuk",
+"start": 6.3,
+"end": 6.6
+},
+{
+"text": "merawat",
+"start": 6.6,
+"end": 6.92
+},
+{
+"text": "penyakit",
+"start": 6.92,
+"end": 7.36
+},
+{
+"text": "mental",
+"start": 7.36,
+"end": 7.72
+},
+{
+"text": "yang",
+"start": 7.72,
+"end": 8.02
+},
+{
+"text": "serius.",
+"start": 8.02,
+"end": 8.86
+},
+{
+"text": "Namanya…",
+"start": 9.04,
+"end": 9.64
+},
+{
+"text": "QUETIAPINE.",
+"start": 9.92,
+"end": 10.64
+},
+{
+"text": "Hai,",
+"start": 10.74,
+"end": 11.04
+},
+{
+"text": "saya",
+"start": 11.24,
+"end": 11.42
+},
+{
+"text": "Dr.",
+"start": 11.42,
+"end": 11.64
+},
+{
+"text": "Azren.",
+"start": 11.82,
+"end": 12.51
+},
+{
+"text": "Quetiapine,",
+"start": 12.51,
+"end": 13.2
+},
+{
+"text": "atau",
+"start": 13.2,
+"end": 13.48
+},
+{
+"text": "jenama",
+"start": 13.48,
+"end": 13.78
+},
+{
+"text": "terkenalnya",
+"start": 13.78,
+"end": 14.34
+},
+{
+"text": "Seroquel,",
+"start": 14.34,
+"end": 15.06
+},
+{
+"text": "ialah",
+"start": 15.06,
+"end": 15.42
+},
+{
+"text": "ubat",
+"start": 15.42,
+"end": 15.78
+},
+{
+"text": "antipsikotik",
+"start": 15.78,
+"end": 16.56
+},
+{
+"text": "generasi",
+"start": 16.56,
+"end": 17.06
+},
+{
+"text": "kedua.",
+"start": 17.06,
+"end": 17.74
+},
+{
+"text": "Ia",
+"start": 17.9,
+"end": 18.04
+},
+{
+"text": "bekerja",
+"start": 18.04,
+"end": 18.48
+},
+{
+"text": "dengan",
+"start": 18.48,
+"end": 18.7
+},
+{
+"text": "mengimbangkan",
+"start": 18.7,
+"end": 19.38
+},
+{
+"text": "dopamine",
+"start": 19.38,
+"end": 19.88
+},
+{
+"text": "dan",
+"start": 19.88,
+"end": 20.06
+},
+{
+"text": "serotonin",
+"start": 20.06,
+"end": 20.66
+},
+{
+"text": "di",
+"start": 20.66,
+"end": 20.8
+},
+{
+"text": "dalam",
+"start": 20.8,
+"end": 20.96
+},
+{
+"text": "otak.",
+"start": 20.96,
+"end": 21.5
+},
+{
+"text": "Ia",
+"start": 21.66,
+"end": 21.82
+},
+{
+"text": "digunakan",
+"start": 21.82,
+"end": 22.32
+},
+{
+"text": "untuk",
+"start": 22.32,
+"end": 22.56
+},
+{
+"text": "penyakit",
+"start": 22.56,
+"end": 23.02
+},
+{
+"text": "seperti",
+"start": 23.02,
+"end": 23.42
+},
+{
+"text": "skizofrenia,",
+"start": 23.42,
+"end": 24.1
+},
+{
+"text": "episod",
+"start": 24.1,
+"end": 24.78
+},
+{
+"text": "mania",
+"start": 24.78,
+"end": 25.2
+},
+{
+"text": "dan",
+"start": 25.2,
+"end": 25.46
+},
+{
+"text": "kemurungan",
+"start": 25.46,
+"end": 26.06
+},
+{
+"text": "dalam",
+"start": 26.06,
+"end": 26.28
+},
+{
+"text": "bipolar.",
+"start": 26.28,
+"end": 26.7
+},
+{
+"text": "Dos",
+"start": 27.22,
+"end": 27.34
+},
+{
+"text": "permulaan",
+"start": 27.34,
+"end": 27.92
+},
+{
+"text": "biasanya",
+"start": 27.92,
+"end": 28.42
+},
+{
+"text": "50",
+"start": 28.42,
+"end": 28.91
+},
+{
+"text": "miligram",
+"start": 28.91,
+"end": 29.4
+},
+{
+"text": "sehari,",
+"start": 29.4,
+"end": 29.9
+},
+{
+"text": "selalunya",
+"start": 29.9,
+"end": 30.54
+},
+{
+"text": "pada",
+"start": 30.54,
+"end": 30.74
+},
+{
+"text": "waktu",
+"start": 30.74,
+"end": 30.96
+},
+{
+"text": "malam.",
+"start": 30.96,
+"end": 31.52
+},
+{
+"text": "Kemudian",
+"start": 31.7,
+"end": 32.0
+},
+{
+"text": "doktor",
+"start": 32.0,
+"end": 32.26
+},
+{
+"text": "akan",
+"start": 32.26,
+"end": 32.5
+},
+{
+"text": "naikkan",
+"start": 32.5,
+"end": 33.0
+},
+{
+"text": "perlahan-lahan",
+"start": 33.0,
+"end": 33.6
+},
+{
+"text": "dalam",
+"start": 33.6,
+"end": 33.82
+},
+{
+"text": "beberapa",
+"start": 33.82,
+"end": 34.24
+},
+{
+"text": "hari.",
+"start": 34.24,
+"end": 34.5
+},
+{
+"text": "Untuk",
+"start": 34.98,
+"end": 35.14
+},
+{
+"text": "kemurungan",
+"start": 35.14,
+"end": 35.62
+},
+{
+"text": "bipolar,",
+"start": 35.62,
+"end": 36.04
+},
+{
+"text": "dos",
+"start": 36.42,
+"end": 36.56
+},
+{
+"text": "biasa",
+"start": 36.56,
+"end": 37.02
+},
+{
+"text": "ialah",
+"start": 37.02,
+"end": 37.3
+},
+{
+"text": "300",
+"start": 37.3,
+"end": 37.86
+},
+{
+"text": "miligram",
+"start": 37.86,
+"end": 38.42
+},
+{
+"text": "sehari.",
+"start": 38.42,
+"end": 39.1
+},
+{
+"text": "Untuk",
+"start": 39.28,
+"end": 39.48
+},
+{
+"text": "skizofrenia",
+"start": 39.48,
+"end": 40.14
+},
+{
+"text": "dan",
+"start": 40.14,
+"end": 40.3
+},
+{
+"text": "mania,",
+"start": 40.3,
+"end": 40.74
+},
+{
+"text": "ia",
+"start": 40.86,
+"end": 41.0
+},
+{
+"text": "boleh",
+"start": 41.0,
+"end": 41.24
+},
+{
+"text": "dinaikkan",
+"start": 41.24,
+"end": 41.82
+},
+{
+"text": "sehingga",
+"start": 41.82,
+"end": 42.3
+},
+{
+"text": "750",
+"start": 42.3,
+"end": 42.82
+},
+{
+"text": "hingga",
+"start": 42.82,
+"end": 43.82
+},
+{
+"text": "800",
+"start": 43.82,
+"end": 44.29
+},
+{
+"text": "miligram",
+"start": 44.29,
+"end": 44.76
+},
+{
+"text": "sehari.",
+"start": 44.76,
+"end": 45.4
+},
+{
+"text": "Dalam",
+"start": 45.54,
+"end": 45.82
+},
+{
+"text": "kajian",
+"start": 45.82,
+"end": 46.12
+},
+{
+"text": "BOLDER",
+"start": 46.12,
+"end": 46.52
+},
+{
+"text": "yang",
+"start": 46.52,
+"end": 46.76
+},
+{
+"text": "diterbitkan",
+"start": 46.76,
+"end": 47.28
+},
+{
+"text": "dalam",
+"start": 47.28,
+"end": 47.58
+},
+{
+"text": "American",
+"start": 47.58,
+"end": 48.0
+},
+{
+"text": "Journal",
+"start": 48.0,
+"end": 48.32
+},
+{
+"text": "of",
+"start": 48.32,
+"end": 48.56
+},
+{
+"text": "Psychiatry",
+"start": 48.56,
+"end": 49.06
+},
+{
+"text": "tahun",
+"start": 49.06,
+"end": 49.42
+},
+{
+"text": "2005,",
+"start": 49.42,
+"end": 50.06
+},
+{
+"text": "58",
+"start": 50.66,
+"end": 50.98
+},
+{
+"text": "peratus",
+"start": 50.98,
+"end": 51.54
+},
+{
+"text": "pesakit",
+"start": 51.54,
+"end": 51.96
+},
+{
+"text": "kemurungan",
+"start": 51.96,
+"end": 52.46
+},
+{
+"text": "bipolar",
+"start": 52.46,
+"end": 52.86
+},
+{
+"text": "bertambah",
+"start": 52.86,
+"end": 53.44
+},
+{
+"text": "baik",
+"start": 53.44,
+"end": 53.74
+},
+{
+"text": "dengan",
+"start": 53.74,
+"end": 53.98
+},
+{
+"text": "quetiapine,",
+"start": 53.98,
+"end": 54.6
+},
+{
+"text": "berbanding",
+"start": 54.6,
+"end": 55.14
+},
+{
+"text": "hanya",
+"start": 55.14,
+"end": 55.44
+},
+{
+"text": "36",
+"start": 55.44,
+"end": 56.2
+},
+{
+"text": "peratus",
+"start": 56.2,
+"end": 56.56
+},
+{
+"text": "dengan",
+"start": 56.56,
+"end": 56.8
+},
+{
+"text": "plasebo.",
+"start": 56.8,
+"end": 57.58
+},
+{
+"text": "Kesan",
+"start": 57.58,
+"end": 57.98
+},
+{
+"text": "sampingan",
+"start": 57.98,
+"end": 58.4
+},
+{
+"text": "yang",
+"start": 58.4,
+"end": 58.5
+},
+{
+"text": "biasa:",
+"start": 58.5,
+"end": 59.12
+},
+{
+"text": "mengantuk,",
+"start": 59.2,
+"end": 59.86
+},
+{
+"text": "mulut",
+"start": 60.06,
+"end": 60.24
+},
+{
+"text": "kering,",
+"start": 60.24,
+"end": 60.66
+},
+{
+"text": "sembelit,",
+"start": 60.96,
+"end": 61.36
+},
+{
+"text": "dan",
+"start": 61.36,
+"end": 61.66
+},
+{
+"text": "rasa",
+"start": 61.66,
+"end": 61.96
+},
+{
+"text": "pening",
+"start": 61.96,
+"end": 62.28
+},
+{
+"text": "bila",
+"start": 62.28,
+"end": 62.5
+},
+{
+"text": "bangun",
+"start": 62.5,
+"end": 62.76
+},
+{
+"text": "mengejut.",
+"start": 62.76,
+"end": 63.34
+},
+{
+"text": "Jadi",
+"start": 63.58,
+"end": 63.82
+},
+{
+"text": "bangun",
+"start": 63.82,
+"end": 64.14
+},
+{
+"text": "perlahan-lahan,",
+"start": 64.14,
+"end": 64.72
+},
+{
+"text": "ya.",
+"start": 64.72,
+"end": 64.9
+},
+{
+"text": "Yang",
+"start": 65.5,
+"end": 65.5
+},
+{
+"text": "paling",
+"start": 65.5,
+"end": 65.82
+},
+{
+"text": "penting:",
+"start": 65.82,
+"end": 66.46
+},
+{
+"text": "quetiapine",
+"start": 66.6,
+"end": 67.06
+},
+{
+"text": "boleh",
+"start": 67.06,
+"end": 67.3
+},
+{
+"text": "menaikkan",
+"start": 67.3,
+"end": 67.84
+},
+{
+"text": "berat",
+"start": 67.84,
+"end": 68.02
+},
+{
+"text": "badan,",
+"start": 68.02,
+"end": 68.58
+},
+{
+"text": "gula",
+"start": 68.78,
+"end": 69.1
+},
+{
+"text": "dan",
+"start": 69.1,
+"end": 69.34
+},
+{
+"text": "kolesterol",
+"start": 69.34,
+"end": 69.84
+},
+{
+"text": "dalam",
+"start": 69.84,
+"end": 70.12
+},
+{
+"text": "darah.",
+"start": 70.12,
+"end": 70.68
+},
+{
+"text": "Doktor",
+"start": 70.88,
+"end": 71.06
+},
+{
+"text": "akan",
+"start": 71.06,
+"end": 71.3
+},
+{
+"text": "pantau",
+"start": 71.3,
+"end": 71.7
+},
+{
+"text": "berat",
+"start": 71.7,
+"end": 71.94
+},
+{
+"text": "badan,",
+"start": 71.94,
+"end": 72.42
+},
+{
+"text": "gula",
+"start": 72.5,
+"end": 72.84
+},
+{
+"text": "dan",
+"start": 72.84,
+"end": 73.02
+},
+{
+"text": "lemak",
+"start": 73.02,
+"end": 73.3
+},
+{
+"text": "darah",
+"start": 73.3,
+"end": 73.6
+},
+{
+"text": "anda",
+"start": 73.6,
+"end": 73.86
+},
+{
+"text": "secara",
+"start": 73.86,
+"end": 74.28
+},
+{
+"text": "berkala.",
+"start": 74.28,
+"end": 74.8
+},
+{
+"text": "Video",
+"start": 75.26,
+"end": 75.4
+},
+{
+"text": "ini",
+"start": 75.4,
+"end": 75.7
+},
+{
+"text": "untuk",
+"start": 75.7,
+"end": 75.96
+},
+{
+"text": "tujuan",
+"start": 75.96,
+"end": 76.3
+},
+{
+"text": "pendidikan",
+"start": 76.3,
+"end": 76.82
+},
+{
+"text": "sahaja,",
+"start": 76.82,
+"end": 77.3
+},
+{
+"text": "bukan",
+"start": 77.48,
+"end": 77.84
+},
+{
+"text": "untuk",
+"start": 77.84,
+"end": 78.14
+},
+{
+"text": "diagnosis.",
+"start": 78.14,
+"end": 78.7
+},
+{
+"text": "Jika",
+"start": 79.12,
+"end": 79.36
+},
+{
+"text": "anda",
+"start": 79.36,
+"end": 79.6
+},
+{
+"text": "sedang",
+"start": 79.6,
+"end": 79.84
+},
+{
+"text": "mengambil",
+"start": 79.84,
+"end": 80.16
+},
+{
+"text": "ubat",
+"start": 80.16,
+"end": 80.4
+},
+{
+"text": "ini,",
+"start": 80.4,
+"end": 80.84
+},
+{
+"text": "teruskan",
+"start": 81.1,
+"end": 81.44
+},
+{
+"text": "seperti",
+"start": 81.44,
+"end": 81.74
+},
+{
+"text": "biasa.",
+"start": 81.74,
+"end": 82.22
+},
+{
+"text": "Jangan",
+"start": 82.48,
+"end": 82.78
+},
+{
+"text": "berhenti",
+"start": 82.78,
+"end": 83.22
+},
+{
+"text": "secara",
+"start": 83.22,
+"end": 83.54
+},
+{
+"text": "mengejut",
+"start": 83.54,
+"end": 83.96
+},
+{
+"text": "tanpa",
+"start": 83.96,
+"end": 84.38
+},
+{
+"text": "nasihat",
+"start": 84.38,
+"end": 84.7
+},
+{
+"text": "doktor.",
+"start": 84.7,
+"end": 85.16
+},
+{
+"text": "Jika",
+"start": 85.16,
+"end": 85.72
+},
+{
+"text": "anda",
+"start": 85.72,
+"end": 85.96
+},
+{
+"text": "mengalami",
+"start": 85.96,
+"end": 86.38
+},
+{
+"text": "gejala",
+"start": 86.38,
+"end": 86.72
+},
+{
+"text": "kemurungan,",
+"start": 86.72,
+"end": 87.5
+},
+{
+"text": "anxiety,",
+"start": 87.78,
+"end": 88.24
+},
+{
+"text": "perubahan",
+"start": 88.54,
+"end": 88.88
+},
+{
+"text": "tingkah",
+"start": 88.88,
+"end": 89.2
+},
+{
+"text": "laku",
+"start": 89.2,
+"end": 89.56
+},
+{
+"text": "atau",
+"start": 89.56,
+"end": 89.82
+},
+{
+"text": "masalah",
+"start": 89.82,
+"end": 90.18
+},
+{
+"text": "tidur,",
+"start": 90.18,
+"end": 90.8
+},
+{
+"text": "dapatkan",
+"start": 91.02,
+"end": 91.36
+},
+{
+"text": "konsultasi",
+"start": 91.36,
+"end": 91.98
+},
+{
+"text": "dan",
+"start": 91.98,
+"end": 92.18
+},
+{
+"text": "saringan",
+"start": 92.18,
+"end": 92.54
+},
+{
+"text": "kesihatan",
+"start": 92.54,
+"end": 92.94
+},
+{
+"text": "mental",
+"start": 92.94,
+"end": 93.26
+},
+{
+"text": "bersama",
+"start": 93.26,
+"end": 93.66
+},
+{
+"text": "saya,",
+"start": 93.66,
+"end": 94.08
+},
+{
+"text": "Dr.",
+"start": 94.24,
+"end": 94.36
+},
+{
+"text": "Azren,",
+"start": 94.56,
+"end": 94.78
+},
+{
+"text": "di",
+"start": 95.02,
+"end": 95.14
+},
+{
+"text": "klinik",
+"start": 95.14,
+"end": 95.46
+},
+{
+"text": "saya",
+"start": 95.46,
+"end": 95.64
+},
+{
+"text": "di",
+"start": 95.64,
+"end": 95.98
+},
+{
+"text": "Nilai.",
+"start": 95.98,
+"end": 96.32
+},
+{
+"text": "Saya",
+"start": 96.58,
+"end": 96.72
+},
+{
+"text": "juga",
+"start": 96.72,
+"end": 96.94
+},
+{
+"text": "ada",
+"start": 96.94,
+"end": 97.12
+},
+{
+"text": "tulis",
+"start": 97.12,
+"end": 97.34
+},
+{
+"text": "buku",
+"start": 97.34,
+"end": 97.8
+},
+{
+"text": "Dr,",
+"start": 97.9,
+"end": 98.34
+},
+{
+"text": "Saya",
+"start": 98.54,
+"end": 98.72
+},
+{
+"text": "boleh",
+"start": 98.72,
+"end": 98.88
+},
+{
+"text": "Sembuh",
+"start": 98.88,
+"end": 99.32
+},
+{
+"text": "Ke?",
+"start": 99.32,
+"end": 99.5
+},
+{
+"text": "iaitu",
+"start": 99.82,
+"end": 100.12
+},
+{
+"text": "bacaan",
+"start": 100.12,
+"end": 100.54
+},
+{
+"text": "ringan",
+"start": 100.54,
+"end": 100.88
+},
+{
+"text": "tentang",
+"start": 100.88,
+"end": 101.2
+},
+{
+"text": "kisah-kisah",
+"start": 101.2,
+"end": 101.84
+},
+{
+"text": "pesakit",
+"start": 101.84,
+"end": 102.28
+},
+{
+"text": "dan",
+"start": 102.28,
+"end": 102.48
+},
+{
+"text": "pendidikan",
+"start": 102.48,
+"end": 103.0
+},
+{
+"text": "kesihatan",
+"start": 103.0,
+"end": 103.42
+},
+{
+"text": "mental.",
+"start": 103.42,
+"end": 103.82
+},
+{
+"text": "Kalau",
+"start": 104.22,
+"end": 104.38
+},
+{
+"text": "ada",
+"start": 104.38,
+"end": 104.56
+},
+{
+"text": "sesiapa",
+"start": 104.56,
+"end": 104.98
+},
+{
+"text": "yang",
+"start": 104.98,
+"end": 105.16
+},
+{
+"text": "pernah",
+"start": 105.16,
+"end": 105.44
+},
+{
+"text": "diberi",
+"start": 105.44,
+"end": 105.78
+},
+{
+"text": "ubat",
+"start": 105.78,
+"end": 105.98
+},
+{
+"text": "ini,",
+"start": 105.98,
+"end": 106.44
+},
+{
+"text": "kongsikan",
+"start": 106.64,
+"end": 107.04
+},
+{
+"text": "pengalaman",
+"start": 107.04,
+"end": 107.5
+},
+{
+"text": "anda",
+"start": 107.5,
+"end": 107.82
+},
+{
+"text": "di",
+"start": 107.82,
+"end": 107.98
+},
+{
+"text": "ruangan",
+"start": 107.98,
+"end": 108.24
+},
+{
+"text": "komen.",
+"start": 108.24,
+"end": 108.6
+},
+{
+"text": "Follow",
+"start": 108.94,
+"end": 109.24
+},
+{
+"text": "untuk",
+"start": 109.24,
+"end": 109.56
+},
+{
+"text": "siri",
+"start": 109.56,
+"end": 109.8
+},
+{
+"text": "ubat",
+"start": 109.8,
+"end": 110.04
+},
+{
+"text": "psikiatri",
+"start": 110.04,
+"end": 110.54
+},
+{
+"text": "yang",
+"start": 110.54,
+"end": 110.7
+},
+{
+"text": "seterusnya.",
+"start": 110.7,
+"end": 111.24
+},
+{
+"text": "Take",
+"start": 111.56,
+"end": 111.7
+},
+{
+"text": "care!",
+"start": 111.7,
+"end": 111.96
+}
+]
+}
