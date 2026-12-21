@@ -15,3 +15,7 @@
 - Composition: graphics/build.py (23 scenes), bed tools/ambient_bed.py key D 84 bpm.
 - Render 132.6 s 1080×1920@30; final.mp4 −14.0 LUFS, true peak −2.9 dBFS, music −20.4 dB under voice, 0 black frames.
 - Outstanding: thumbnail + description + Metricool schedule when the user asks.
+
+## Publishing (2026-12-21)
+- Metricool post 477884515, brand 7812551: 2026-12-21 18:00 MYT (best TikTok slot today), FB Reel + TikTok + YouTube Short.
+- Thumbnail B, short description (5 hashtags, #spreadpositivity first). AI label OFF and made-for-kids OFF, as for #1.
