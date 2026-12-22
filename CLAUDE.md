@@ -134,6 +134,12 @@ if the user hasn't given a brand.
   tag them "Ilustrasi AI"/"AI illustration", and tell the user to switch on TikTok's AI-generated label.
 - Output: `graphics/output.mp4`.
 
+- **B-roll rule for the "Siri Ubat Psikiatri" series (set by the user, 2026-12-22):** any clip with a person or
+  another living thing (hands and feet included) is generated with ElevenLabs `veo-3.1-lite-generate-001`, 9:16,
+  1080p, `generate_audio:false`, 4 s, with Malaysian people. Everything else is made in code with `tools/broll3d/`
+  (Blender). No Higgsfield. Still report the credit estimate (`estimate_only`) and wait for the OK before generating.
+  Veo clips are 24 fps: convert to 30.
+
 ### 4b. 16:9 YouTube version from vertical footage (worked example: `videos/ward-psikiatri/yt/`)
 - Matte the speaker on every frame, then build one 1920×1080 composition. The speaker
   (transparent WebM) moves L/R/C between layouts, with graphics panels opposite and backgrounds per
