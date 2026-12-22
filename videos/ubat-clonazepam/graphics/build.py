@@ -34,6 +34,7 @@ def fit_clip(src, need, start=0.0, whole=False):
     have = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration", "-of", "csv=p=0", str(raw)])) - start
     need += 0.1
     f = need / (have - 0.05) if whole or need > have - 0.05 else 1.0
+    if 1 < f < 1.05: f = 1.0   # a few missing frames: hold the last one rather than warp every frame
     out = f"{src}_{start:.2f}_{f:.3f}_{need:.2f}"
     path = HERE / f"public/broll/{out}.mp4"
     if not path.exists() and "--draft" in sys.argv:
@@ -111,7 +112,7 @@ ECG = "M0 100h120l18-26 20 26h40l14 22 24-118 26 150 18-54h60l18-26 20 26h40l14 
 
 # ---------------------------------------------------------------- scenes
 scene("s01", "broll", 0, t_bila, "cut",
-      f'<div class="low"><div class="ecgw">{svg(f"""<path id="s01e" d="{ECG}"/>""", "ecg", "0 -30 1080 200")}</div>'
+      f'<div class="ecgw">{svg(f"""<path id="s01e" d="{ECG}"/>""", "ecg", "0 -30 1080 200")}</div><div class="low">'
       + big("s01a", "JANTUNG LAJU", "am") + big("s01b", "SESAK NAFAS") + big("s01c", "RASA NAK PENGSAN", "md") + "</div>",
       [("#s01e", 0, "draw:2.6"), ("#s01a", 0.02, "punch"), ("#s01b", at("sesak"), "punch"), ("#s01c", at("rasa"), "punch")], src="v1")
 scene("s02", "broll", t_bila, t_tapi, "iris",
@@ -147,7 +148,7 @@ scene("s08", "mg", t_dos, t_bahagi, "drop",
       [("#s08k", t_dos + 0.15, "up"), ("#s08p", at("permulaan"), "roll"), ("#s08d", at("0.5"), "slam")])
 scene("s09", "broll", t_bahagi, t_selepas, "doors",
       '<div class="top">' + big("s09a", "2 DOS SEHARI", "am md") + "</div>",
-      [("#s09a", at("dua") - 0.25, "punch")], src="c4", start=0.2)
+      [("#s09a", at("dua") - 0.25, "punch")], src="c4", start=0.0)
 scene("s10", "mg", t_selepas, t_sawan, "diag",
       '<div class="mid"><div class="days">' + "".join(f'<div class="day" id="s10d{k}"><i>HARI</i><b>{k + 1}</b></div>' for k in range(3)) + "</div>"
       '<div class="bars"><div class="bcol"><div class="bar b1" id="s10a"><b>0.5 mg</b></div><span>mula</span></div><div class="barr" id="s10r">→</div>'
@@ -202,7 +203,7 @@ scene("s22", "broll", t_henti, t_turun, "iris",
       '<div class="low">' + tag("s22a", "Bila nak berhenti…", "amb") + "</div>", [("#s22a", t_henti + 0.15, "pop")], src="v5", start=0.7)
 scene("s23", "broll", t_turun, t_video, "drop",
       '<div class="top">' + big("s23a", "TURUNKAN DOS", "am md") + tag("s23b", "sedikit demi sedikit", "mint") + "</div>",
-      [("#s23a", t_turun, "punch"), ("#s23b", at("sedikit") - 0.05, "pop")], src="c6", start=0.15, whole=True)
+      [("#s23a", t_turun, "punch"), ("#s23b", at("sedikit") - 0.05, "pop")], src="c6", start=0.5)
 scene("s24", "mg", t_video, t_stop, "doors",
       '<div class="mid"><div class="note" id="s24n"><div class="nh">Penafian</div><div class="nl" id="s24a">Untuk <b>pendidikan</b> sahaja</div>'
       '<div class="nl" id="s24b"><b>Bukan</b> untuk diagnosis</div></div><div class="tog" id="s24t"><span>Teruskan ubat<br/>seperti biasa</span>'

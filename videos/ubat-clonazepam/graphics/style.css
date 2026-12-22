@@ -30,7 +30,7 @@ html,body{margin:0;background:var(--plum);}
 .ico{width:1.15em;height:1.15em;flex:none;}
 .kick{font:800 42px "Fig";color:var(--amb);letter-spacing:.02em;} .kick.abs{position:absolute;left:0;right:0;top:225px;text-align:center;}
 .sub{font:700 42px "Fig";color:var(--cream);}
-.ecgw{width:1080px;height:170px;margin-bottom:-10px;}
+.ecgw{position:absolute;left:0;top:1440px;width:1080px;height:200px;}
 .ecg{width:1080px;height:200px;overflow:visible;} .ecg path{fill:none;stroke:var(--red);stroke-width:9;stroke-linejoin:round;stroke-linecap:round;filter:drop-shadow(0 0 14px rgba(255,90,79,.9));}
 .bgw{position:absolute;left:0;top:860px;opacity:.75;} .bgw .ecg path{stroke:var(--mint);filter:drop-shadow(0 0 12px rgba(143,240,207,.7));}
 .tape{position:absolute;left:-160px;width:1400px;height:118px;transform:rotate(var(--r));opacity:0;}

@@ -72,6 +72,13 @@ def run(name,frames):
     s=bpy.context.scene; a=sys.argv[1:]; d=os.path.dirname(os.path.abspath(__file__)); s.render.image_settings.file_format='PNG'
     if a[0]=='still':
         s.render.resolution_percentage=int(a[2]); s.frame_set(int(a[1])); s.render.filepath=f'{d}/{name}_still{a[1]}.png'; bpy.ops.render.render(write_still=True); return
+    if a[0]=='sub':   # sub FIRST LAST COUNT PCT [SKIP]: COUNT real frames spread over FIRST..LAST (no optical-flow warping)
+        import time; s.render.resolution_percentage=int(a[4]); n=int(a[3]); os.makedirs(f'{d}/{name}_sub',exist_ok=True)
+        for i in range(n):
+            p=f'{d}/{name}_sub/{i:04d}.png'
+            if os.path.exists(p): continue
+            x=int(a[1])+(int(a[2])-int(a[1]))*i/(n-1); t=time.time(); s.frame_set(int(x),subframe=x-int(x)); s.render.filepath=p; bpy.ops.render.render(write_still=True); print('FRAME',i,round(time.time()-t,1),flush=True)
+        return
     s.render.resolution_percentage=int(a[4]); os.makedirs(f'{d}/{name}',exist_ok=True)
     for f in range(int(a[1]),int(a[2])+1,int(a[3])):
         p=f'{d}/{name}/{f:04d}.png'
