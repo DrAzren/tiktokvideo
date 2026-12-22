@@ -10,3 +10,5 @@
 - Audio: SFX 80 cues, ambient bed key E 80 bpm seed 33, mix_music, then alimiter (pre-limit peak was +0.8 dBFS).
 - QA: 112.97 s, 1080x1920 30fps, -14.0 LUFS, peak -1.9 dBFS, LRA 2.3, music -17.7 dB under voice, 0 black frames.
 - Outstanding: thumbnail + description + Metricool only if the user asks.
+- Thumbnail B (same layout as series, Quetiapine palette) + description.md (5 hashtags, #spreadpositivity first).
+- Metricool post 479642036: 2026-12-22 18:00 MYT, FB Reel + TikTok + YouTube Short (EDUCATION), AI label OFF, made-for-kids OFF.
