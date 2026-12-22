@@ -7,3 +7,7 @@
 - Objects: code only, broll/src3d/ (needs tools/broll3d/common.py beside the scripts). c3 is waves2d.py (PIL, full 1080p).
 - New look: plum/amber/mint/cream, Bricolage Grotesque + Figtree, iris/doors/diag/drop transitions, marker-pen captions.
 - Audio: sfx.py cues, ambient bed key D 76 bpm seed 47.
+- Slowed 3D clips (c1, c2) are rendered as real sub-frames (`python c1.py sub 1 121 186 60`); optical-flow slow-down warped them.
+- QA: 126.07 s, 1080x1920 30fps, -14.0 LUFS, peak -1.6 dBFS, LRA 2.2, music -18 dB under voice, 0 black frames.
+- Credits: 4,089 ElevenLabs (voice 1,059 + 5 x 606), 0 Higgsfield. Final sent to the user.
+- Outstanding: thumbnail B + description + Metricool only if the user asks.
