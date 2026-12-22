@@ -276,7 +276,7 @@ def anim(sel, t, kind):
     if k == "ban": return [ft(sel, "{opacity:0,x:-140}", "{opacity:1,x:0,duration:0.4,ease:'power4.out'}", t), ft(sel + " .strike path", "{strokeDasharray:130,strokeDashoffset:130}", "{strokeDashoffset:0,duration:0.25,ease:'power3.in'}", t + 0.35)]
     if k == "bounce": return [ft(sel, "{y:-260,opacity:0}", "{y:0,opacity:1,duration:0.65,ease:'bounce.out'}", t - 0.25)]
     if k == "book":
-        return [ft(sel, "{rotationY:-380,y:-520,opacity:0,scale:0.7}", "{rotationY:-28,y:0,opacity:1,scale:1,duration:1.5,ease:'power3.out'}", t),
+        return [ft(sel, "{rotationY:80,y:120,opacity:0,scale:0.6}", "{rotationY:-28,y:0,opacity:1,scale:1,duration:1.3,ease:'back.out(1.3)'}", t),
                 f"tl.to({json.dumps(sel)},{{rotationY:26,duration:3.6,ease:'sine.inOut'}},{fq(t + 1.6)});", f"tl.to({json.dumps(sel)},{{rotationY:-12,duration:2.4,ease:'sine.inOut'}},{fq(t + 5.2)});",
                 ft("#s28g", "{xPercent:-120}", "{xPercent:120,duration:1.2,ease:'power2.inOut'}", t + 1.7), ft("#s28l", "{opacity:0}", "{opacity:1,duration:0.8,ease:'power2.out'}", t + 0.3)]
     if k == "people":
