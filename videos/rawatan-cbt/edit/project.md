@@ -8,3 +8,6 @@
 - New look: CBT workbook, grid paper, cobalt/lemon/pink/ink, Baloo 2 + Nunito + Caveat, page-turn/tear/scribble/pop transitions, ink pill captions.
 - Audio: sfx.py cues (paper, tear, pen), ambient bed key G 88 bpm seed 61.
 - Credits: 3,517 ElevenLabs (voice 1,093 + 4 x 606), 0 Higgsfield.
+- Mix: mix_music.py --bed-lufs -26 (the default -20 left this bed only 12 dB under the voice), then alimiter 0.82.
+- QA: 133.73 s, 1080x1920 30fps, -14.1 LUFS, peak -1.7 dBFS, LRA 2.5, music -18 dB under voice, 0 black frames, voice offset 2 ms. Final sent to the user.
+- Outstanding: thumbnail B + description + Metricool only if the user asks.
