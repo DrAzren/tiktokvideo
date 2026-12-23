@@ -11,3 +11,5 @@
 - QA: 126.07 s, 1080x1920 30fps, -14.0 LUFS, peak -1.6 dBFS, LRA 2.2, music -18 dB under voice, 0 black frames.
 - Credits: 4,089 ElevenLabs (voice 1,059 + 5 x 606), 0 Higgsfield. Final sent to the user.
 - Outstanding: thumbnail B + description + Metricool only if the user asks.
+- Thumbnail B (thumbnail/make.py, tablet still from src3d/c1.py) + description.md (5 hashtags, #spreadpositivity first).
+- Metricool post 481624111: 2026-12-23 18:00 MYT, FB Reel + TikTok + YouTube Short (EDUCATION), AI label OFF, made-for-kids OFF.
