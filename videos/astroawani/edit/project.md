@@ -80,6 +80,9 @@ the sentence at 0:07–0:08, louder sound effects.
   shadow under the jaw line; pasted into the ×1.5 upscale). Local and free: no credits. Retouched faces are cached
   per source frame in `edit/retouch_cache/` (git-ignored), so a later recut only computes frames that are new.
   Dependencies live outside the venv (`RETOUCH_SITE`, see the header of the tool).
+- Export v2: `exports/ASTROAWANI_SHORT_01.mp4`, 75.4 s, 1080×1920 @25. −14.0 LUFS, peak −1.5 dBFS, music 17.0 dB
+  under voice, SFX track peak −11.7 dBFS (was −19.7). Audio offset vs cut 0.0 ms at five points; every layout
+  switch lands on its cut frame (frame pairs checked at eight switches).
 
 ## Outstanding
 
