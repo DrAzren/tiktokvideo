@@ -8,3 +8,6 @@
 - New look: kedai makan (take it with food): tablecloth checks, tomato/bottle green/butter/cream, Bowlby One + Outfit + Space Mono; menu, plates, nasi lemak, receipt chart, service bell, enamel signs; transitions cloth/print/hinge/tray; outlined captions.
 - Audio: sfx.py adds clink, bell, print, cloth; bed key F 92 bpm seed 74; mix_music.py --bed-lufs -18 for this bed (-26 left it 26 dB under the voice), then alimiter 0.82.
 - Caption outlines left specks after a caption changed (stroke miters outside the repaint area): fixed with a faint text-shadow + will-change on the caption words.
+- QA: 117.3 s, 1080x1920 30fps, 0 black frames, music -17.8 dB under voice, all 123 captions checked frame by frame at their last frame. Final sent to the user.
+- Credits: 998 ElevenLabs (voice), 0 Higgsfield, 0 Veo.
+- Outstanding: thumbnail B, description, Metricool (only when the user asks).
