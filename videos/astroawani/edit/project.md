@@ -119,7 +119,19 @@ number, word-by-word filler pass, SFX +8 dB, face retouch).
   cut frame. The first master read −0.1 dBTP at one spot (an AAC inter-sample overshoot at 0:03.6 with the usual
   −1.5 ceiling), so `finish.sh` takes a 7th argument `tp` and this short uses −2.4.
 
+### Short 02 — thumbnail + description (24 Dec 2026)
+
+User: "hasilkan thumbnail dan simple description. hashtag #spreadpositivity dan 4 hashtag lain" (hashtags are now
+wanted: #spreadpositivity plus four others; the earlier TV AlHijrah descriptions had none).
+
+- Thumbnail: `shorts/s02/thumb/thumb.html` (still = retouched cut frame 558, 22.32 s, looking at camera, mouth
+  closed) → `exports/ASTROAWANI_SHORT_02_thumbnail.{png,jpg}`. Title "Pulih dari penyakit mental *subjektif.*",
+  box "3 istilah psikiatri · symptom control · remission · recovery".
+- Description: `exports/ASTROAWANI_SHORT_02_description.txt` (hook question, three terms in his words, source
+  line "Petikan temu bual AWANI Pagi, Astro AWANI.", #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
+  #recovery).
+
 ## Outstanding
 
-- User QC of Short 01 (second version) and Short 02; thumbnails, descriptions and scheduling not requested yet.
+- User QC of Short 01 (second version) and Short 02. Short 01 has no thumbnail/description yet; scheduling not requested.
 - Questions after 05:26 not segmented yet (only the first 12 min transcribed with the medium model).
