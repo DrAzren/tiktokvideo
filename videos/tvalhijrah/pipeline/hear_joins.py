@@ -17,8 +17,8 @@ import soundfile as sf
 import torch
 import torchaudio
 
-ROOT = Path(__file__).resolve().parents[1]
 short = Path(sys.argv[1]).resolve()
+ROOT = short.parents[1]                       # videos/<project>
 bundle = torchaudio.pipelines.MMS_FA
 model = bundle.get_model(with_star=False).eval()
 labels = bundle.get_labels(star=None)

@@ -19,8 +19,13 @@ import soundfile as sf
 import torch
 import torchaudio
 
-ROOT = Path(__file__).resolve().parents[1]
 short = Path(sys.argv[1]).resolve()
+ROOT = short.parents[1]                       # videos/<project>
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conf  # noqa: E402
+
+CFG = conf.load(ROOT)
+FPS, BIAS = CFG["fps"], CFG["seek_bias"]
 audio, sr = sf.read(ROOT / "edit" / "audio.wav", dtype="float32")
 ranges = json.loads((short / "edl.json").read_text())["ranges"]
 f = int(0.03 * sr)
@@ -28,8 +33,8 @@ ramp = np.linspace(0, 1, f, dtype=np.float32)
 parts, bounds, t = [], [], 0.0
 for r in ranges:
     # EDL edges carry the one-frame seek bias (see edl.py): take it off to index the analysed audio
-    s = float(Fraction(round(r["start"] * 30), 30)) - 1 / 30
-    e = float(Fraction(round(r["end"] * 30), 30)) - 1 / 30
+    s = float(Fraction(round(r["start"] * FPS), FPS)) - BIAS
+    e = float(Fraction(round(r["end"] * FPS), FPS)) - BIAS
     seg = audio[int(round(s * sr)):int(round(e * sr))].copy()
     seg[:f] *= ramp
     seg[-f:] *= ramp[::-1]

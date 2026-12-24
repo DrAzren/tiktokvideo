@@ -35,3 +35,4 @@ videos/**
 !videos/*/shorts/*/sfx.json
 !videos/*/brand/vendor/*.js
 !videos/*/shorts/*/thumb/*.html
+!videos/*/pipeline.json

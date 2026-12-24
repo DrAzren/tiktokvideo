@@ -1,4 +1,4 @@
-"""Composition kit for the TV AlHijrah shorts series (1080x1920 @ 30, HyperFrames + GSAP).
+"""Composition kit for the interview shorts series (1080x1920 at the source frame rate, HyperFrames + GSAP).
 
 One composition per short carries everything: the reframed interview video, the caption
 layer and the motion graphics. A short's storyboard.py builds a `Comp`, then calls:
@@ -19,14 +19,19 @@ import html as _html
 import json
 import math
 import re
+import sys
 from pathlib import Path
 
 import numpy as np
 
-FPS = 30
+import conf
+
+# frame rate and seek bias come from the project of the storyboard being run (videos/<project>/shorts/<short>/storyboard.py)
+_CFG = conf.load(Path(sys.argv[0]).resolve().parents[2])
+FPS = _CFG["fps"]
 W, H = 1080, 1920
 K = 1.5                                  # cut_up.mp4 is the 1920x1080 cut upscaled by this
-SEEK_BIAS = 1 / 30                       # see edl.py
+SEEK_BIAS = _CFG["seek_bias"]            # see edl.py
 
 # ---- brand ------------------------------------------------------------------------------------
 NAVY, INK, DEEP = "#0A1730", "#071226", "#040A18"
@@ -347,6 +352,8 @@ class Comp:
                     t_out = min(t_out, a - 0.12)
                     break
             t_out = qf(max(t_out, pg[-1]["start"] + 0.12))
+            if nxt is not None:                            # fast speech: never still up when the next page starts
+                t_out = min(t_out, qf(max(0, nxt - 0.04)))
             js = self._js
             js.append(f"tl.set('#{pid}', {{visibility:'visible'}}, {t0});")
             for i, wd in enumerate(pg):

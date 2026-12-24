@@ -13,8 +13,13 @@ from pathlib import Path
 import numpy as np
 from faster_whisper import WhisperModel
 
-ROOT = Path(__file__).resolve().parents[1]
 short = Path(sys.argv[1]).resolve()
+ROOT = short.parents[1]                       # videos/<project>
+sys.path.insert(0, str(Path(__file__).resolve().parent))
+import conf  # noqa: E402
+
+CFG = conf.load(ROOT)
+FPS, BIAS = CFG["fps"], CFG["seek_bias"]
 w = wave.open(str(ROOT / "edit" / "audio.wav"))
 sr = w.getframerate()
 x = np.frombuffer(w.readframes(w.getnframes()), dtype=np.int16).astype(np.float32) / 32768
@@ -22,8 +27,8 @@ out, f = [], int(0.03 * sr)
 ramp = np.linspace(0, 1, f)
 for r in json.loads((short / "edl.json").read_text())["ranges"]:
     # EDL edges carry the one-frame seek bias (see edl.py): take it off to index the analysed audio
-    s = float(Fraction(round(r["start"] * 30), 30)) - 1 / 30
-    t = float(Fraction(round(r["end"] * 30), 30)) - 1 / 30
+    s = float(Fraction(round(r["start"] * FPS), FPS)) - BIAS
+    t = float(Fraction(round(r["end"] * FPS), FPS)) - BIAS
     seg = x[int(round(s * sr)):int(round(t * sr))].copy()
     seg[:f] *= ramp
     seg[-f:] *= ramp[::-1]

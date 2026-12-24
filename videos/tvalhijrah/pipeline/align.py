@@ -19,7 +19,8 @@ import soundfile as sf
 import torch
 import torchaudio
 
-ROOT = Path(__file__).resolve().parents[1]
+# the project folder: two levels above the short given on the command line (videos/<project>/shorts/<short>)
+ROOT = Path(sys.argv[1]).resolve().parents[1] if len(sys.argv) > 1 else Path(__file__).resolve().parents[1]
 AUDIO = ROOT / "edit" / "audio.wav"
 
 

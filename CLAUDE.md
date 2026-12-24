@@ -157,6 +157,9 @@ if the user hasn't given a brand.
   hypotheses, `KEEP` runs of word ids) → `edl.json` + `cut_words.json`; `pipeline/prep.sh` renders the cut, checks
   sync and builds the comp assets; `pipeline/kit.py` + a per-short `storyboard.py` write one HyperFrames
   composition (reframing, captions, graphics, SFX cue list); `pipeline/finish.sh` mixes and exports.
+- The same scripts serve other interviews: they take the project from the short's path and read
+  `videos/<project>/pipeline.json` (`pipeline/conf.py`: `fps`, `seek_bias_frames`, `src_id`, `source`). Worked 25 fps
+  example with a marked-up-transcript `spec.py` and per-source layouts: `videos/astroawani/`.
 - **Reframing is not a centre crop.** Track the face per shot (`tools/track_face.py`, `scripts/setup.sh --reframe`),
   then animate a camera wrapper so the face lands on a layout point: speaker to the side he is *not* looking at,
   captions in the headroom, graphics in the freed space; split screen and picture-in-picture for infographics.

@@ -1,0 +1,1682 @@
+{
+ "H1": {
+  "hyp": "Apakah sebenarnya yang mungkin dimaksudkan dengan penyakit mental itu sendiri, doktor?",
+  "score": 0.781,
+  "words": [
+   {
+    "text": "Apakah",
+    "start": 90.041,
+    "end": 90.321,
+    "score": 0.742
+   },
+   {
+    "text": "sebenarnya",
+    "start": 90.361,
+    "end": 90.642,
+    "score": 0.542
+   },
+   {
+    "text": "yang",
+    "start": 90.702,
+    "end": 90.822,
+    "score": 0.935
+   },
+   {
+    "text": "mungkin",
+    "start": 90.843,
+    "end": 91.143,
+    "score": 0.982
+   },
+   {
+    "text": "dimaksudkan",
+    "start": 91.183,
+    "end": 91.805,
+    "score": 0.854
+   },
+   {
+    "text": "dengan",
+    "start": 91.845,
+    "end": 92.146,
+    "score": 0.945
+   },
+   {
+    "text": "penyakit",
+    "start": 92.266,
+    "end": 92.607,
+    "score": 0.885
+   },
+   {
+    "text": "mental",
+    "start": 92.647,
+    "end": 93.028,
+    "score": 0.83
+   },
+   {
+    "text": "itu",
+    "start": 93.068,
+    "end": 93.208,
+    "score": 0.992
+   },
+   {
+    "text": "sendiri,",
+    "start": 93.248,
+    "end": 93.449,
+    "score": 0.612
+   },
+   {
+    "text": "doktor?",
+    "start": 93.489,
+    "end": 93.729,
+    "score": 0.482
+   }
+  ]
+ },
+ "D1": {
+  "hyp": "* Okay sebenarnya bismillahirrahmanirrahim okay sebenarnya Penyakit mental ni, dia ada banyak jenis.",
+  "score": 0.633,
+  "words": [
+   {
+    "text": "*",
+    "start": 93.8,
+    "end": 94.301,
+    "score": 1.0
+   },
+   {
+    "text": "Okay",
+    "start": 94.301,
+    "end": 94.441,
+    "score": 0.507
+   },
+   {
+    "text": "sebenarnya",
+    "start": 94.561,
+    "end": 94.942,
+    "score": 0.667
+   },
+   {
+    "text": "bismillahirrahmanirrahim",
+    "start": 95.102,
+    "end": 95.823,
+    "score": 0.305
+   },
+   {
+    "text": "okay",
+    "start": 96.264,
+    "end": 96.424,
+    "score": 0.491
+   },
+   {
+    "text": "sebenarnya",
+    "start": 96.825,
+    "end": 97.086,
+    "score": 0.649
+   },
+   {
+    "text": "Penyakit",
+    "start": 97.126,
+    "end": 97.426,
+    "score": 0.889
+   },
+   {
+    "text": "mental",
+    "start": 97.446,
+    "end": 97.827,
+    "score": 0.83
+   },
+   {
+    "text": "ni,",
+    "start": 97.867,
+    "end": 97.967,
+    "score": 0.878
+   },
+   {
+    "text": "dia",
+    "start": 98.107,
+    "end": 98.268,
+    "score": 0.887
+   },
+   {
+    "text": "ada",
+    "start": 98.388,
+    "end": 98.588,
+    "score": 0.797
+   },
+   {
+    "text": "banyak",
+    "start": 98.708,
+    "end": 99.089,
+    "score": 0.987
+   },
+   {
+    "text": "jenis.",
+    "start": 99.189,
+    "end": 99.53,
+    "score": 0.836
+   }
+  ]
+ },
+ "D1b": {
+  "hyp": "* Kita tak adalah kata satu penyakit mental tu.",
+  "score": 0.774,
+  "words": [
+   {
+    "text": "*",
+    "start": 99.5,
+    "end": 99.922,
+    "score": 1.0
+   },
+   {
+    "text": "Kita",
+    "start": 99.922,
+    "end": 100.303,
+    "score": 0.628
+   },
+   {
+    "text": "tak",
+    "start": 100.383,
+    "end": 100.484,
+    "score": 0.739
+   },
+   {
+    "text": "adalah",
+    "start": 100.504,
+    "end": 100.724,
+    "score": 0.664
+   },
+   {
+    "text": "kata",
+    "start": 100.745,
+    "end": 100.985,
+    "score": 0.745
+   },
+   {
+    "text": "satu",
+    "start": 101.126,
+    "end": 101.387,
+    "score": 0.995
+   },
+   {
+    "text": "penyakit",
+    "start": 101.427,
+    "end": 101.708,
+    "score": 0.739
+   },
+   {
+    "text": "mental",
+    "start": 101.728,
+    "end": 102.049,
+    "score": 0.81
+   },
+   {
+    "text": "tu.",
+    "start": 102.089,
+    "end": 102.17,
+    "score": 0.981
+   }
+  ]
+ },
+ "D2": {
+  "hyp": "Mungkin Kalau first|fes time|taim kita dengar perkataan penyakit mental tu, mungkin dalam terdetik dalam fikiran kita mengatakan mereka ini gila lah, ganas lah ataupun * tidak waras lah, kan macam-macam persepsi lah yang kita dapat dengar daripada masyarakat di luar sana. Tapi sebenarnya penyakit mental ni ada banyak dimensi. * kita kata Selalunya dimensi-dimensi dia kita bahagikan dalam bentuk beberapa kelompok lah iaitu yang pertama, * gangguan psikosis.|saikosis",
+  "score": 0.92,
+  "words": [
+   {
+    "text": "Mungkin",
+    "start": 102.31,
+    "end": 102.63,
+    "score": 0.925
+   },
+   {
+    "text": "Kalau",
+    "start": 102.691,
+    "end": 102.871,
+    "score": 0.751
+   },
+   {
+    "text": "first",
+    "start": 102.911,
+    "end": 103.071,
+    "score": 0.821
+   },
+   {
+    "text": "time",
+    "start": 103.171,
+    "end": 103.351,
+    "score": 0.911
+   },
+   {
+    "text": "kita",
+    "start": 103.411,
+    "end": 103.591,
+    "score": 0.989
+   },
+   {
+    "text": "dengar",
+    "start": 103.631,
+    "end": 103.851,
+    "score": 0.955
+   },
+   {
+    "text": "perkataan",
+    "start": 103.871,
+    "end": 104.272,
+    "score": 0.958
+   },
+   {
+    "text": "penyakit",
+    "start": 104.292,
+    "end": 104.592,
+    "score": 0.977
+   },
+   {
+    "text": "mental",
+    "start": 104.612,
+    "end": 104.892,
+    "score": 0.821
+   },
+   {
+    "text": "tu,",
+    "start": 104.932,
+    "end": 105.012,
+    "score": 0.997
+   },
+   {
+    "text": "mungkin",
+    "start": 105.072,
+    "end": 105.313,
+    "score": 0.999
+   },
+   {
+    "text": "dalam",
+    "start": 105.353,
+    "end": 105.513,
+    "score": 0.997
+   },
+   {
+    "text": "terdetik",
+    "start": 105.613,
+    "end": 106.053,
+    "score": 0.884
+   },
+   {
+    "text": "dalam",
+    "start": 106.113,
+    "end": 106.293,
+    "score": 0.997
+   },
+   {
+    "text": "fikiran",
+    "start": 106.313,
+    "end": 106.634,
+    "score": 0.966
+   },
+   {
+    "text": "kita",
+    "start": 106.654,
+    "end": 106.854,
+    "score": 0.992
+   },
+   {
+    "text": "mengatakan",
+    "start": 106.934,
+    "end": 107.374,
+    "score": 0.789
+   },
+   {
+    "text": "mereka",
+    "start": 107.394,
+    "end": 107.655,
+    "score": 0.995
+   },
+   {
+    "text": "ini",
+    "start": 107.735,
+    "end": 107.875,
+    "score": 0.994
+   },
+   {
+    "text": "gila",
+    "start": 107.955,
+    "end": 108.255,
+    "score": 0.987
+   },
+   {
+    "text": "lah,",
+    "start": 108.395,
+    "end": 108.615,
+    "score": 0.954
+   },
+   {
+    "text": "ganas",
+    "start": 108.715,
+    "end": 109.196,
+    "score": 0.944
+   },
+   {
+    "text": "lah",
+    "start": 109.276,
+    "end": 109.536,
+    "score": 0.922
+   },
+   {
+    "text": "ataupun",
+    "start": 109.956,
+    "end": 110.517,
+    "score": 0.989
+   },
+   {
+    "text": "*",
+    "start": 110.517,
+    "end": 110.817,
+    "score": 1.0
+   },
+   {
+    "text": "tidak",
+    "start": 110.817,
+    "end": 111.057,
+    "score": 0.997
+   },
+   {
+    "text": "waras",
+    "start": 111.097,
+    "end": 111.498,
+    "score": 0.995
+   },
+   {
+    "text": "lah,",
+    "start": 111.578,
+    "end": 111.758,
+    "score": 0.977
+   },
+   {
+    "text": "kan",
+    "start": 111.838,
+    "end": 111.958,
+    "score": 0.988
+   },
+   {
+    "text": "macam-macam",
+    "start": 112.018,
+    "end": 112.398,
+    "score": 0.832
+   },
+   {
+    "text": "persepsi",
+    "start": 112.418,
+    "end": 112.819,
+    "score": 0.985
+   },
+   {
+    "text": "lah",
+    "start": 112.899,
+    "end": 112.999,
+    "score": 0.996
+   },
+   {
+    "text": "yang",
+    "start": 113.059,
+    "end": 113.159,
+    "score": 0.99
+   },
+   {
+    "text": "kita",
+    "start": 113.199,
+    "end": 113.419,
+    "score": 0.997
+   },
+   {
+    "text": "dapat",
+    "start": 113.579,
+    "end": 113.88,
+    "score": 0.989
+   },
+   {
+    "text": "dengar",
+    "start": 114.12,
+    "end": 114.38,
+    "score": 0.979
+   },
+   {
+    "text": "daripada",
+    "start": 114.4,
+    "end": 114.64,
+    "score": 0.998
+   },
+   {
+    "text": "masyarakat",
+    "start": 114.68,
+    "end": 115.021,
+    "score": 0.958
+   },
+   {
+    "text": "di",
+    "start": 115.041,
+    "end": 115.081,
+    "score": 0.968
+   },
+   {
+    "text": "luar",
+    "start": 115.101,
+    "end": 115.201,
+    "score": 0.639
+   },
+   {
+    "text": "sana.",
+    "start": 115.221,
+    "end": 115.361,
+    "score": 0.963
+   },
+   {
+    "text": "Tapi",
+    "start": 115.401,
+    "end": 115.561,
+    "score": 0.998
+   },
+   {
+    "text": "sebenarnya",
+    "start": 115.601,
+    "end": 115.801,
+    "score": 0.334
+   },
+   {
+    "text": "penyakit",
+    "start": 115.801,
+    "end": 116.182,
+    "score": 0.955
+   },
+   {
+    "text": "mental",
+    "start": 116.242,
+    "end": 116.582,
+    "score": 0.813
+   },
+   {
+    "text": "ni",
+    "start": 116.622,
+    "end": 116.682,
+    "score": 0.883
+   },
+   {
+    "text": "ada",
+    "start": 116.782,
+    "end": 116.922,
+    "score": 0.993
+   },
+   {
+    "text": "banyak",
+    "start": 117.002,
+    "end": 117.543,
+    "score": 0.996
+   },
+   {
+    "text": "dimensi.",
+    "start": 118.003,
+    "end": 118.544,
+    "score": 0.997
+   },
+   {
+    "text": "*",
+    "start": 118.544,
+    "end": 118.644,
+    "score": 1.0
+   },
+   {
+    "text": "kita",
+    "start": 118.644,
+    "end": 118.784,
+    "score": 0.995
+   },
+   {
+    "text": "kata",
+    "start": 118.844,
+    "end": 119.044,
+    "score": 0.994
+   },
+   {
+    "text": "Selalunya",
+    "start": 119.384,
+    "end": 119.664,
+    "score": 0.749
+   },
+   {
+    "text": "dimensi-dimensi",
+    "start": 119.704,
+    "end": 120.445,
+    "score": 0.996
+   },
+   {
+    "text": "dia",
+    "start": 120.525,
+    "end": 120.585,
+    "score": 0.583
+   },
+   {
+    "text": "kita",
+    "start": 120.625,
+    "end": 120.825,
+    "score": 0.967
+   },
+   {
+    "text": "bahagikan",
+    "start": 120.865,
+    "end": 121.326,
+    "score": 0.971
+   },
+   {
+    "text": "dalam",
+    "start": 121.366,
+    "end": 121.546,
+    "score": 0.998
+   },
+   {
+    "text": "bentuk",
+    "start": 121.586,
+    "end": 121.886,
+    "score": 0.997
+   },
+   {
+    "text": "beberapa",
+    "start": 121.926,
+    "end": 122.347,
+    "score": 0.98
+   },
+   {
+    "text": "kelompok",
+    "start": 122.427,
+    "end": 122.887,
+    "score": 0.899
+   },
+   {
+    "text": "lah",
+    "start": 122.927,
+    "end": 123.047,
+    "score": 0.996
+   },
+   {
+    "text": "iaitu",
+    "start": 123.087,
+    "end": 123.408,
+    "score": 0.825
+   },
+   {
+    "text": "yang",
+    "start": 123.468,
+    "end": 123.568,
+    "score": 0.996
+   },
+   {
+    "text": "pertama,",
+    "start": 123.588,
+    "end": 123.988,
+    "score": 0.995
+   },
+   {
+    "text": "*",
+    "start": 123.988,
+    "end": 124.689,
+    "score": 1.0
+   },
+   {
+    "text": "gangguan",
+    "start": 124.689,
+    "end": 125.309,
+    "score": 0.901
+   },
+   {
+    "text": "psikosis.",
+    "start": 125.91,
+    "end": 126.41,
+    "score": 0.799
+   }
+  ]
+ },
+ "D4": {
+  "hyp": "Gangguan psikosis|saikosis ni adalah bila mana seseorang itu terputus hubungan dia dengan realiti. Dia tak dapat nak bezakan apa yang nyata ataupun tidak. * Contohnya seseorang itu jadi berhalusinasi, delusi.|dilusi Antara penyakit di bawah psikosis|saikosis ini adalah skizofrenia. kalau pernah dengar lah",
+  "score": 0.929,
+  "words": [
+   {
+    "text": "Gangguan",
+    "start": 126.67,
+    "end": 126.89,
+    "score": 0.84
+   },
+   {
+    "text": "psikosis",
+    "start": 126.93,
+    "end": 127.291,
+    "score": 0.966
+   },
+   {
+    "text": "ni",
+    "start": 127.331,
+    "end": 127.391,
+    "score": 0.854
+   },
+   {
+    "text": "adalah",
+    "start": 127.471,
+    "end": 127.671,
+    "score": 0.957
+   },
+   {
+    "text": "bila",
+    "start": 127.711,
+    "end": 127.871,
+    "score": 0.997
+   },
+   {
+    "text": "mana",
+    "start": 127.931,
+    "end": 128.151,
+    "score": 0.999
+   },
+   {
+    "text": "seseorang",
+    "start": 128.251,
+    "end": 128.712,
+    "score": 0.985
+   },
+   {
+    "text": "itu",
+    "start": 128.752,
+    "end": 128.932,
+    "score": 0.996
+   },
+   {
+    "text": "terputus",
+    "start": 129.432,
+    "end": 129.952,
+    "score": 0.992
+   },
+   {
+    "text": "hubungan",
+    "start": 130.012,
+    "end": 130.393,
+    "score": 0.94
+   },
+   {
+    "text": "dia",
+    "start": 130.413,
+    "end": 130.473,
+    "score": 0.476
+   },
+   {
+    "text": "dengan",
+    "start": 130.513,
+    "end": 130.673,
+    "score": 0.852
+   },
+   {
+    "text": "realiti.",
+    "start": 130.713,
+    "end": 131.113,
+    "score": 0.996
+   },
+   {
+    "text": "Dia",
+    "start": 131.313,
+    "end": 131.393,
+    "score": 0.402
+   },
+   {
+    "text": "tak",
+    "start": 131.413,
+    "end": 131.513,
+    "score": 0.979
+   },
+   {
+    "text": "dapat",
+    "start": 131.553,
+    "end": 131.874,
+    "score": 0.996
+   },
+   {
+    "text": "nak",
+    "start": 131.914,
+    "end": 132.014,
+    "score": 0.962
+   },
+   {
+    "text": "bezakan",
+    "start": 132.054,
+    "end": 132.594,
+    "score": 0.994
+   },
+   {
+    "text": "apa",
+    "start": 132.694,
+    "end": 132.874,
+    "score": 0.997
+   },
+   {
+    "text": "yang",
+    "start": 132.914,
+    "end": 132.994,
+    "score": 0.809
+   },
+   {
+    "text": "nyata",
+    "start": 132.994,
+    "end": 133.315,
+    "score": 0.95
+   },
+   {
+    "text": "ataupun",
+    "start": 133.395,
+    "end": 133.695,
+    "score": 0.988
+   },
+   {
+    "text": "tidak.",
+    "start": 133.715,
+    "end": 133.975,
+    "score": 0.998
+   },
+   {
+    "text": "*",
+    "start": 133.975,
+    "end": 134.315,
+    "score": 1.0
+   },
+   {
+    "text": "Contohnya",
+    "start": 134.315,
+    "end": 134.775,
+    "score": 0.979
+   },
+   {
+    "text": "seseorang",
+    "start": 134.836,
+    "end": 135.196,
+    "score": 0.996
+   },
+   {
+    "text": "itu",
+    "start": 135.216,
+    "end": 135.316,
+    "score": 0.998
+   },
+   {
+    "text": "jadi",
+    "start": 135.356,
+    "end": 135.516,
+    "score": 0.997
+   },
+   {
+    "text": "berhalusinasi,",
+    "start": 135.556,
+    "end": 136.336,
+    "score": 0.991
+   },
+   {
+    "text": "delusi.",
+    "start": 136.677,
+    "end": 137.097,
+    "score": 0.63
+   },
+   {
+    "text": "Antara",
+    "start": 137.397,
+    "end": 137.637,
+    "score": 0.934
+   },
+   {
+    "text": "penyakit",
+    "start": 137.677,
+    "end": 138.098,
+    "score": 0.988
+   },
+   {
+    "text": "di",
+    "start": 138.118,
+    "end": 138.178,
+    "score": 0.997
+   },
+   {
+    "text": "bawah",
+    "start": 138.218,
+    "end": 138.438,
+    "score": 0.996
+   },
+   {
+    "text": "psikosis",
+    "start": 138.718,
+    "end": 139.198,
+    "score": 0.953
+   },
+   {
+    "text": "ini",
+    "start": 139.198,
+    "end": 139.298,
+    "score": 0.589
+   },
+   {
+    "text": "adalah",
+    "start": 139.378,
+    "end": 139.639,
+    "score": 0.995
+   },
+   {
+    "text": "skizofrenia.",
+    "start": 139.699,
+    "end": 140.319,
+    "score": 0.85
+   },
+   {
+    "text": "kalau",
+    "start": 140.719,
+    "end": 140.899,
+    "score": 0.957
+   },
+   {
+    "text": "pernah",
+    "start": 140.899,
+    "end": 141.06,
+    "score": 0.811
+   },
+   {
+    "text": "dengar",
+    "start": 141.08,
+    "end": 141.28,
+    "score": 0.993
+   },
+   {
+    "text": "lah",
+    "start": 141.32,
+    "end": 141.42,
+    "score": 0.845
+   }
+  ]
+ },
+ "D5": {
+  "hyp": "And|en then|den yang kedua Dimensi yang kedua adalah gangguan yang mengganggu mood.|mud Gangguan mood|mud ini maksudnya Contohnya adalah seperti depression,|dipresyen depression|dipresyen ini kemurungan lah. Apa orang panggil bipolar|baipolar Bipolar|baipolar mood|mud disorder,|disode dia ada dua jenis lah type|taip 1|wan dengan type|taip 2.|tu dan lain-lain lagi lah Yang ini yang common.|komen",
+  "score": 0.826,
+  "words": [
+   {
+    "text": "And",
+    "start": 142.221,
+    "end": 142.281,
+    "score": 0.9
+   },
+   {
+    "text": "then",
+    "start": 142.301,
+    "end": 142.381,
+    "score": 0.578
+   },
+   {
+    "text": "yang",
+    "start": 142.421,
+    "end": 142.521,
+    "score": 0.968
+   },
+   {
+    "text": "kedua",
+    "start": 142.541,
+    "end": 142.761,
+    "score": 0.903
+   },
+   {
+    "text": "Dimensi",
+    "start": 143.262,
+    "end": 143.602,
+    "score": 0.859
+   },
+   {
+    "text": "yang",
+    "start": 143.622,
+    "end": 143.722,
+    "score": 0.916
+   },
+   {
+    "text": "kedua",
+    "start": 143.722,
+    "end": 143.923,
+    "score": 0.953
+   },
+   {
+    "text": "adalah",
+    "start": 143.983,
+    "end": 144.243,
+    "score": 0.99
+   },
+   {
+    "text": "gangguan",
+    "start": 144.383,
+    "end": 144.764,
+    "score": 0.933
+   },
+   {
+    "text": "yang",
+    "start": 145.104,
+    "end": 145.284,
+    "score": 0.891
+   },
+   {
+    "text": "mengganggu",
+    "start": 145.364,
+    "end": 145.725,
+    "score": 0.763
+   },
+   {
+    "text": "mood.",
+    "start": 145.865,
+    "end": 146.045,
+    "score": 0.665
+   },
+   {
+    "text": "Gangguan",
+    "start": 146.586,
+    "end": 146.846,
+    "score": 0.97
+   },
+   {
+    "text": "mood",
+    "start": 146.906,
+    "end": 147.066,
+    "score": 0.666
+   },
+   {
+    "text": "ini",
+    "start": 147.086,
+    "end": 147.166,
+    "score": 0.645
+   },
+   {
+    "text": "maksudnya",
+    "start": 147.227,
+    "end": 147.607,
+    "score": 0.916
+   },
+   {
+    "text": "Contohnya",
+    "start": 148.168,
+    "end": 148.588,
+    "score": 0.976
+   },
+   {
+    "text": "adalah",
+    "start": 148.648,
+    "end": 148.868,
+    "score": 0.995
+   },
+   {
+    "text": "seperti",
+    "start": 148.888,
+    "end": 149.169,
+    "score": 0.989
+   },
+   {
+    "text": "depression,",
+    "start": 149.229,
+    "end": 149.91,
+    "score": 0.725
+   },
+   {
+    "text": "depression",
+    "start": 150.43,
+    "end": 150.771,
+    "score": 0.733
+   },
+   {
+    "text": "ini",
+    "start": 150.771,
+    "end": 150.831,
+    "score": 0.645
+   },
+   {
+    "text": "kemurungan",
+    "start": 150.891,
+    "end": 151.331,
+    "score": 0.983
+   },
+   {
+    "text": "lah.",
+    "start": 151.351,
+    "end": 151.451,
+    "score": 0.985
+   },
+   {
+    "text": "Apa",
+    "start": 152.192,
+    "end": 152.332,
+    "score": 0.977
+   },
+   {
+    "text": "orang",
+    "start": 152.413,
+    "end": 152.513,
+    "score": 0.084
+   },
+   {
+    "text": "panggil",
+    "start": 152.513,
+    "end": 152.733,
+    "score": 0.705
+   },
+   {
+    "text": "bipolar",
+    "start": 152.733,
+    "end": 153.334,
+    "score": 0.841
+   },
+   {
+    "text": "Bipolar",
+    "start": 153.334,
+    "end": 153.674,
+    "score": 0.854
+   },
+   {
+    "text": "mood",
+    "start": 153.714,
+    "end": 153.834,
+    "score": 0.656
+   },
+   {
+    "text": "disorder,",
+    "start": 153.854,
+    "end": 154.175,
+    "score": 0.703
+   },
+   {
+    "text": "dia",
+    "start": 154.775,
+    "end": 154.895,
+    "score": 0.936
+   },
+   {
+    "text": "ada",
+    "start": 154.915,
+    "end": 154.976,
+    "score": 0.109
+   },
+   {
+    "text": "dua",
+    "start": 155.276,
+    "end": 155.416,
+    "score": 0.967
+   },
+   {
+    "text": "jenis",
+    "start": 155.456,
+    "end": 155.676,
+    "score": 0.867
+   },
+   {
+    "text": "lah",
+    "start": 155.716,
+    "end": 155.817,
+    "score": 0.958
+   },
+   {
+    "text": "type",
+    "start": 155.857,
+    "end": 155.997,
+    "score": 0.778
+   },
+   {
+    "text": "1",
+    "start": 156.057,
+    "end": 156.157,
+    "score": 0.909
+   },
+   {
+    "text": "dengan",
+    "start": 156.157,
+    "end": 156.337,
+    "score": 0.909
+   },
+   {
+    "text": "type",
+    "start": 156.357,
+    "end": 156.497,
+    "score": 0.881
+   },
+   {
+    "text": "2.",
+    "start": 156.577,
+    "end": 156.658,
+    "score": 0.996
+   },
+   {
+    "text": "dan",
+    "start": 157.318,
+    "end": 157.438,
+    "score": 0.987
+   },
+   {
+    "text": "lain-lain",
+    "start": 157.498,
+    "end": 157.739,
+    "score": 0.69
+   },
+   {
+    "text": "lagi",
+    "start": 157.759,
+    "end": 157.899,
+    "score": 0.959
+   },
+   {
+    "text": "lah",
+    "start": 157.959,
+    "end": 158.059,
+    "score": 0.953
+   },
+   {
+    "text": "Yang",
+    "start": 158.119,
+    "end": 158.219,
+    "score": 0.625
+   },
+   {
+    "text": "ini",
+    "start": 158.239,
+    "end": 158.299,
+    "score": 0.051
+   },
+   {
+    "text": "yang",
+    "start": 158.299,
+    "end": 158.4,
+    "score": 0.863
+   },
+   {
+    "text": "common.",
+    "start": 158.42,
+    "end": 158.68,
+    "score": 0.922
+   }
+  ]
+ },
+ "D6a": {
+  "hyp": "And|en then|den Kecelaruan yang ketiga adalah kita panggil sebagai *",
+  "score": 0.37,
+  "words": [
+   {
+    "text": "And",
+    "start": 159.083,
+    "end": 159.164,
+    "score": 0.429
+   },
+   {
+    "text": "then",
+    "start": 159.164,
+    "end": 159.305,
+    "score": 0.325
+   },
+   {
+    "text": "Kecelaruan",
+    "start": 159.868,
+    "end": 160.251,
+    "score": 0.53
+   },
+   {
+    "text": "yang",
+    "start": 160.251,
+    "end": 160.331,
+    "score": 0.167
+   },
+   {
+    "text": "ketiga",
+    "start": 160.331,
+    "end": 160.573,
+    "score": 0.444
+   },
+   {
+    "text": "adalah",
+    "start": 160.633,
+    "end": 160.855,
+    "score": 0.323
+   },
+   {
+    "text": "kita",
+    "start": 160.875,
+    "end": 160.976,
+    "score": 0.34
+   },
+   {
+    "text": "panggil",
+    "start": 160.996,
+    "end": 161.177,
+    "score": 0.254
+   },
+   {
+    "text": "sebagai",
+    "start": 161.177,
+    "end": 161.378,
+    "score": 0.28
+   },
+   {
+    "text": "*",
+    "start": 161.378,
+    "end": 161.62,
+    "score": 1.0
+   }
+  ]
+ },
+ "D6b": {
+  "hyp": "anxiety|enzaiti ni, seperti contoh macam generalized|jeneralais anxiety|enzaiti disorder,|disode panic|penik disorder,|disode agoraphobia.|agorafobia dan lain-lain lagi lah",
+  "score": 0.681,
+  "words": [
+   {
+    "text": "anxiety",
+    "start": 162.84,
+    "end": 163.281,
+    "score": 0.602
+   },
+   {
+    "text": "ni,",
+    "start": 163.401,
+    "end": 163.481,
+    "score": 0.577
+   },
+   {
+    "text": "seperti",
+    "start": 164.283,
+    "end": 164.463,
+    "score": 0.549
+   },
+   {
+    "text": "contoh",
+    "start": 164.483,
+    "end": 164.723,
+    "score": 0.678
+   },
+   {
+    "text": "macam",
+    "start": 164.743,
+    "end": 164.944,
+    "score": 0.737
+   },
+   {
+    "text": "generalized",
+    "start": 164.964,
+    "end": 165.345,
+    "score": 0.442
+   },
+   {
+    "text": "anxiety",
+    "start": 165.385,
+    "end": 165.685,
+    "score": 0.911
+   },
+   {
+    "text": "disorder,",
+    "start": 165.745,
+    "end": 166.086,
+    "score": 0.901
+   },
+   {
+    "text": "panic",
+    "start": 166.266,
+    "end": 166.547,
+    "score": 0.74
+   },
+   {
+    "text": "disorder,",
+    "start": 166.587,
+    "end": 166.947,
+    "score": 0.877
+   },
+   {
+    "text": "agoraphobia.",
+    "start": 167.148,
+    "end": 167.769,
+    "score": 0.888
+   },
+   {
+    "text": "dan",
+    "start": 167.869,
+    "end": 168.009,
+    "score": 0.928
+   },
+   {
+    "text": "lain-lain",
+    "start": 168.009,
+    "end": 168.209,
+    "score": 0.176
+   },
+   {
+    "text": "lagi",
+    "start": 168.209,
+    "end": 168.37,
+    "score": 0.866
+   },
+   {
+    "text": "lah",
+    "start": 168.39,
+    "end": 168.49,
+    "score": 0.655
+   }
+  ]
+ },
+ "D7": {
+  "hyp": "Ada lagi banyak lagi dimensi lain seperti * kecelaruan personaliti, kecelaruan identiti, kecelaruan neurodevelopmental|nurodevelopmental macam autism,|otisem ADHD,|edihesdi kecelaruan pemakanan, kecelaruan neurodegeneration|nurodijenereisyen macam demensia. semua itu Dan banyak lagi sebenarnya.",
+  "score": 0.807,
+  "words": [
+   {
+    "text": "Ada",
+    "start": 168.71,
+    "end": 168.831,
+    "score": 0.909
+   },
+   {
+    "text": "lagi",
+    "start": 168.851,
+    "end": 168.991,
+    "score": 0.933
+   },
+   {
+    "text": "banyak",
+    "start": 169.051,
+    "end": 169.351,
+    "score": 0.956
+   },
+   {
+    "text": "lagi",
+    "start": 169.391,
+    "end": 169.532,
+    "score": 0.877
+   },
+   {
+    "text": "dimensi",
+    "start": 169.812,
+    "end": 170.152,
+    "score": 0.98
+   },
+   {
+    "text": "lain",
+    "start": 170.213,
+    "end": 170.373,
+    "score": 0.896
+   },
+   {
+    "text": "seperti",
+    "start": 170.413,
+    "end": 170.793,
+    "score": 0.501
+   },
+   {
+    "text": "*",
+    "start": 170.793,
+    "end": 171.474,
+    "score": 1.0
+   },
+   {
+    "text": "kecelaruan",
+    "start": 171.474,
+    "end": 171.895,
+    "score": 0.957
+   },
+   {
+    "text": "personaliti,",
+    "start": 171.935,
+    "end": 172.516,
+    "score": 0.979
+   },
+   {
+    "text": "kecelaruan",
+    "start": 172.776,
+    "end": 173.217,
+    "score": 0.917
+   },
+   {
+    "text": "identiti,",
+    "start": 173.317,
+    "end": 173.838,
+    "score": 0.988
+   },
+   {
+    "text": "kecelaruan",
+    "start": 174.238,
+    "end": 174.739,
+    "score": 0.893
+   },
+   {
+    "text": "neurodevelopmental",
+    "start": 174.759,
+    "end": 175.64,
+    "score": 0.596
+   },
+   {
+    "text": "macam",
+    "start": 175.68,
+    "end": 175.88,
+    "score": 0.789
+   },
+   {
+    "text": "autism,",
+    "start": 175.92,
+    "end": 176.241,
+    "score": 0.543
+   },
+   {
+    "text": "ADHD,",
+    "start": 176.281,
+    "end": 176.601,
+    "score": 0.425
+   },
+   {
+    "text": "kecelaruan",
+    "start": 176.661,
+    "end": 177.022,
+    "score": 0.804
+   },
+   {
+    "text": "pemakanan,",
+    "start": 177.042,
+    "end": 177.663,
+    "score": 0.924
+   },
+   {
+    "text": "kecelaruan",
+    "start": 177.963,
+    "end": 178.544,
+    "score": 0.933
+   },
+   {
+    "text": "neurodegeneration",
+    "start": 178.704,
+    "end": 179.786,
+    "score": 0.601
+   },
+   {
+    "text": "macam",
+    "start": 179.826,
+    "end": 180.046,
+    "score": 0.782
+   },
+   {
+    "text": "demensia.",
+    "start": 180.066,
+    "end": 180.547,
+    "score": 0.87
+   },
+   {
+    "text": "semua",
+    "start": 180.767,
+    "end": 180.947,
+    "score": 0.718
+   },
+   {
+    "text": "itu",
+    "start": 180.947,
+    "end": 181.067,
+    "score": 0.579
+   },
+   {
+    "text": "Dan",
+    "start": 181.548,
+    "end": 181.708,
+    "score": 0.993
+   },
+   {
+    "text": "banyak",
+    "start": 181.848,
+    "end": 182.329,
+    "score": 0.97
+   },
+   {
+    "text": "lagi",
+    "start": 182.349,
+    "end": 182.509,
+    "score": 0.997
+   },
+   {
+    "text": "sebenarnya.",
+    "start": 182.549,
+    "end": 182.87,
+    "score": 0.772
+   }
+  ]
+ },
+ "D8": {
+  "hyp": "Oh Besar skop penyakit-penyakit mental ni, dan ada penyakit mental yang memerlukan pemantauan jangka panjang, ada penyakit mental yang tak perlukan ubat pun sebenarnya.",
+  "score": 0.789,
+  "words": [
+   {
+    "text": "Oh",
+    "start": 183.15,
+    "end": 183.611,
+    "score": 0.0
+   },
+   {
+    "text": "Besar",
+    "start": 183.792,
+    "end": 184.193,
+    "score": 0.399
+   },
+   {
+    "text": "skop",
+    "start": 184.253,
+    "end": 184.513,
+    "score": 0.255
+   },
+   {
+    "text": "penyakit-penyakit",
+    "start": 184.674,
+    "end": 185.155,
+    "score": 0.603
+   },
+   {
+    "text": "mental",
+    "start": 185.195,
+    "end": 185.456,
+    "score": 0.577
+   },
+   {
+    "text": "ni,",
+    "start": 185.476,
+    "end": 185.536,
+    "score": 0.76
+   },
+   {
+    "text": "dan",
+    "start": 185.576,
+    "end": 185.696,
+    "score": 0.982
+   },
+   {
+    "text": "ada",
+    "start": 185.776,
+    "end": 185.917,
+    "score": 0.983
+   },
+   {
+    "text": "penyakit",
+    "start": 185.937,
+    "end": 186.197,
+    "score": 0.894
+   },
+   {
+    "text": "mental",
+    "start": 186.218,
+    "end": 186.538,
+    "score": 0.678
+   },
+   {
+    "text": "yang",
+    "start": 186.578,
+    "end": 186.679,
+    "score": 0.993
+   },
+   {
+    "text": "memerlukan",
+    "start": 186.699,
+    "end": 187.24,
+    "score": 0.957
+   },
+   {
+    "text": "pemantauan",
+    "start": 187.721,
+    "end": 188.202,
+    "score": 0.864
+   },
+   {
+    "text": "jangka",
+    "start": 188.222,
+    "end": 188.423,
+    "score": 0.778
+   },
+   {
+    "text": "panjang,",
+    "start": 188.463,
+    "end": 188.844,
+    "score": 0.99
+   },
+   {
+    "text": "ada",
+    "start": 189.245,
+    "end": 189.385,
+    "score": 0.994
+   },
+   {
+    "text": "penyakit",
+    "start": 189.425,
+    "end": 189.686,
+    "score": 0.879
+   },
+   {
+    "text": "mental",
+    "start": 189.706,
+    "end": 189.987,
+    "score": 0.678
+   },
+   {
+    "text": "yang",
+    "start": 190.047,
+    "end": 190.207,
+    "score": 0.987
+   },
+   {
+    "text": "tak",
+    "start": 190.267,
+    "end": 190.367,
+    "score": 0.982
+   },
+   {
+    "text": "perlukan",
+    "start": 190.408,
+    "end": 190.668,
+    "score": 0.807
+   },
+   {
+    "text": "ubat",
+    "start": 190.728,
+    "end": 190.929,
+    "score": 0.956
+   },
+   {
+    "text": "pun",
+    "start": 190.969,
+    "end": 191.089,
+    "score": 0.942
+   },
+   {
+    "text": "sebenarnya.",
+    "start": 191.109,
+    "end": 191.43,
+    "score": 0.857
+   }
+  ]
+ }
+}

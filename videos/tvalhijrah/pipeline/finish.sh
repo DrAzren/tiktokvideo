@@ -6,7 +6,7 @@
 set -euo pipefail
 S=$(cd "$1" && pwd); NAME=$2; BED=${3:--17.5}; KEY=${4:-D}; SEED=${5:-5}
 ROOT=$(cd "$(dirname "$0")/../../.." && pwd); PY=$ROOT/.venv/bin/python; T=$ROOT/tools
-OUT=$ROOT/videos/tvalhijrah/exports; mkdir -p "$OUT"
+OUT=$(cd "$S/../.." && pwd)/exports; mkdir -p "$OUT"
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$S/render.mp4")
 
 [ -f "$S/voice.wav" ] || $PY "$T/enhance_speech.py" "$S/cut.mp4" -o "$S/voice.wav"

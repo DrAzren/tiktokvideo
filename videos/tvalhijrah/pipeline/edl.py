@@ -24,16 +24,19 @@ from pathlib import Path
 
 import numpy as np
 
+import conf
 from align import ROOT, load_spec
 
-FPS = Fraction(30)
-SRC = "tvah"
-SRC_PATH = str((ROOT / "raw" / "interview.mp4").resolve())
+CFG = conf.load(ROOT)
+FPS = Fraction(CFG["fps"])
+SRC = CFG["src_id"]
+SRC_PATH = str((ROOT / CFG["source"]).resolve())
 
-# This file's audio track carries a 1470-sample (one frame) edit-list skip: decoded from the start
+# The TV AlHijrah file's audio track carries a 1470-sample (one frame) edit-list skip: decoded from the start
 # (edit/audio.wav, which all word times use) it sits 1/30 s earlier than what an ffmpeg seek returns.
 # EDL edges are therefore written one frame later, so the rendered cut lands on the analysed audio.
-SEEK_BIAS = 1 / 30
+# Per project: pipeline.json "seek_bias_frames" (see conf.py).
+SEEK_BIAS = CFG["seek_bias"]
 QUIET_RUN = 3                      # 30 ms
 TAIL_OUT, LEAD_IN = 0.07, 0.05     # air kept after offset / before onset
 TAIL_COMMA, TAIL_STOP = 0.05, 0.13 # extra air after "," and after ". ? !"
@@ -44,10 +47,23 @@ MICRO = 0.6
 MIN_SAVE = 0.24                    # a pause-shrink must save at least this much to be worth a cut
 
 
+def envelope() -> np.ndarray:
+    """Energy envelope of the whole source at 10 ms steps, in dB (built once per project)."""
+    p = ROOT / "edit" / "env_db.npy"
+    if not p.exists():
+        import soundfile as sf
+        x, sr = sf.read(ROOT / "edit" / "audio.wav", dtype="float32")
+        hop = sr // 100
+        n = len(x) // hop
+        e = np.sqrt((x[:n * hop].reshape(n, hop) ** 2).mean(1) + 1e-12)
+        np.save(p, (20 * np.log10(e)).astype("float32"))
+    return np.load(p)
+
+
 def main() -> None:
     short = Path(sys.argv[1]).resolve()
     spec = load_spec(short)
-    db = np.load(ROOT / "edit" / "env_db.npy")
+    db = envelope()
     dur = len(db) / 100
     quiet_db = getattr(spec, "QUIET_DB", -40.0)
     max_pause, min_save = getattr(spec, "MAX_PAUSE", MAX_PAUSE), getattr(spec, "MIN_SAVE", MIN_SAVE)
