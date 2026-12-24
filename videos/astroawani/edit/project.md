@@ -132,6 +132,13 @@ wanted: #spreadpositivity plus four others; the earlier TV AlHijrah descriptions
   line "Petikan temu bual AWANI Pagi, Astro AWANI.", #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
   #recovery).
 
+### Short 02 scheduling (Metricool) — waiting for the MP4 on Drive (24 Dec 2026, ~20:00 MYT)
+
+User: "jadualkan dalam brand Dr Azren IG sahaja dulu. post secepat mungkin". Thumbnail uploaded to the user's Drive
+from here (id `15kU8hr-K3Fjwa52373QkYi1ubSLKFSGc`, anyone with the link). The MP4 (81.7 MB) is over the Drive
+connector's ~7 MB upload limit, so the user has to upload `ASTROAWANI_SHORT_02.mp4` to Drive; then one Instagram Reel
+post in brand 7812551 with the short description + five hashtags and the thumbnail as cover, a few minutes ahead.
+
 ## Outstanding
 
 - User QC of Short 01 (second version) and Short 02. Short 01 has no thumbnail/description yet; scheduling not requested.
