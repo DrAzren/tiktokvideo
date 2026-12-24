@@ -1,0 +1,482 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 212.63,
+   "end": 213.85,
+   "run": 0,
+   "text": "apakah sebenarnya perbezaan",
+   "wav_start": 212.59,
+   "wav_end": 213.81,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 214.07,
+   "end": 215.27,
+   "run": 0,
+   "text": "antara pesakit yang",
+   "wav_start": 214.03,
+   "wav_end": 215.23,
+   "out": 1.2
+  },
+  {
+   "source": "awani",
+   "start": 215.41,
+   "end": 218.46,
+   "run": 0,
+   "text": "benar-benar pulih, pesakit yang pulih buat sementara",
+   "wav_start": 215.37,
+   "wav_end": 218.42,
+   "out": 2.4
+  },
+  {
+   "source": "awani",
+   "start": 218.72,
+   "end": 220.51,
+   "run": 0,
+   "text": "dan juga pesakit yang berjaya",
+   "wav_start": 218.68,
+   "wav_end": 220.47,
+   "out": 5.48
+  },
+  {
+   "source": "awani",
+   "start": 220.62,
+   "end": 221.065,
+   "run": 1,
+   "text": "pulih",
+   "wav_start": 220.58,
+   "wav_end": 221.025,
+   "out": 7.28
+  },
+  {
+   "source": "awani",
+   "start": 223.02,
+   "end": 224.005,
+   "run": 2,
+   "text": "dalam tempoh yang",
+   "wav_start": 222.98,
+   "wav_end": 223.965,
+   "out": 7.72
+  },
+  {
+   "source": "awani",
+   "start": 224.3,
+   "end": 225.69,
+   "run": 2,
+   "text": "panjang ataupun selamanya?",
+   "wav_start": 224.26,
+   "wav_end": 225.65,
+   "out": 8.68
+  },
+  {
+   "source": "awani",
+   "start": 229.81,
+   "end": 232.165,
+   "run": 3,
+   "text": "Kalau kita tengok, pulih dari penyakit mental ini",
+   "wav_start": 229.77,
+   "wav_end": 232.125,
+   "out": 10.04
+  },
+  {
+   "source": "awani",
+   "start": 232.378,
+   "end": 232.905,
+   "run": 4,
+   "text": "subjektif.",
+   "wav_start": 232.338,
+   "wav_end": 232.865,
+   "out": 12.4
+  },
+  {
+   "source": "awani",
+   "start": 233.575,
+   "end": 233.93,
+   "run": 5,
+   "text": "Kalau",
+   "wav_start": 233.535,
+   "wav_end": 233.89,
+   "out": 12.96
+  },
+  {
+   "source": "awani",
+   "start": 234.392,
+   "end": 237.825,
+   "run": 6,
+   "text": "saya sebagai doktor psikiatri, saya akan tengok dari segi pelbagai skop.",
+   "wav_start": 234.352,
+   "wav_end": 237.785,
+   "out": 13.32
+  },
+  {
+   "source": "awani",
+   "start": 239.099,
+   "end": 241.32,
+   "run": 7,
+   "text": "Dalam istilah psikiatri ini, kita ada",
+   "wav_start": 239.059,
+   "wav_end": 241.28,
+   "out": 16.76
+  },
+  {
+   "source": "awani",
+   "start": 241.86,
+   "end": 244.885,
+   "run": 8,
+   "text": "istilah yang memberi maksud yang sama, tapi",
+   "wav_start": 241.82,
+   "wav_end": 244.845,
+   "out": 19.0
+  },
+  {
+   "source": "awani",
+   "start": 245.31,
+   "end": 246.46,
+   "run": 9,
+   "text": "ianya berbeza-beza.",
+   "wav_start": 245.27,
+   "wav_end": 246.42,
+   "out": 22.04
+  },
+  {
+   "source": "awani",
+   "start": 246.88,
+   "end": 248.07,
+   "run": 10,
+   "text": "Yang pertama adalah",
+   "wav_start": 246.84,
+   "wav_end": 248.03,
+   "out": 23.2
+  },
+  {
+   "source": "awani",
+   "start": 248.291,
+   "end": 249.39,
+   "run": 10,
+   "text": "symptom control.",
+   "wav_start": 248.251,
+   "wav_end": 249.35,
+   "out": 24.4
+  },
+  {
+   "source": "awani",
+   "start": 249.51,
+   "end": 252.23,
+   "run": 10,
+   "text": "Symptom control tu maksudnya kawalan simptom dia, di mana",
+   "wav_start": 249.47,
+   "wav_end": 252.19,
+   "out": 25.52
+  },
+  {
+   "source": "awani",
+   "start": 252.54,
+   "end": 256.37,
+   "run": 10,
+   "text": "apabila doktor jumpa dengan pesakit, doktor tengok dia punya gejala tu dah berkurang sikit.",
+   "wav_start": 252.5,
+   "wav_end": 256.33,
+   "out": 28.24
+  },
+  {
+   "source": "awani",
+   "start": 256.835,
+   "end": 259.06,
+   "run": 10,
+   "text": "Contohnya kalau sebelum ni dia murung",
+   "wav_start": 256.795,
+   "wav_end": 259.02,
+   "out": 32.04
+  },
+  {
+   "source": "awani",
+   "start": 259.23,
+   "end": 260.98,
+   "run": 10,
+   "text": "sampai tahap tidur dia terganggu,",
+   "wav_start": 259.19,
+   "wav_end": 260.94,
+   "out": 34.24
+  },
+  {
+   "source": "awani",
+   "start": 261.27,
+   "end": 264.71,
+   "run": 11,
+   "text": "selera makan dia terganggu, tapi sekarang dia dah start boleh tidur,",
+   "wav_start": 261.23,
+   "wav_end": 264.67,
+   "out": 35.96
+  },
+  {
+   "source": "awani",
+   "start": 265.85,
+   "end": 268.1,
+   "run": 12,
+   "text": "makan dia pun dah kembali terjaga.",
+   "wav_start": 265.81,
+   "wav_end": 268.06,
+   "out": 39.4
+  },
+  {
+   "source": "awani",
+   "start": 269.63,
+   "end": 271.045,
+   "run": 13,
+   "text": "Yang kedua adalah remission.",
+   "wav_start": 269.59,
+   "wav_end": 271.005,
+   "out": 41.68
+  },
+  {
+   "source": "awani",
+   "start": 271.335,
+   "end": 271.96,
+   "run": 14,
+   "text": "Remission ni",
+   "wav_start": 271.295,
+   "wav_end": 271.92,
+   "out": 43.08
+  },
+  {
+   "source": "awani",
+   "start": 272.11,
+   "end": 272.885,
+   "run": 14,
+   "text": "adalah bila mana",
+   "wav_start": 272.07,
+   "wav_end": 272.845,
+   "out": 43.72
+  },
+  {
+   "source": "awani",
+   "start": 272.985,
+   "end": 273.84,
+   "run": 14,
+   "text": "simptom dia",
+   "wav_start": 272.945,
+   "wav_end": 273.8,
+   "out": 44.48
+  },
+  {
+   "source": "awani",
+   "start": 274.03,
+   "end": 275.99,
+   "run": 14,
+   "text": "dah berkurang dengan sangat ketara,",
+   "wav_start": 273.99,
+   "wav_end": 275.95,
+   "out": 45.32
+  },
+  {
+   "source": "awani",
+   "start": 277.566,
+   "end": 278.26,
+   "run": 15,
+   "text": "sampai",
+   "wav_start": 277.526,
+   "wav_end": 278.22,
+   "out": 47.28
+  },
+  {
+   "source": "awani",
+   "start": 278.56,
+   "end": 283.17,
+   "run": 15,
+   "text": "dia punya simptom tu tak lagi memenuhi kriteria of depression, contoh kalau kemurungan lah.",
+   "wav_start": 278.52,
+   "wav_end": 283.13,
+   "out": 47.96
+  },
+  {
+   "source": "awani",
+   "start": 283.47,
+   "end": 283.93,
+   "run": 16,
+   "text": "Contohnya",
+   "wav_start": 283.43,
+   "wav_end": 283.89,
+   "out": 52.56
+  },
+  {
+   "source": "awani",
+   "start": 285.145,
+   "end": 287.41,
+   "run": 17,
+   "text": "dia dah ada minat untuk buat benda-benda yang dia suka,",
+   "wav_start": 285.105,
+   "wav_end": 287.37,
+   "out": 53.0
+  },
+  {
+   "source": "awani",
+   "start": 287.79,
+   "end": 288.635,
+   "run": 18,
+   "text": "emosi dia",
+   "wav_start": 287.75,
+   "wav_end": 288.595,
+   "out": 55.24
+  },
+  {
+   "source": "awani",
+   "start": 288.994,
+   "end": 289.97,
+   "run": 19,
+   "text": "kalau sedih pun",
+   "wav_start": 288.954,
+   "wav_end": 289.93,
+   "out": 56.08
+  },
+  {
+   "source": "awani",
+   "start": 290.23,
+   "end": 292.53,
+   "run": 20,
+   "text": "dua tiga hari je sedih, lepas tu dah okey balik.",
+   "wav_start": 290.19,
+   "wav_end": 292.49,
+   "out": 57.04
+  },
+  {
+   "source": "awani",
+   "start": 293.677,
+   "end": 295.0,
+   "run": 21,
+   "text": "Fokus dia dah kembali",
+   "wav_start": 293.637,
+   "wav_end": 294.96,
+   "out": 59.32
+  },
+  {
+   "source": "awani",
+   "start": 295.665,
+   "end": 296.115,
+   "run": 21,
+   "text": "okey.",
+   "wav_start": 295.625,
+   "wav_end": 296.075,
+   "out": 60.64
+  },
+  {
+   "source": "awani",
+   "start": 297.57,
+   "end": 298.34,
+   "run": 22,
+   "text": "Dan yang ketiga,",
+   "wav_start": 297.53,
+   "wav_end": 298.3,
+   "out": 61.08
+  },
+  {
+   "source": "awani",
+   "start": 298.86,
+   "end": 300.88,
+   "run": 23,
+   "text": "paling penting, kita panggil sebagai recovery.",
+   "wav_start": 298.82,
+   "wav_end": 300.84,
+   "out": 61.84
+  },
+  {
+   "source": "awani",
+   "start": 301.291,
+   "end": 304.77,
+   "run": 24,
+   "text": "Recovery ni bukan setakat simptom dia menurun secara signifikan,",
+   "wav_start": 301.251,
+   "wav_end": 304.73,
+   "out": 63.84
+  },
+  {
+   "source": "awani",
+   "start": 305.01,
+   "end": 305.49,
+   "run": 24,
+   "text": "tapi",
+   "wav_start": 304.97,
+   "wav_end": 305.45,
+   "out": 67.32
+  },
+  {
+   "source": "awani",
+   "start": 305.86,
+   "end": 311.4,
+   "run": 24,
+   "text": "dia punya fungsi harian dia. Maksudnya dari segi fokus dia bekerja dah kembali okey, kembali bagus.",
+   "wav_start": 305.82,
+   "wav_end": 311.36,
+   "out": 67.8
+  },
+  {
+   "source": "awani",
+   "start": 311.53,
+   "end": 315.255,
+   "run": 25,
+   "text": "Hubungan dia dengan orang lain dah kembali jadi better daripada sebelum ni.",
+   "wav_start": 311.49,
+   "wav_end": 315.215,
+   "out": 73.36
+  },
+  {
+   "source": "awani",
+   "start": 316.29,
+   "end": 320.34,
+   "run": 26,
+   "text": "Keupayaan dia untuk menyelesaikan masalah, motivasi dia untuk pergi kerja tu dah",
+   "wav_start": 316.25,
+   "wav_end": 320.3,
+   "out": 77.08
+  },
+  {
+   "source": "awani",
+   "start": 320.63,
+   "end": 321.145,
+   "run": 26,
+   "text": "semuanya",
+   "wav_start": 320.59,
+   "wav_end": 321.105,
+   "out": 81.12
+  },
+  {
+   "source": "awani",
+   "start": 321.984,
+   "end": 323.835,
+   "run": 27,
+   "text": "dah kembali asal macam sebelum ni.",
+   "wav_start": 321.944,
+   "wav_end": 323.795,
+   "out": 81.64
+  },
+  {
+   "source": "awani",
+   "start": 324.367,
+   "end": 325.475,
+   "run": 28,
+   "text": "Itu dah kita nak capai,",
+   "wav_start": 324.327,
+   "wav_end": 325.435,
+   "out": 83.48
+  },
+  {
+   "source": "awani",
+   "start": 325.75,
+   "end": 326.66,
+   "run": 29,
+   "text": "recovery tu.",
+   "wav_start": 325.71,
+   "wav_end": 326.62,
+   "out": 84.6
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 88.92
+}

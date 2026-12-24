@@ -32,7 +32,8 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 
 | # | Question (host) | Source | Final | Status |
 |---|---|---|---|---|
-| 01 | Apakah sebenarnya yang dimaksudkan dengan penyakit mental? (banyak jenis → persepsi gila/ganas/tidak waras → kelompok: psikosis, gangguan mood, anxiety → dimensi lain → ada yang perlu pemantauan jangka panjang, ada yang tak perlukan ubat) | 01:30–03:12 | 1:21 | **built, with user for QC** |
+| 01 | Apakah sebenarnya yang dimaksudkan dengan penyakit mental? (banyak jenis → persepsi gila/ganas/tidak waras → kelompok: psikosis, gangguan mood, anxiety → dimensi lain → ada yang perlu pemantauan jangka panjang, ada yang tak perlukan ubat) | 01:30–03:12 | 1:15 | **v2 (recut + retouch) with user for QC** |
+| 02 | Apakah perbezaan antara pesakit yang benar-benar pulih, pulih buat sementara dan pulih dalam tempoh yang panjang? (pulih itu subjektif → istilah yang maksudnya sama tapi berbeza-beza → 01 symptom control → 02 remission → 03 recovery: fungsi harian kembali asal) | 03:32–05:26 | 1:29 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -84,7 +85,41 @@ the sentence at 0:07–0:08, louder sound effects.
   under voice, SFX track peak −11.7 dBFS (was −19.7). Audio offset vs cut 0.0 ms at five points; every layout
   switch lands on its cut frame (frame pairs checked at eight switches).
 
+### Short 02 — session 3 (24 Dec 2026)
+
+User: "sediakan shorts untuk soalan seterusnya". Built with every standing preference from Short 01 (no question
+number, word-by-word filler pass, SFX +8 dB, face retouch).
+
+- Source: host question 03:13–03:46 (only its core, 03:32–03:46, is used), answer 03:48–05:26. Camera changes
+  (pts): 219.24 host single · 228.12 tighter two-shot · 231.60 Dr Azren single · 327.68 two-shot (after the
+  answer). Two-shot points for this stretch: host ≈ (1470, 440) in the wide one, Dr ≈ (444, 380) in the tighter
+  one; host single ≈ (920, 309), face 297 px.
+- Transcript: large-v3 on 188–344 s → MMS_FA per island → `spec.py`. Cut: 47 ranges, 85.5 s + 3.4 s hold.
+- Dropped: the host's lead-in and "untuk orang kata"; "Okay sebenarnya", "sebenarnya" ×4, "lah" after
+  *subjektif* and *terjaga*, "yang" false start, "okey and", "kita panggil", the repeated "sangat ketara",
+  "macam" ×2, "And then dia punya", "dan lain-lain lagi lah", "ketiga ni" (repeat), "Lepas tu", the false start
+  "dari nya dia" after *semuanya*, and the slurred recap "Itu ada symptom control" (alignment 0.15–0.26).
+  Kept: "contoh kalau kemurungan lah" (same *n*+lah join as in Short 01), "ni/tu", "start", "better".
+- **Uncertain word**: "Itu ___ kita nak capai" — medium heard "dah", large-v3 "je" then "dah", CTC "da(n)".
+  Captioned "Itu dah kita nak capai"; flagged to the user.
+- Checks: large-v3 (no prompt) reads the intended text end to end on the final cut; `check_sync` worst lag
+  0.1 ms. hear_cut drops "Yang" in the isolated range before "kedua" but large-v3 reads "Yang kedua adalah
+  remission" every time.
+- Picture: hook title → question card with one framed window (host out of the two-shot → his single → Dr Azren
+  out of the tighter two-shot as the answer starts) → full-bleed on the source's own cut to his single, with the
+  name lower-third and a "Pulih · Subjektif" stack → split panel 01 Symptom control (kawalan simptom; sebelum /
+  sekarang) → full-bleed stack 02 Remission (berkurang dengan sangat ketara; tak lagi memenuhi kriteria
+  depression; minat, sedih 2–3 hari je, fokus) → split panel 03 Recovery (fungsi harian; four rows; kembali
+  asal) → end card in his words "Bukan setakat simptom menurun, fungsi harian." / "Itu dah kita nak capai."
+- Face retouch: `shorts/s02/retouch.sh` (Dr Azren in the two-shot window and in his single; the host's shots are
+  left alone).
+  1887 face frames, landmarks found on all of them.
+- Export: `exports/ASTROAWANI_SHORT_02.mp4`, 88.9 s, 1080×1920 @25. −14.0 LUFS, true peak −2.0 dBFS, music 17.0 dB
+  under voice, SFX +8 dB. Audio offset vs cut 0.0–0.1 ms at six points; all seven layout switches land on their
+  cut frame. The first master read −0.1 dBTP at one spot (an AAC inter-sample overshoot at 0:03.6 with the usual
+  −1.5 ceiling), so `finish.sh` takes a 7th argument `tp` and this short uses −2.4.
+
 ## Outstanding
 
-- User QC of Short 01 (second version); thumbnail, description and scheduling not requested yet.
-- Further questions of this interview not segmented yet (only the first 12 min transcribed with the medium model).
+- User QC of Short 01 (second version) and Short 02; thumbnails, descriptions and scheduling not requested yet.
+- Questions after 05:26 not segmented yet (only the first 12 min transcribed with the medium model).
