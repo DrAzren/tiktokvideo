@@ -10,4 +10,5 @@
 - Credits: 3,517 ElevenLabs (voice 1,093 + 4 x 606), 0 Higgsfield.
 - Mix: mix_music.py --bed-lufs -26 (the default -20 left this bed only 12 dB under the voice), then alimiter 0.82.
 - QA: 133.73 s, 1080x1920 30fps, -14.1 LUFS, peak -1.7 dBFS, LRA 2.5, music -18 dB under voice, 0 black frames, voice offset 2 ms. Final sent to the user.
-- Outstanding: thumbnail B + description + Metricool only if the user asks.
+- Thumbnail B (thumbnail/make.py, still from src3d/o4.py frame 100) + description.md (5 hashtags, #spreadpositivity first).
+- Metricool post 484158432: 2026-12-24 21:10 MYT, FB Reel + TikTok + YouTube Short (EDUCATION), AI label OFF, made-for-kids OFF.
