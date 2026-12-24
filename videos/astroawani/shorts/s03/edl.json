@@ -1,0 +1,652 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 334.57,
+   "end": 336.015,
+   "run": 0,
+   "text": "apakah faktor yang menyebabkan,",
+   "wav_start": 334.53,
+   "wav_end": 335.975,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 337.245,
+   "end": 338.504,
+   "run": 1,
+   "text": "semangatnya telah pun naik,",
+   "wav_start": 337.205,
+   "wav_end": 338.464,
+   "out": 1.44
+  },
+  {
+   "source": "awani",
+   "start": 338.645,
+   "end": 340.11,
+   "run": 1,
+   "text": "boleh kembali bekerja dan sebagainya?",
+   "wav_start": 338.605,
+   "wav_end": 340.07,
+   "out": 2.72
+  },
+  {
+   "source": "awani",
+   "start": 347.13,
+   "end": 347.845,
+   "run": 2,
+   "text": "Kalau kita tengok",
+   "wav_start": 347.09,
+   "wav_end": 347.805,
+   "out": 4.2
+  },
+  {
+   "source": "awani",
+   "start": 347.935,
+   "end": 348.985,
+   "run": 2,
+   "text": "dari segi pemulihan ni,",
+   "wav_start": 347.895,
+   "wav_end": 348.945,
+   "out": 4.92
+  },
+  {
+   "source": "awani",
+   "start": 349.157,
+   "end": 352.25,
+   "run": 3,
+   "text": "faktor-faktor yang mempengaruhi pemulihan seseorang adalah",
+   "wav_start": 349.117,
+   "wav_end": 352.21,
+   "out": 6.0
+  },
+  {
+   "source": "awani",
+   "start": 353.48,
+   "end": 354.99,
+   "run": 4,
+   "text": "kepatuhan seseorang dengan ubat.",
+   "wav_start": 353.44,
+   "wav_end": 354.95,
+   "out": 9.08
+  },
+  {
+   "source": "awani",
+   "start": 355.45,
+   "end": 355.835,
+   "run": 5,
+   "text": "Contoh",
+   "wav_start": 355.41,
+   "wav_end": 355.795,
+   "out": 10.6
+  },
+  {
+   "source": "awani",
+   "start": 355.971,
+   "end": 359.35,
+   "run": 6,
+   "text": "apabila seseorang itu telah didiagnose dengan penyakit-penyakit mental yang tertentu",
+   "wav_start": 355.931,
+   "wav_end": 359.31,
+   "out": 11.0
+  },
+  {
+   "source": "awani",
+   "start": 359.814,
+   "end": 360.325,
+   "run": 6,
+   "text": "seperti",
+   "wav_start": 359.774,
+   "wav_end": 360.285,
+   "out": 14.4
+  },
+  {
+   "source": "awani",
+   "start": 360.414,
+   "end": 361.555,
+   "run": 6,
+   "text": "bipolar, skizofrenia,",
+   "wav_start": 360.374,
+   "wav_end": 361.515,
+   "out": 14.92
+  },
+  {
+   "source": "awani",
+   "start": 361.69,
+   "end": 362.99,
+   "run": 6,
+   "text": "kemurungan ataupun anxiety,",
+   "wav_start": 361.65,
+   "wav_end": 362.95,
+   "out": 16.08
+  },
+  {
+   "source": "awani",
+   "start": 363.23,
+   "end": 367.02,
+   "run": 6,
+   "text": "doktor akan menilai sama ada seseorang pesakit itu memerlukan ubat ataupun tidak.",
+   "wav_start": 363.19,
+   "wav_end": 366.98,
+   "out": 17.4
+  },
+  {
+   "source": "awani",
+   "start": 367.14,
+   "end": 368.08,
+   "run": 7,
+   "text": "Kadang-kadang",
+   "wav_start": 367.1,
+   "wav_end": 368.04,
+   "out": 21.2
+  },
+  {
+   "source": "awani",
+   "start": 368.475,
+   "end": 370.95,
+   "run": 7,
+   "text": "ada je pesakit yang dah ambil ubat sikit,",
+   "wav_start": 368.435,
+   "wav_end": 370.91,
+   "out": 22.16
+  },
+  {
+   "source": "awani",
+   "start": 371.07,
+   "end": 372.82,
+   "run": 7,
+   "text": "lepas tu dia dah tak ada simptom,",
+   "wav_start": 371.03,
+   "wav_end": 372.78,
+   "out": 24.64
+  },
+  {
+   "source": "awani",
+   "start": 373.04,
+   "end": 376.08,
+   "run": 7,
+   "text": "dia kata, takpelah, aku dah okey ni, dah sihat ni, aku off lah ubat.",
+   "wav_start": 373.0,
+   "wav_end": 376.04,
+   "out": 26.36
+  },
+  {
+   "source": "awani",
+   "start": 376.47,
+   "end": 376.86,
+   "run": 8,
+   "text": "Tapi",
+   "wav_start": 376.43,
+   "wav_end": 376.82,
+   "out": 29.4
+  },
+  {
+   "source": "awani",
+   "start": 377.15,
+   "end": 379.73,
+   "run": 8,
+   "text": "seminggu dua minggu lepas tu, simptom dia berlaku semula.",
+   "wav_start": 377.11,
+   "wav_end": 379.69,
+   "out": 29.8
+  },
+  {
+   "source": "awani",
+   "start": 382.21,
+   "end": 382.83,
+   "run": 9,
+   "text": "Ubat ni",
+   "wav_start": 382.17,
+   "wav_end": 382.79,
+   "out": 32.36
+  },
+  {
+   "source": "awani",
+   "start": 383.11,
+   "end": 384.65,
+   "run": 9,
+   "text": "kita tak boleh stop macam tu je.",
+   "wav_start": 383.07,
+   "wav_end": 384.61,
+   "out": 33.0
+  },
+  {
+   "source": "awani",
+   "start": 384.797,
+   "end": 385.665,
+   "run": 9,
+   "text": "Dia ada cara.",
+   "wav_start": 384.757,
+   "wav_end": 385.625,
+   "out": 34.52
+  },
+  {
+   "source": "awani",
+   "start": 385.939,
+   "end": 387.095,
+   "run": 10,
+   "text": "Kalau cara nak stop tu,",
+   "wav_start": 385.899,
+   "wav_end": 387.055,
+   "out": 35.4
+  },
+  {
+   "source": "awani",
+   "start": 387.321,
+   "end": 387.805,
+   "run": 10,
+   "text": "dia tak boleh",
+   "wav_start": 387.281,
+   "wav_end": 387.765,
+   "out": 36.56
+  },
+  {
+   "source": "awani",
+   "start": 388.142,
+   "end": 389.18,
+   "run": 11,
+   "text": "dah okey terus stop,",
+   "wav_start": 388.102,
+   "wav_end": 389.14,
+   "out": 37.04
+  },
+  {
+   "source": "awani",
+   "start": 389.3,
+   "end": 394.23,
+   "run": 11,
+   "text": "sebab kadang-kadang ubat ni dia melindungi kita daripada gejala tu berlaku semula pada masa akan datang.",
+   "wav_start": 389.26,
+   "wav_end": 394.19,
+   "out": 38.08
+  },
+  {
+   "source": "awani",
+   "start": 394.37,
+   "end": 395.335,
+   "run": 12,
+   "text": "Ni salah satu faktor.",
+   "wav_start": 394.33,
+   "wav_end": 395.295,
+   "out": 43.04
+  },
+  {
+   "source": "awani",
+   "start": 395.614,
+   "end": 395.98,
+   "run": 13,
+   "text": "Yang kedua,",
+   "wav_start": 395.574,
+   "wav_end": 395.94,
+   "out": 44.0
+  },
+  {
+   "source": "awani",
+   "start": 396.65,
+   "end": 397.48,
+   "run": 14,
+   "text": "kita tengok juga",
+   "wav_start": 396.61,
+   "wav_end": 397.44,
+   "out": 44.4
+  },
+  {
+   "source": "awani",
+   "start": 398.481,
+   "end": 399.105,
+   "run": 15,
+   "text": "dia punya",
+   "wav_start": 398.441,
+   "wav_end": 399.065,
+   "out": 45.24
+  },
+  {
+   "source": "awani",
+   "start": 399.26,
+   "end": 399.88,
+   "run": 15,
+   "text": "keluarga,",
+   "wav_start": 399.22,
+   "wav_end": 399.84,
+   "out": 45.88
+  },
+  {
+   "source": "awani",
+   "start": 400.826,
+   "end": 402.48,
+   "run": 16,
+   "text": "ataupun support system dia.",
+   "wav_start": 400.786,
+   "wav_end": 402.44,
+   "out": 46.48
+  },
+  {
+   "source": "awani",
+   "start": 403.67,
+   "end": 404.51,
+   "run": 17,
+   "text": "Dia makan ubat,",
+   "wav_start": 403.63,
+   "wav_end": 404.47,
+   "out": 48.12
+  },
+  {
+   "source": "awani",
+   "start": 404.74,
+   "end": 406.95,
+   "run": 17,
+   "text": "dia tahu cara menguruskan emosi dengan baik,",
+   "wav_start": 404.7,
+   "wav_end": 406.91,
+   "out": 48.96
+  },
+  {
+   "source": "awani",
+   "start": 407.296,
+   "end": 408.47,
+   "run": 17,
+   "text": "tapi pada masa yang sama,",
+   "wav_start": 407.256,
+   "wav_end": 408.43,
+   "out": 51.2
+  },
+  {
+   "source": "awani",
+   "start": 409.13,
+   "end": 412.14,
+   "run": 17,
+   "text": "kalau dia balik rumah dalam keadaan family dia",
+   "wav_start": 409.09,
+   "wav_end": 412.1,
+   "out": 52.4
+  },
+  {
+   "source": "awani",
+   "start": 412.52,
+   "end": 413.805,
+   "run": 17,
+   "text": "keep on marah-marah dia,",
+   "wav_start": 412.48,
+   "wav_end": 413.765,
+   "out": 55.44
+  },
+  {
+   "source": "awani",
+   "start": 414.88,
+   "end": 415.295,
+   "run": 18,
+   "text": "cakap,",
+   "wav_start": 414.84,
+   "wav_end": 415.255,
+   "out": 56.72
+  },
+  {
+   "source": "awani",
+   "start": 415.487,
+   "end": 416.215,
+   "run": 19,
+   "text": "kau ni tak ada apa-apa,",
+   "wav_start": 415.447,
+   "wav_end": 416.175,
+   "out": 57.12
+  },
+  {
+   "source": "awani",
+   "start": 416.267,
+   "end": 417.155,
+   "run": 20,
+   "text": "tak payahlah makan ubat.",
+   "wav_start": 416.227,
+   "wav_end": 417.115,
+   "out": 57.84
+  },
+  {
+   "source": "awani",
+   "start": 419.17,
+   "end": 421.37,
+   "run": 21,
+   "text": "Memang pemulihan tu dia akan sangkut sikit,",
+   "wav_start": 419.13,
+   "wav_end": 421.33,
+   "out": 58.72
+  },
+  {
+   "source": "awani",
+   "start": 421.515,
+   "end": 422.72,
+   "run": 21,
+   "text": "terjejas sikit kat situ.",
+   "wav_start": 421.475,
+   "wav_end": 422.68,
+   "out": 60.92
+  },
+  {
+   "source": "awani",
+   "start": 422.89,
+   "end": 423.65,
+   "run": 21,
+   "text": "Ataupun kita tengok",
+   "wav_start": 422.85,
+   "wav_end": 423.61,
+   "out": 62.12
+  },
+  {
+   "source": "awani",
+   "start": 423.74,
+   "end": 424.318,
+   "run": 21,
+   "text": "dari segi",
+   "wav_start": 423.7,
+   "wav_end": 424.278,
+   "out": 62.88
+  },
+  {
+   "source": "awani",
+   "start": 425.5,
+   "end": 426.682,
+   "run": 22,
+   "text": "stressor dia dekat luar,",
+   "wav_start": 425.46,
+   "wav_end": 426.642,
+   "out": 63.44
+  },
+  {
+   "source": "awani",
+   "start": 427.603,
+   "end": 429.57,
+   "run": 23,
+   "text": "dia punya benda-benda yang menyebabkan dia stress tu",
+   "wav_start": 427.563,
+   "wav_end": 429.53,
+   "out": 64.6
+  },
+  {
+   "source": "awani",
+   "start": 429.95,
+   "end": 432.695,
+   "run": 23,
+   "text": "masih berlaku lagi tak, adakah berpanjangan berbanding biasa.",
+   "wav_start": 429.91,
+   "wav_end": 432.655,
+   "out": 66.56
+  },
+  {
+   "source": "awani",
+   "start": 432.69,
+   "end": 434.293,
+   "run": 24,
+   "text": "Contoh kalau dia ada masalah kewangan,",
+   "wav_start": 432.65,
+   "wav_end": 434.253,
+   "out": 69.28
+  },
+  {
+   "source": "awani",
+   "start": 435.575,
+   "end": 438.1,
+   "run": 25,
+   "text": "kalau masalah kewangan tu berpanjangan dan berlarutan,",
+   "wav_start": 435.535,
+   "wav_end": 438.06,
+   "out": 70.88
+  },
+  {
+   "source": "awani",
+   "start": 438.34,
+   "end": 441.335,
+   "run": 25,
+   "text": "sedikit sebanyak boleh menjejaskan dia punya fungsi,",
+   "wav_start": 438.3,
+   "wav_end": 441.295,
+   "out": 73.4
+  },
+  {
+   "source": "awani",
+   "start": 441.945,
+   "end": 442.82,
+   "run": 26,
+   "text": "menjejaskan",
+   "wav_start": 441.905,
+   "wav_end": 442.78,
+   "out": 76.4
+  },
+  {
+   "source": "awani",
+   "start": 443.1,
+   "end": 444.365,
+   "run": 26,
+   "text": "tahap pemulihan dia juga.",
+   "wav_start": 443.06,
+   "wav_end": 444.325,
+   "out": 77.24
+  },
+  {
+   "source": "awani",
+   "start": 445.091,
+   "end": 446.555,
+   "run": 27,
+   "text": "Yang terakhir adalah gaya hidup.",
+   "wav_start": 445.051,
+   "wav_end": 446.515,
+   "out": 78.48
+  },
+  {
+   "source": "awani",
+   "start": 449.438,
+   "end": 450.39,
+   "run": 28,
+   "text": "Contoh macam bipolar,",
+   "wav_start": 449.398,
+   "wav_end": 450.35,
+   "out": 79.96
+  },
+  {
+   "source": "awani",
+   "start": 450.56,
+   "end": 451.42,
+   "run": 29,
+   "text": "bipolar kita tahu",
+   "wav_start": 450.52,
+   "wav_end": 451.38,
+   "out": 80.92
+  },
+  {
+   "source": "awani",
+   "start": 451.74,
+   "end": 454.87,
+   "run": 29,
+   "text": "seseorang itu boleh mengalami fasa mania dan juga depression.",
+   "wav_start": 451.7,
+   "wav_end": 454.83,
+   "out": 81.8
+  },
+  {
+   "source": "awani",
+   "start": 455.04,
+   "end": 457.03,
+   "run": 29,
+   "text": "Antara aspek yang perlu dijaga adalah tidur.",
+   "wav_start": 455.0,
+   "wav_end": 456.99,
+   "out": 84.92
+  },
+  {
+   "source": "awani",
+   "start": 457.29,
+   "end": 458.265,
+   "run": 30,
+   "text": "Kadang-kadang bila",
+   "wav_start": 457.25,
+   "wav_end": 458.225,
+   "out": 86.92
+  },
+  {
+   "source": "awani",
+   "start": 458.67,
+   "end": 459.245,
+   "run": 30,
+   "text": "rasa",
+   "wav_start": 458.63,
+   "wav_end": 459.205,
+   "out": 87.92
+  },
+  {
+   "source": "awani",
+   "start": 460.182,
+   "end": 460.83,
+   "run": 31,
+   "text": "dah pulih,",
+   "wav_start": 460.142,
+   "wav_end": 460.79,
+   "out": 88.48
+  },
+  {
+   "source": "awani",
+   "start": 461.16,
+   "end": 463.06,
+   "run": 31,
+   "text": "kita pun start tak jaga tidur balik,",
+   "wav_start": 461.12,
+   "wav_end": 463.02,
+   "out": 89.12
+  },
+  {
+   "source": "awani",
+   "start": 463.204,
+   "end": 464.26,
+   "run": 31,
+   "text": "start tidur lewat,",
+   "wav_start": 463.164,
+   "wav_end": 464.22,
+   "out": 91.0
+  },
+  {
+   "source": "awani",
+   "start": 465.98,
+   "end": 468.64,
+   "run": 32,
+   "text": "tak jaga tidur pada waktu malam, tidur waktu siang lama.",
+   "wav_start": 465.94,
+   "wav_end": 468.6,
+   "out": 92.04
+  },
+  {
+   "source": "awani",
+   "start": 469.08,
+   "end": 471.315,
+   "run": 33,
+   "text": "Ini pun boleh menjejaskan pemulihan seseorang juga.",
+   "wav_start": 469.04,
+   "wav_end": 471.275,
+   "out": 94.68
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 100.32
+}

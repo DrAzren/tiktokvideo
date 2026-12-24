@@ -34,6 +34,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 |---|---|---|---|---|
 | 01 | Apakah sebenarnya yang dimaksudkan dengan penyakit mental? (banyak jenis → persepsi gila/ganas/tidak waras → kelompok: psikosis, gangguan mood, anxiety → dimensi lain → ada yang perlu pemantauan jangka panjang, ada yang tak perlukan ubat) | 01:30–03:12 | 1:15 | **v2 (recut + retouch) with user for QC** |
 | 02 | Apakah perbezaan antara pesakit yang benar-benar pulih, pulih buat sementara dan pulih dalam tempoh yang panjang? (pulih itu subjektif → istilah yang maksudnya sama tapi berbeza-beza → 01 symptom control → 02 remission → 03 recovery: fungsi harian kembali asal) | 03:32–05:26 | 1:29 | **built, with user for QC** |
+| 03 | Apakah faktor yang menyebabkan semangatnya telah pun naik, boleh kembali bekerja? (faktor-faktor yang mempengaruhi pemulihan → 01 kepatuhan dengan ubat → 02 keluarga / support system → 03 stressor dekat luar, masalah kewangan → 04 gaya hidup, tidur) | 05:34–07:51 | 1:40 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -139,7 +140,53 @@ from here (id `15kU8hr-K3Fjwa52373QkYi1ubSLKFSGc`, anyone with the link). The MP
 connector's ~7 MB upload limit, so the user has to upload `ASTROAWANI_SHORT_02.mp4` to Drive; then one Instagram Reel
 post in brand 7812551 with the short description + five hashtags and the thumbnail as cover, a few minutes ahead.
 
+### Short 03 — session 4 (24 Dec 2026)
+
+User: "siapkan soalan seterusnya". Built with every standing preference (no question number, word-by-word filler
+pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
+
+- Source: host question 05:27–05:46 (only its core, 05:34–05:40, is used), answer 05:46–07:51. Camera changes
+  (pts): 327.68 wide two-shot · 349.96 Dr Azren single · **407.92–408.84 the station's own wipe** (full-screen
+  "AWANI PAGI" sting, source frames 10198–10221) **into its split screen, up to 472.48**: Dr Azren in a window at
+  source x 109–602, y 207–856 (face ≈ (356, 412), box 140 px), archive footage on the right. Two-shot points for
+  this stretch: host ≈ (1412, 448), Dr ≈ (467, 405).
+- Transcript: large-v3 on 320–478 s → MMS_FA per island → `spec.py`. Cut: 64 ranges, 96.9 s + 3.4 s hold.
+- Dropped: the host's lead-in ("apa sebenarnya, Doktor, perbezaan ataupun bukan perbezaan lah … proses yang akan
+  menyebabkan bahawa seseorang itu"), his "macam Doktor kata, bahawa" and the tail after "dan sebagainya";
+  "Okay sebenarnya", "kan" ×5, "of course (lah)" ×4, "lah" after *Contoh*, *faktor*, *gaya hidup*, *tidur*,
+  "sebenarnya" ×5, the false start "Sebenarnya sebenarnya simptom apa orang panggil", "apa orang panggil" ×7,
+  "kata macam", the repeated "keluarga", "eh", "ni" after *apa-apa*, the unclear "kan tak jadi macam tu kan", the
+  repeated "Memang", "kalau dia masalah kewangan" (repeat), "gaya hidup kita tengok kalau dari segi" (repeat),
+  "start apa orang panggil". Kept: "aku off lah ubat" (reported speech), "ni/tu", "start", "je".
+- Checks: large-v3 (no prompt) reads the intended text end to end on the assembled cut (it writes
+  "perpanjangan" for "berpanjangan" once and "nak ok" for "dah okey" once; the aligner and the letter decode
+  both give the intended words); `check_sync` worst lag 0.0 ms.
+- Picture: hook title → question card with one framed window (host out of the two-shot → Dr Azren out of the same
+  two-shot as the answer starts) → full-bleed on the source's own cut to his single, with the name lower-third and
+  the stack "Kepatuhan dengan ubat" → diagnoses + "Doktor akan menilai" → split panel: the patient who stops on
+  his own (ambil ubat sikit → tak ada simptom → "aku off lah ubat" → simptom berlaku semula) → full-bleed stack
+  "Tak boleh stop macam tu je / Dia ada cara / Melindungi kita" → split panel 02 Keluarga · support system →
+  **full-screen kinetic card "Tapi pada masa yang sama," (cut 51.20–52.40): the wipe frames play under it,
+  unseen** → from the station's split screen on, **only Dr Azren's window** in a framed window of its own
+  (`aw_st`/`aw_st2`, 800×806 at the top, ×1.67–1.78 of source; the archive footage, strap and logo stay out)
+  with panels below: family marah-marah → "tak payahlah makan ubat" → pemulihan sangkut; 03 stressor dekat luar;
+  masalah kewangan; 04 gaya hidup (bipolar: mania / depression → tidur); tidur lewat / waktu malam / siang lama →
+  end card "Faktor-faktor yang mempengaruhi pemulihan." with the four factors.
+- `face_dr.json` is tracked on the **source** (`raw/interview.mp4 --start 350 --end 407.84`), not on `cut.mp4`:
+  kit samples it by source time.
+- Face retouch: `shorts/s03/retouch.sh` (Dr Azren in the two-shot, in his single and inside the station's
+  window; the host and the wipe frames are left alone). 2304 face frames, landmarks found on all of them.
+  The end card starts no later than the frame after the last speech frame (the hold frames are not retouched).
+- End-card avatar: for this short it is a retouched still from this interview (cut 26.32 s) instead of the
+  TV AlHijrah one `prep.sh` copies in.
+- Export: `exports/ASTROAWANI_SHORT_03.mp4`, 100.4 s, 1080×1920 @25. −14.0 LUFS, true peak −1.7 dBFS, music
+  17.2 dB under voice, SFX +8 dB (`finish.sh … -17.5 D 5 8 -2.4`). Audio offset vs cut 0.0–0.1 ms at eight points;
+  frame pairs at thirteen switches (28, 105, 170, 265, 530, 809, 1100, 1280, 1296, 1310, 1386, 1553, 2423) land
+  on their cut frame and no wipe frame is visible.
+
 ## Outstanding
 
-- User QC of Short 01 (second version) and Short 02. Short 01 has no thumbnail/description yet; scheduling not requested.
-- Questions after 05:26 not segmented yet (only the first 12 min transcribed with the medium model).
+- User QC of Short 01 (second version), Short 02 and Short 03. Shorts 01 and 03 have no thumbnail/description yet.
+- Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
+- Questions after 07:51 not segmented yet (the next one starts at 07:52, "Bercakap mengenai pemulihan …")
+- (old note) Questions after 05:26 not segmented yet (only the first 12 min transcribed with the medium model).
