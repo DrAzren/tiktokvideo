@@ -10,4 +10,5 @@
 - Caption outlines left specks after a caption changed (stroke miters outside the repaint area): fixed with a faint text-shadow + will-change on the caption words.
 - QA: 117.3 s, 1080x1920 30fps, 0 black frames, music -17.8 dB under voice, all 123 captions checked frame by frame at their last frame. Final sent to the user.
 - Credits: 998 ElevenLabs (voice), 0 Higgsfield, 0 Veo.
-- Outstanding: thumbnail B, description, Metricool (only when the user asks).
+- Thumbnail B (thumbnail/make.py) + description.md (5 hashtags, #spreadpositivity first). Headline is "KENAPA PERLU MAKAN DULU?": "JANGAN MAKAN PERUT KOSONG" could be misread as "do not take this drug".
+- Metricool post 484291421: 2026-12-24 22:50 MYT, FB Reel + TikTok + YouTube Short (EDUCATION), AI label OFF, made-for-kids OFF.
