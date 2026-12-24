@@ -124,8 +124,9 @@ number, word-by-word filler pass, SFX +8 dB, face retouch).
 User: "hasilkan thumbnail dan simple description. hashtag #spreadpositivity dan 4 hashtag lain" (hashtags are now
 wanted: #spreadpositivity plus four others; the earlier TV AlHijrah descriptions had none).
 
-- Thumbnail: `shorts/s02/thumb/thumb.html` (still = retouched cut frame 558, 22.32 s, looking at camera, mouth
-  closed) → `exports/ASTROAWANI_SHORT_02_thumbnail.{png,jpg}`. Title "Pulih dari penyakit mental *subjektif.*",
+- Thumbnail: `shorts/s02/thumb/thumb.html` (still = retouched cut frame 1127, 45.08 s: the user picked "shot
+  33.000000" from the face contact sheet, i.e. cut 45.0 s, hand raised, looking at the host; two frames later so
+  the eyes are open. First version used frame 558, to camera) → `exports/ASTROAWANI_SHORT_02_thumbnail.{png,jpg}`. Title "Pulih dari penyakit mental *subjektif.*",
   box "3 istilah psikiatri · symptom control · remission · recovery".
 - Description: `exports/ASTROAWANI_SHORT_02_description.txt` (hook question, three terms in his words, source
   line "Petikan temu bual AWANI Pagi, Astro AWANI.", #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
