@@ -81,7 +81,7 @@ low = lambda *x: '<div class="low">' + "".join(x) + "</div>"
 XX = lambda i, x, y, s: f'<path id="{i}" d="M{x - s} {y - s}L{x + s} {y + s}M{x + s} {y - s}L{x - s} {y + s}" fill="none" stroke="{TO}" stroke-width="30" stroke-linecap="round"/>'
 
 # ---------------------------------------------------------------- scenes
-scene("s01", "broll", 0, t_bad, "cut", low(sg("s01a", "MAKAN UBAT NI", "gr md"), sg("s01b", "PERUT KOSONG?", "xl")),
+scene("s01", "broll", 0, t_bad, "cut", top(sg("s01a", "MAKAN UBAT NI", "gr md"), sg("s01b", "PERUT KOSONG?", "xl")),
       [("#s01a", 0.35, "swing"), ("#s01b", A("perut"), "swing")], src="e_b6")
 TABL = (f'<circle cx="280" cy="296" r="226" fill="rgba(0,0,0,.22)"/><path d="M280 60A220 220 0 0 0 280 500z" fill="#fff"/><path id="s02r" d="M280 60A220 220 0 0 1 280 500z" fill="#fff"/>'
         f'<path d="M280 60A220 220 0 0 1 280 500" fill="none" stroke="{BU}" stroke-width="10" stroke-dasharray="26 20"/><path d="M280 78V482" stroke="#D9D2BF" stroke-width="10"/>')
