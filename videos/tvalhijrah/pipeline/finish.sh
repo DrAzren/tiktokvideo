@@ -2,15 +2,15 @@
 # Audio + export for one short: polished voice + SFX cues + a quiet synthesized bed, mastered to
 # -14 LUFS / -1 dBTP over the rendered picture (video stream is copied, not re-encoded).
 #
-#   pipeline/finish.sh shorts/s01 TVALHIJRAH_SHORT_01 [bed_lufs=-17.5] [key=D] [seed=5]
+#   pipeline/finish.sh shorts/s01 TVALHIJRAH_SHORT_01 [bed_lufs=-17.5] [key=D] [seed=5] [sfx_db=0]
 set -euo pipefail
-S=$(cd "$1" && pwd); NAME=$2; BED=${3:--17.5}; KEY=${4:-D}; SEED=${5:-5}
+S=$(cd "$1" && pwd); NAME=$2; BED=${3:--17.5}; KEY=${4:-D}; SEED=${5:-5}; SFX_DB=${6:-0}
 ROOT=$(cd "$(dirname "$0")/../../.." && pwd); PY=$ROOT/.venv/bin/python; T=$ROOT/tools
 OUT=$(cd "$S/../.." && pwd)/exports; mkdir -p "$OUT"
 DUR=$(ffprobe -v error -show_entries format=duration -of csv=p=0 "$S/render.mp4")
 
 [ -f "$S/voice.wav" ] || $PY "$T/enhance_speech.py" "$S/cut.mp4" -o "$S/voice.wav"
-$PY "$T/synth_sfx.py" "$S/sfx.json" -o "$S/sfx.wav" --duration "$DUR"
+$PY "$T/synth_sfx.py" "$S/sfx.json" -o "$S/sfx.wav" --duration "$DUR" --gain-db "$SFX_DB"
 [ -f "$S/bed.wav" ] || $PY "$T/ambient_bed.py" -o "$S/bed.wav" --duration "$DUR" --key "$KEY" --bpm 72 --seed "$SEED"
 
 ffmpeg -nostdin -v error -y -i "$S/render.mp4" -i "$S/voice.wav" -i "$S/sfx.wav" -filter_complex \

@@ -1,6 +1,6 @@
 """ASTROAWANI_SHORT_01 storyboard — builds comp/index.html.
 
-"Apakah yang dimaksudkan dengan penyakit mental?": banyak jenis, bukan satu penyakit -> persepsi (gila, ganas,
+"Apakah yang dimaksudkan dengan penyakit mental?": banyak jenis -> persepsi (gila, ganas,
 tidak waras) -> banyak dimensi, dibahagi kepada kelompok -> 01 psikosis -> 02 gangguan mood -> 03 anxiety ->
 dimensi lain -> ada yang perlu pemantauan jangka panjang, ada yang tak perlukan ubat pun.
 Every graphic is anchored to the word it illustrates (ids are 'ISLAND:index' from aligned.json).
@@ -152,7 +152,7 @@ print(f"full-bleed: source top edge at most y={top:.0f} (scrim solid to 346); st
 Y, C = "y", "c"
 marks = {
     "H1:4": C, "H1:6": Y, "H1:7": Y,
-    "D1:11": Y, "D1:12": Y, "D1b:5": C,
+    "D1:11": Y, "D1:12": Y,
     "D2:6": C, "D2:19": Y, "D2:21": Y, "D2:25": Y, "D2:26": Y, "D2:30": C, "D2:37": C, "D2:47": Y, "D2:48": Y,
     "D2:60": C, "D2:64": C, "D2:66": Y, "D2:67": Y,
     "D4:8": Y, "D4:12": Y, "D4:20": C, "D4:28": Y, "D4:29": Y, "D4:37": "bar",
@@ -166,7 +166,7 @@ pages = c.captions(
            (t_anx, t_oth, "top"), (t_oth, t_fin, "seam"), (t_fin, END, None)],
     marks=marks,
     breaks={"H1:2", "H1:5", "H1:8",
-            "D1:6", "D1:9", "D1b:1", "D1b:5",
+            "D1:6", "D1:10",
             "D2:1", "D2:4", "D2:7", "D2:10", "D2:13", "D2:16", "D2:19", "D2:21", "D2:23", "D2:29", "D2:32", "D2:36",
             "D2:41", "D2:46", "D2:52", "D2:54", "D2:57", "D2:59", "D2:62", "D2:66",
             "D4:0", "D4:3", "D4:6", "D4:8", "D4:11", "D4:13", "D4:17", "D4:20", "D4:24", "D4:27", "D4:30", "D4:34", "D4:36",
@@ -182,7 +182,7 @@ pages = c.captions(
 c.add(f"""
 <div id="qc" class="abs" style="inset:0;visibility:hidden">
   <div id="qc-top" class="abs" style="left:60px;top:176px;width:960px;display:flex;justify-content:space-between;align-items:center">
-    <span class="chip">Soalan 01</span><span class="credit">AWANI Pagi · Astro AWANI</span>
+    <span class="credit">AWANI Pagi · Astro AWANI</span>
   </div>
   <div id="qc-title" class="abs" style="left:60px;top:254px;width:960px;transform-origin:0% 50%">
     <div class="qt1">Apakah sebenarnya</div>
@@ -225,13 +225,12 @@ c.sfx(t_dr - 0.4, "whoosh")
 STACK = "left:694px;top:500px;width:352px"
 c.add(f"""
 <div id="src" class="abs credit" style="left:60px;top:1712px;font-size:23px;visibility:hidden">Sumber · AWANI Pagi, Astro AWANI</div>
-<div id="lt" class="abs" style="left:56px;top:1206px;visibility:hidden">
+<div id="lt" class="abs" style="left:56px;top:1164px;visibility:hidden">
   <div class="lt-clip"><div id="lt-in" class="lt-in"><i></i><div><div class="lt1">DR AZREN</div><div class="lt2">Doktor Psikiatri</div><div class="lt3">Mental Health Advocate</div></div></div></div>
 </div>
 <div id="bj" class="abs" style="{STACK};visibility:hidden">
   <span class="chip solid" id="bj-chip">Penyakit mental</span>
-  <div class="glass krow" id="bj-0"><div class="k0">Dia ada</div><div class="k1"><b>Banyak</b> jenis</div></div>
-  <div class="mnote" id="bj-note">bukan <b>satu</b> penyakit</div>
+  <div class="glass krow" id="bj-0"><div class="k0">Penyakit mental ni ada</div><div class="k1"><b>Banyak</b> jenis</div></div>
 </div>
 """, f"""
 .lt-clip{{overflow:hidden;border-radius:18px;}}
@@ -260,11 +259,9 @@ c.show("#lt", t_dr + 0.6, t_dr + 5.0, fade_out=0)
 c.js(f"tl.fromTo('#lt-in', {{xPercent:-104}}, {{xPercent:0, duration:0.55, ease:'power3.out'}}, {qf(t_dr + 0.6)});",
      f"tl.to('#lt-in', {{xPercent:-104, duration:0.4, ease:'power3.in'}}, {qf(t_dr + 4.55)});")
 c.show("#bj", t_dr + 0.15, t_per, fade_out=0.15)
-c.js(pop("#bj-chip", t_dr + 0.15), slide("#bj-0", T("D1:11", LEAD)),
-     f"tl.fromTo('#bj-note', {{opacity:0, y:-14}}, {{opacity:1, y:0, duration:0.38, ease:'back.out(1.8)'}}, {T('D1b:5', LEAD)});")
+c.js(pop("#bj-chip", t_dr + 0.15), slide("#bj-0", T("D1:11", LEAD)))
 c.sfx(t_dr + 0.15, "pop")
 c.sfx(T("D1:11", LEAD), "pop", 0.8)
-c.sfx(T("D1b:5", LEAD), "tick")
 
 # ====================================================================================================
 # 3. PERSEPSI: GILA, GANAS, TIDAK WARAS -> "TAPI SEBENARNYA ... BANYAK DIMENSI"   (same side)

@@ -216,7 +216,7 @@
   ]
  },
  "D2": {
-  "hyp": "Mungkin Kalau first|fes time|taim kita dengar perkataan penyakit mental tu, mungkin dalam terdetik dalam fikiran kita mengatakan mereka ini gila lah, ganas lah ataupun * tidak waras lah, kan macam-macam persepsi lah yang kita dapat dengar daripada masyarakat di luar sana. Tapi sebenarnya penyakit mental ni ada banyak dimensi. * kita kata Selalunya dimensi-dimensi dia kita bahagikan dalam bentuk beberapa kelompok lah iaitu yang pertama, * gangguan psikosis.|saikosis",
+  "hyp": "Mungkin Kalau first|fes time|taim kita dengar perkataan penyakit mental tu, mungkin dalam terdetik dalam fikiran kita mengatakan mereka ini gila, lah, ganas, lah ataupun * tidak waras, lah, kan macam-macam persepsi lah yang kita dapat dengar daripada masyarakat di luar sana. Tapi sebenarnya penyakit mental ni ada banyak dimensi. * kita kata Selalunya dimensi-dimensi dia kita bahagikan dalam bentuk beberapa kelompok lah iaitu yang pertama, * gangguan psikosis.|saikosis",
   "score": 0.92,
   "words": [
    {
@@ -334,7 +334,7 @@
     "score": 0.994
    },
    {
-    "text": "gila",
+    "text": "gila,",
     "start": 107.955,
     "end": 108.255,
     "score": 0.987
@@ -346,7 +346,7 @@
     "score": 0.954
    },
    {
-    "text": "ganas",
+    "text": "ganas,",
     "start": 108.715,
     "end": 109.196,
     "score": 0.944
@@ -376,7 +376,7 @@
     "score": 0.997
    },
    {
-    "text": "waras",
+    "text": "waras,",
     "start": 111.097,
     "end": 111.498,
     "score": 0.995
@@ -1350,7 +1350,7 @@
   ]
  },
  "D7": {
-  "hyp": "Ada lagi banyak lagi dimensi lain seperti * kecelaruan personaliti, kecelaruan identiti, kecelaruan neurodevelopmental|nurodevelopmental macam autism,|otisem ADHD,|edihesdi kecelaruan pemakanan, kecelaruan neurodegeneration|nurodijenereisyen macam demensia. semua itu Dan banyak lagi sebenarnya.",
+  "hyp": "Ada lagi banyak lagi dimensi lain seperti * kecelaruan personaliti, kecelaruan identiti, kecelaruan neurodevelopmental|nurodevelopmental macam autism,|otisem ADHD,|edihesdi kecelaruan pemakanan, kecelaruan neurodegeneration|nurodijenereisyen macam demensia. semua itu Dan banyak lagi. sebenarnya.",
   "score": 0.807,
   "words": [
    {
@@ -1516,7 +1516,7 @@
     "score": 0.97
    },
    {
-    "text": "lagi",
+    "text": "lagi.",
     "start": 182.349,
     "end": 182.509,
     "score": 0.997
@@ -1530,7 +1530,7 @@
   ]
  },
  "D8": {
-  "hyp": "Oh Besar skop penyakit-penyakit mental ni, dan ada penyakit mental yang memerlukan pemantauan jangka panjang, ada penyakit mental yang tak perlukan ubat pun sebenarnya.",
+  "hyp": "Oh Besar skop penyakit-penyakit mental ni, dan ada penyakit mental yang memerlukan pemantauan jangka panjang, ada penyakit mental yang tak perlukan ubat pun. sebenarnya.",
   "score": 0.789,
   "words": [
    {
@@ -1666,7 +1666,7 @@
     "score": 0.956
    },
    {
-    "text": "pun",
+    "text": "pun.",
     "start": 190.969,
     "end": 191.089,
     "score": 0.942

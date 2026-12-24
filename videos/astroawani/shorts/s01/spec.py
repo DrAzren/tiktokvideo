@@ -14,12 +14,12 @@ _TEXT = {
     "H1": (89.80, 93.95,
            "Apakah sebenarnya yang mungkin dimaksudkan dengan penyakit mental itu sendiri, doktor?"),
     "D1": (93.80, 99.65,
-           "[* Okay sebenarnya bismillahirrahmanirrahim okay sebenarnya] Penyakit{<97.16} mental ni, dia ada banyak jenis.{>99.68}"),
-    "D1b": (99.50, 102.25, "[*] Kita{<99.72} tak adalah kata satu penyakit mental tu.{>102.26}"),
+           "[* Okay sebenarnya bismillahirrahmanirrahim okay sebenarnya] Penyakit{<97.16} mental ni, [dia] ada banyak jenis.{>99.68}"),
+    "D1b": (99.50, 102.25, "[* Kita tak adalah kata satu penyakit mental tu.]"),
     "D2": (102.05, 126.45,
            "[Mungkin] Kalau first|fes time|taim kita dengar perkataan penyakit mental tu, mungkin [dalam] terdetik dalam fikiran "
-           "kita mengatakan mereka ini gila lah, ganas lah{>109.72} / ataupun [*] tidak waras lah,{>111.83} [kan] macam-macam persepsi lah yang kita "
-           "dapat dengar daripada masyarakat di luar sana. Tapi sebenarnya penyakit mental ni ada banyak dimensi.{>118.62} [* kita kata] "
+           "kita mengatakan mereka ini gila,{>108.30} [lah,] ganas, [lah] ataupun [*] tidak waras, [lah, kan] macam-macam persepsi [lah] yang kita "
+           "dapat dengar daripada masyarakat di luar sana. Tapi{>115.57} [sebenarnya] penyakit mental ni ada banyak dimensi.{>118.62} [* kita kata] "
            "Selalunya dimensi-dimensi dia kita bahagikan dalam bentuk beberapa kelompok{>122.875} [lah] iaitu yang pertama,{>124.05} [*] gangguan / "
            "psikosis.|saikosis{<125.845}"),
     "D4": (126.25, 141.80,
@@ -40,11 +40,11 @@ _TEXT = {
     "D7": (168.35, 182.95,
            "Ada lagi banyak lagi dimensi lain seperti{>170.95} [*] kecelaruan personaliti, kecelaruan identiti, kecelaruan "
            "neurodevelopmental|nurodevelopmental macam autism,|otisem ADHD,|edihesdi kecelaruan pemakanan, kecelaruan "
-           "neurodegeneration|nurodijenereisyen macam demensia.{>180.73} [semua itu] Dan banyak lagi sebenarnya.{>182.96}"),
+           "neurodegeneration|nurodijenereisyen macam demensia.{>180.73} [semua itu] Dan banyak lagi.{>182.53} [sebenarnya.]"),
     # 183.1-183.8 is a drawn "oooh" that runs straight into "besar": the cut comes in on the b
     "D8": (183.05, 191.45,
            "[Oh] Besar{<183.77} skop penyakit-penyakit mental ni, dan ada penyakit mental yang memerlukan pemantauan jangka "
-           "panjang, ada penyakit mental yang tak perlukan ubat pun sebenarnya.{>191.60}"),
+           "panjang, ada penyakit mental yang tak perlukan ubat pun. [sebenarnya.]"),
 }
 
 def _parse():
@@ -85,13 +85,13 @@ NO_SHRINK = set()
 TAIL_HOLD = 3.4        # end card lands on a held last frame
 
 DROP = set()
-MAX_PAUSE = 0.16       # any gap longer than this is closed up ...
-MIN_SAVE = 0.08        # ... if the cut saves at least this
-MICRO = 0.3
+MAX_PAUSE = 0.10       # any gap longer than this is closed up ...
+MIN_SAVE = 0.05        # ... if the cut saves at least this
+MICRO = 0.22
 MAX_SNAP = 0.16        # a word's tail may run this far past its aligned end before the cut
 MAX_SNAP_IN = 0.09     # keep at most this much lead-in ("emm" / a loud breath) before a word
 SNAP_FALLBACK = (0.16, 0.05)   # voiced gap ("aaa", a drawn vowel): cut on the deepest dip inside these windows
 STRICT_EDGES = True
 ONSET_GUARD = 0.03     # a range never starts closer than this to its first word: the 30 ms fade-in would eat the consonant
 QUIET_DB = -38.5
-TAIL_COMMA, TAIL_STOP = 0.03, 0.10
+TAIL_COMMA, TAIL_STOP = 0.02, 0.06

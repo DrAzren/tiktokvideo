@@ -67,6 +67,7 @@ def main() -> None:
     ap.add_argument("-o", "--output", required=True)
     ap.add_argument("--duration", type=float, required=True)
     ap.add_argument("--seed", type=int, default=3)
+    ap.add_argument("--gain-db", type=float, default=0.0, help="lift (or cut) the whole track by this many dB")
     a = ap.parse_args()
     rng = np.random.default_rng(a.seed)
     out = np.zeros((int(a.duration * SR), 2))
@@ -78,6 +79,7 @@ def main() -> None:
         pan = 0.5 + (0.12 if k % 2 else -0.12) * (cue["kind"] in ("pop", "tick"))
         out[i0:i0 + len(x), 0] += x * np.sqrt(1 - pan) * 1.414
         out[i0:i0 + len(x), 1] += x * np.sqrt(pan) * 1.414
+    out *= 10 ** (a.gain_db / 20)
     sf.write(a.output, out, SR, subtype="PCM_24")
     print(f"{len(cues)} cues -> {a.output}  (peak {20 * np.log10(np.abs(out).max() + 1e-9):.1f} dBFS)")
 

@@ -36,3 +36,4 @@ videos/**
 !videos/*/brand/vendor/*.js
 !videos/*/shorts/*/thumb/*.html
 !videos/*/pipeline.json
+!videos/*/shorts/*/*.sh

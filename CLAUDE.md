@@ -151,6 +151,11 @@ if the user hasn't given a brand.
   Higgsfield sandbox; that is a policy bypass.
 - Voice polish: `tools/enhance_speech.py` (ffmpeg only). There is no neural de-reverb here, so for an
   echoey room ask the user to run Adobe Podcast on the audio and hand it back.
+- **Face retouch** (clearer skin, blemishes, fairer tone, jaw line, sharper face): `tools/retouch_face.py`, local
+  and free (GFPGAN v1.4 + facexlib, ~2 s a frame on 4 cores, so run it in chunks of ≤500 frames). It needs
+  torchvision/gfpgan/facexlib in a side folder (`uv pip install --target <dir> --no-deps …`, then `PYTHONPATH`)
+  and weights in `~/.cache/retouch`. Give it `--cache` + `--src-map` so a recut reuses finished faces. Worked
+  example: `videos/astroawani/shorts/s01/retouch.sh`. Keep the blend partial (≈0.8) or the face looks generated.
 
 ### 4c. 9:16 shorts from a 16:9 multi-camera interview (worked example: `videos/tvalhijrah/`)
 - One short per host question. `pipeline/align.py` + `edl.py` read a per-short `spec.py` (islands with wording

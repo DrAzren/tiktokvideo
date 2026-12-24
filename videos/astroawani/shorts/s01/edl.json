@@ -17,22 +17,22 @@
   {
    "source": "awani",
    "start": 97.2,
-   "end": 99.72,
+   "end": 98.155,
    "run": 1,
-   "text": "Penyakit mental ni, dia ada banyak jenis.",
+   "text": "Penyakit mental ni,",
    "wav_start": 97.16,
-   "wav_end": 99.68,
+   "wav_end": 98.115,
    "out": 3.84
   },
   {
    "source": "awani",
-   "start": 99.76,
-   "end": 102.3,
+   "start": 98.385,
+   "end": 99.72,
    "run": 2,
-   "text": "Kita tak adalah kata satu penyakit mental tu.",
-   "wav_start": 99.72,
-   "wav_end": 102.26,
-   "out": 6.36
+   "text": "ada banyak jenis.",
+   "wav_start": 98.345,
+   "wav_end": 99.68,
+   "out": 4.8
   },
   {
    "source": "awani",
@@ -42,381 +42,411 @@
    "text": "Kalau first time kita dengar perkataan penyakit mental tu, mungkin",
    "wav_start": 102.661,
    "wav_end": 105.335,
-   "out": 8.92
+   "out": 6.12
   },
   {
    "source": "awani",
    "start": 105.623,
-   "end": 109.76,
+   "end": 108.34,
    "run": 4,
-   "text": "terdetik dalam fikiran kita mengatakan mereka ini gila lah, ganas lah",
+   "text": "terdetik dalam fikiran kita mengatakan mereka ini gila,",
    "wav_start": 105.583,
-   "wav_end": 109.72,
-   "out": 11.56
+   "wav_end": 108.3,
+   "out": 8.76
+  },
+  {
+   "source": "awani",
+   "start": 108.725,
+   "end": 109.255,
+   "run": 5,
+   "text": "ganas,",
+   "wav_start": 108.685,
+   "wav_end": 109.215,
+   "out": 11.44
   },
   {
    "source": "awani",
    "start": 109.93,
    "end": 110.555,
-   "run": 5,
+   "run": 6,
    "text": "ataupun",
    "wav_start": 109.89,
    "wav_end": 110.515,
-   "out": 15.68
+   "out": 11.96
   },
   {
    "source": "awani",
    "start": 110.827,
-   "end": 111.87,
-   "run": 6,
-   "text": "tidak waras lah,",
+   "end": 111.575,
+   "run": 7,
+   "text": "tidak waras,",
    "wav_start": 110.787,
-   "wav_end": 111.83,
-   "out": 16.32
+   "wav_end": 111.535,
+   "out": 12.6
   },
   {
    "source": "awani",
    "start": 112.028,
-   "end": 113.99,
-   "run": 7,
-   "text": "macam-macam persepsi lah yang kita dapat",
+   "end": 112.905,
+   "run": 8,
+   "text": "macam-macam persepsi",
    "wav_start": 111.988,
+   "wav_end": 112.865,
+   "out": 13.32
+  },
+  {
+   "source": "awani",
+   "start": 113.045,
+   "end": 113.99,
+   "run": 9,
+   "text": "yang kita dapat",
+   "wav_start": 113.005,
    "wav_end": 113.95,
-   "out": 17.36
+   "out": 14.2
   },
   {
    "source": "awani",
    "start": 114.07,
-   "end": 117.65,
-   "run": 7,
-   "text": "dengar daripada masyarakat di luar sana. Tapi sebenarnya penyakit mental ni ada banyak",
+   "end": 115.61,
+   "run": 9,
+   "text": "dengar daripada masyarakat di luar sana. Tapi",
    "wav_start": 114.03,
+   "wav_end": 115.57,
+   "out": 15.16
+  },
+  {
+   "source": "awani",
+   "start": 115.811,
+   "end": 117.65,
+   "run": 10,
+   "text": "penyakit mental ni ada banyak",
+   "wav_start": 115.771,
    "wav_end": 117.61,
-   "out": 19.32
+   "out": 16.68
   },
   {
    "source": "awani",
    "start": 117.96,
    "end": 118.66,
-   "run": 7,
+   "run": 10,
    "text": "dimensi.",
    "wav_start": 117.92,
    "wav_end": 118.62,
-   "out": 22.88
+   "out": 18.52
   },
   {
    "source": "awani",
    "start": 119.37,
    "end": 122.915,
-   "run": 8,
+   "run": 11,
    "text": "Selalunya dimensi-dimensi dia kita bahagikan dalam bentuk beberapa kelompok",
    "wav_start": 119.33,
    "wav_end": 122.875,
-   "out": 23.56
+   "out": 19.2
   },
   {
    "source": "awani",
    "start": 123.095,
    "end": 124.09,
-   "run": 9,
+   "run": 12,
    "text": "iaitu yang pertama,",
    "wav_start": 123.055,
    "wav_end": 124.05,
-   "out": 27.12
+   "out": 22.76
   },
   {
    "source": "awani",
    "start": 124.699,
    "end": 125.52,
-   "run": 10,
+   "run": 13,
    "text": "gangguan",
    "wav_start": 124.659,
    "wav_end": 125.48,
-   "out": 28.12
+   "out": 23.76
   },
   {
    "source": "awani",
    "start": 125.885,
    "end": 126.605,
-   "run": 11,
+   "run": 14,
    "text": "psikosis.",
    "wav_start": 125.845,
    "wav_end": 126.565,
-   "out": 28.96
+   "out": 24.6
   },
   {
    "source": "awani",
    "start": 126.61,
    "end": 129.1,
-   "run": 12,
+   "run": 15,
    "text": "Gangguan psikosis ni adalah bila mana seseorang itu",
    "wav_start": 126.57,
    "wav_end": 129.06,
-   "out": 29.68
+   "out": 25.32
   },
   {
    "source": "awani",
    "start": 129.42,
    "end": 134.015,
-   "run": 12,
+   "run": 15,
    "text": "terputus hubungan dia dengan realiti. Dia tak dapat nak bezakan apa yang nyata ataupun tidak.",
    "wav_start": 129.38,
    "wav_end": 133.975,
-   "out": 32.2
+   "out": 27.84
   },
   {
    "source": "awani",
    "start": 134.325,
    "end": 136.435,
-   "run": 13,
+   "run": 16,
    "text": "Contohnya seseorang itu jadi berhalusinasi,",
    "wav_start": 134.285,
    "wav_end": 136.395,
-   "out": 36.8
+   "out": 32.44
   },
   {
    "source": "awani",
    "start": 136.687,
    "end": 137.285,
-   "run": 13,
+   "run": 16,
    "text": "delusi.",
    "wav_start": 136.647,
    "wav_end": 137.245,
-   "out": 38.92
+   "out": 34.56
   },
   {
    "source": "awani",
    "start": 137.407,
    "end": 138.54,
-   "run": 13,
+   "run": 16,
    "text": "Antara penyakit di bawah",
    "wav_start": 137.367,
    "wav_end": 138.5,
-   "out": 39.52
+   "out": 35.16
   },
   {
    "source": "awani",
    "start": 138.7,
-   "end": 140.62,
-   "run": 13,
+   "end": 140.58,
+   "run": 16,
    "text": "psikosis ini adalah skizofrenia.",
    "wav_start": 138.66,
-   "wav_end": 140.58,
-   "out": 40.68
+   "wav_end": 140.54,
+   "out": 36.32
   },
   {
    "source": "awani",
    "start": 143.22,
    "end": 144.93,
-   "run": 14,
+   "run": 17,
    "text": "Dimensi yang kedua adalah gangguan",
    "wav_start": 143.18,
    "wav_end": 144.89,
-   "out": 42.64
+   "out": 38.24
   },
   {
    "source": "awani",
    "start": 145.05,
-   "end": 146.25,
-   "run": 14,
+   "end": 146.21,
+   "run": 17,
    "text": "yang mengganggu mood.",
    "wav_start": 145.01,
-   "wav_end": 146.21,
-   "out": 44.36
+   "wav_end": 146.17,
+   "out": 39.96
   },
   {
    "source": "awani",
    "start": 148.205,
-   "end": 150.12,
-   "run": 15,
+   "end": 150.11,
+   "run": 18,
    "text": "Contohnya adalah seperti depression,",
    "wav_start": 148.165,
-   "wav_end": 150.08,
-   "out": 45.56
+   "wav_end": 150.07,
+   "out": 41.12
   },
   {
    "source": "awani",
    "start": 150.44,
    "end": 151.59,
-   "run": 15,
+   "run": 18,
    "text": "depression ini kemurungan lah.",
    "wav_start": 150.4,
    "wav_end": 151.55,
-   "out": 47.48
+   "out": 43.04
   },
   {
    "source": "awani",
    "start": 153.344,
    "end": 154.235,
-   "run": 16,
+   "run": 19,
    "text": "Bipolar mood disorder,",
    "wav_start": 153.304,
    "wav_end": 154.195,
-   "out": 48.64
+   "out": 44.2
   },
   {
    "source": "awani",
    "start": 155.23,
    "end": 155.72,
-   "run": 17,
+   "run": 20,
    "text": "dua jenis",
    "wav_start": 155.19,
    "wav_end": 155.68,
-   "out": 49.52
+   "out": 45.08
   },
   {
    "source": "awani",
    "start": 155.84,
    "end": 156.92,
-   "run": 18,
+   "run": 21,
    "text": "type 1 dengan type 2.",
    "wav_start": 155.8,
    "wav_end": 156.88,
-   "out": 50.0
+   "out": 45.56
   },
   {
    "source": "awani",
    "start": 158.125,
-   "end": 158.9,
-   "run": 19,
+   "end": 158.86,
+   "run": 22,
    "text": "Yang ini yang common.",
    "wav_start": 158.085,
-   "wav_end": 158.86,
-   "out": 51.08
+   "wav_end": 158.82,
+   "out": 46.64
   },
   {
    "source": "awani",
    "start": 159.85,
    "end": 161.425,
-   "run": 20,
+   "run": 23,
    "text": "Kecelaruan yang ketiga adalah kita panggil sebagai",
    "wav_start": 159.81,
    "wav_end": 161.385,
-   "out": 51.84
+   "out": 47.4
   },
   {
    "source": "awani",
    "start": 162.85,
-   "end": 163.68,
-   "run": 21,
+   "end": 163.67,
+   "run": 24,
    "text": "anxiety ni,",
    "wav_start": 162.81,
-   "wav_end": 163.64,
-   "out": 53.44
+   "wav_end": 163.63,
+   "out": 49.0
   },
   {
    "source": "awani",
    "start": 164.53,
    "end": 167.895,
-   "run": 22,
+   "run": 25,
    "text": "contoh macam generalized anxiety disorder, panic disorder, agoraphobia.",
    "wav_start": 164.49,
    "wav_end": 167.855,
-   "out": 54.28
+   "out": 49.84
   },
   {
    "source": "awani",
    "start": 168.72,
    "end": 169.7,
-   "run": 23,
+   "run": 26,
    "text": "Ada lagi banyak lagi",
    "wav_start": 168.68,
    "wav_end": 169.66,
-   "out": 57.64
+   "out": 53.2
   },
   {
    "source": "awani",
    "start": 169.79,
    "end": 170.99,
-   "run": 23,
+   "run": 26,
    "text": "dimensi lain seperti",
    "wav_start": 169.75,
    "wav_end": 170.95,
-   "out": 58.6
+   "out": 54.16
   },
   {
    "source": "awani",
    "start": 171.484,
    "end": 172.626,
-   "run": 24,
+   "run": 27,
    "text": "kecelaruan personaliti,",
    "wav_start": 171.444,
    "wav_end": 172.586,
-   "out": 59.8
+   "out": 55.36
   },
   {
    "source": "awani",
    "start": 172.786,
    "end": 174.025,
-   "run": 24,
+   "run": 27,
    "text": "kecelaruan identiti,",
    "wav_start": 172.746,
    "wav_end": 173.985,
-   "out": 60.96
+   "out": 56.52
   },
   {
    "source": "awani",
    "start": 174.22,
-   "end": 177.82,
-   "run": 24,
+   "end": 177.81,
+   "run": 27,
    "text": "kecelaruan neurodevelopmental macam autism, ADHD, kecelaruan pemakanan,",
    "wav_start": 174.18,
-   "wav_end": 177.78,
-   "out": 62.2
+   "wav_end": 177.77,
+   "out": 57.76
   },
   {
    "source": "awani",
    "start": 177.95,
    "end": 180.77,
-   "run": 24,
+   "run": 27,
    "text": "kecelaruan neurodegeneration macam demensia.",
    "wav_start": 177.91,
    "wav_end": 180.73,
-   "out": 65.8
+   "out": 61.32
   },
   {
    "source": "awani",
    "start": 181.49,
-   "end": 183.0,
-   "run": 25,
-   "text": "Dan banyak lagi sebenarnya.",
+   "end": 182.57,
+   "run": 28,
+   "text": "Dan banyak lagi.",
    "wav_start": 181.45,
-   "wav_end": 182.96,
-   "out": 68.6
+   "wav_end": 182.53,
+   "out": 64.12
   },
   {
    "source": "awani",
    "start": 183.81,
    "end": 187.46,
-   "run": 26,
+   "run": 29,
    "text": "Besar skop penyakit-penyakit mental ni, dan ada penyakit mental yang memerlukan",
    "wav_start": 183.77,
    "wav_end": 187.42,
-   "out": 70.12
+   "out": 65.2
   },
   {
    "source": "awani",
    "start": 187.731,
-   "end": 188.98,
-   "run": 26,
+   "end": 188.97,
+   "run": 29,
    "text": "pemantauan jangka panjang,",
    "wav_start": 187.691,
-   "wav_end": 188.94,
-   "out": 73.76
+   "wav_end": 188.93,
+   "out": 68.84
   },
   {
    "source": "awani",
    "start": 189.2,
-   "end": 191.64,
-   "run": 26,
-   "text": "ada penyakit mental yang tak perlukan ubat pun sebenarnya.",
+   "end": 191.155,
+   "run": 29,
+   "text": "ada penyakit mental yang tak perlukan ubat pun.",
    "wav_start": 189.16,
-   "wav_end": 191.6,
-   "out": 75.0
+   "wav_end": 191.115,
+   "out": 70.08
   }
  ],
  "grade": "none",
  "tail_hold": 3.4,
  "overlays": [],
- "total_duration_s": 80.84
+ "total_duration_s": 75.44
 }

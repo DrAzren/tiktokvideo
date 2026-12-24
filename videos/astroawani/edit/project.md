@@ -4,7 +4,7 @@ Source: "AWANI Pagi" (Astro AWANI), Dr Azren as studio guest (super: "DR FAKRUL 
 Pengarah Klinik Nissa"), host Ikhwan Zafran. 27:09, 1920×1080 @ **25 fps**, `raw/interview.mp4` (user's Google
 Drive, link-shared). Same brief and standing preferences as `videos/tvalhijrah/edit/project.md`: one host question
 + his answer per short, no fabricated words, every filler out and every word whole, no helplines, question card
-without a "Dijawab oleh" row, music ≈17 dB under the voice, no credits spent without asking.
+without a "Dijawab oleh" row and **without a question number** (user, 24 Dec 2026), music ≈17 dB under the voice, no credits spent without asking.
 
 Deliverables: `exports/ASTROAWANI_SHORT_NN.mp4`, 1080×1920 @25.
 
@@ -56,7 +56,32 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 - Lower-third text kept as in the earlier shorts (Dr Azren · Doktor Psikiatri · Mental Health Advocate); the
   station's own super ("Pengarah Klinik Nissa") is not reproduced.
 
+### Short 01 — session 2 (24 Dec 2026): user QC
+
+User asked for: face retouch ("clearer and fair, not too fake, remove all jerawat, improve the jawline, HD like a
+professional DSLR"), no question number on the question card, "remove all filler word delay between words", remove
+the sentence at 0:07–0:08, louder sound effects.
+
+- **Recut**: 44 ranges, 72.0 s + 3.4 s hold (was 77.5 s). Removed the whole sentence "Kita tak adalah kata satu
+  penyakit mental tu." and, word by word, "dia" (before *ada banyak jenis*), "lah" after *gila*, *ganas*, *tidak
+  waras* and *persepsi*, "sebenarnya" after *Tapi*, after *Dan banyak lagi* and at the very end (the answer now ends
+  on "…tak perlukan ubat pun."). Pause settings tightened: `MAX_PAUSE` 0.16→0.10, `MIN_SAVE` 0.08→0.05, `MICRO`
+  0.3→0.22, `TAIL_COMMA/TAIL_STOP` 0.03/0.10→0.02/0.06. Cut-out pins added where a dropped word follows directly
+  (`gila,{>108.30}`, `Tapi{>115.57}`, `lagi.{>182.53}`).
+- Kept: "lah" in "depression ini kemurungan lah" (the *n* of kemurungan runs into it: cutting before it clipped
+  the word), "mungkin", "ni/tu", "contoh macam", "Yang ini yang common", "macam autism / macam demensia".
+- Checks on the recut: CTC letters match the intended words on all 44 ranges; large-v3 (no prompt) reads the
+  intended text end to end; `check_sync` worst lag 0.1 ms.
+- Graphics: the "bukan satu penyakit" note went with its sentence; the stack card now reads "Penyakit mental ni
+  ada / Banyak jenis"; question card has no "Soalan 01" chip; name lower-third at top 1164.
+- **SFX**: `tools/synth_sfx.py --gain-db` and a 6th `finish.sh` argument (`sfx_db`); this short uses +8 dB.
+- **Face retouch**: `tools/retouch_face.py` through `shorts/s01/retouch.sh` (GFPGAN v1.4 restored face blended at
+  0.82 on skin / 0.62 elsewhere / less on eyes and glasses, light skin smoothing, small LAB lightness lift, a soft
+  shadow under the jaw line; pasted into the ×1.5 upscale). Local and free: no credits. Retouched faces are cached
+  per source frame in `edit/retouch_cache/` (git-ignored), so a later recut only computes frames that are new.
+  Dependencies live outside the venv (`RETOUCH_SITE`, see the header of the tool).
+
 ## Outstanding
 
-- User QC of Short 01; thumbnail, description and scheduling not requested yet.
+- User QC of Short 01 (second version); thumbnail, description and scheduling not requested yet.
 - Further questions of this interview not segmented yet (only the first 12 min transcribed with the medium model).
