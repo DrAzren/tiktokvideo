@@ -1,0 +1,712 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 920.48,
+   "end": 922.35,
+   "run": 0,
+   "text": "apakah faktor perubahan",
+   "wav_start": 920.44,
+   "wav_end": 922.31,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 922.853,
+   "end": 924.895,
+   "run": 0,
+   "text": "drastik secara mengejut itu",
+   "wav_start": 922.813,
+   "wav_end": 924.855,
+   "out": 1.88
+  },
+  {
+   "source": "awani",
+   "start": 931.746,
+   "end": 934.095,
+   "run": 1,
+   "text": "faktor terjadinya sesuatu penyakit mental ni",
+   "wav_start": 931.706,
+   "wav_end": 934.055,
+   "out": 3.92
+  },
+  {
+   "source": "awani",
+   "start": 934.41,
+   "end": 935.33,
+   "run": 2,
+   "text": "dia bukanlah",
+   "wav_start": 934.37,
+   "wav_end": 935.29,
+   "out": 6.24
+  },
+  {
+   "source": "awani",
+   "start": 935.725,
+   "end": 938.09,
+   "run": 3,
+   "text": "satu faktor je yang menyebabkan penyakit mental tu",
+   "wav_start": 935.685,
+   "wav_end": 938.05,
+   "out": 7.16
+  },
+  {
+   "source": "awani",
+   "start": 938.1,
+   "end": 938.3,
+   "run": 4,
+   "text": "dia",
+   "wav_start": 938.06,
+   "wav_end": 938.26,
+   "out": 9.52
+  },
+  {
+   "source": "awani",
+   "start": 938.66,
+   "end": 941.875,
+   "run": 5,
+   "text": "adalah hasil gabungan beberapa faktor yang berinteraksi",
+   "wav_start": 938.62,
+   "wav_end": 941.835,
+   "out": 9.76
+  },
+  {
+   "source": "awani",
+   "start": 942.89,
+   "end": 943.91,
+   "run": 6,
+   "text": "antara faktor-faktor dia",
+   "wav_start": 942.85,
+   "wav_end": 943.87,
+   "out": 13.0
+  },
+  {
+   "source": "awani",
+   "start": 944.115,
+   "end": 945.965,
+   "run": 7,
+   "text": "saya akan bahagikan kepada tiga kumpulan",
+   "wav_start": 944.075,
+   "wav_end": 945.925,
+   "out": 14.04
+  },
+  {
+   "source": "awani",
+   "start": 946.095,
+   "end": 947.44,
+   "run": 8,
+   "text": "iaitu yang pertama adalah",
+   "wav_start": 946.055,
+   "wav_end": 947.4,
+   "out": 15.88
+  },
+  {
+   "source": "awani",
+   "start": 947.69,
+   "end": 951.2,
+   "run": 9,
+   "text": "dari segi biologikal. Biologikal tu benda yang dalaman kita,",
+   "wav_start": 947.65,
+   "wav_end": 951.16,
+   "out": 17.24
+  },
+  {
+   "source": "awani",
+   "start": 951.35,
+   "end": 951.965,
+   "run": 10,
+   "text": "contohnya",
+   "wav_start": 951.31,
+   "wav_end": 951.925,
+   "out": 20.76
+  },
+  {
+   "source": "awani",
+   "start": 952.125,
+   "end": 952.85,
+   "run": 11,
+   "text": "genetik.",
+   "wav_start": 952.085,
+   "wav_end": 952.81,
+   "out": 21.36
+  },
+  {
+   "source": "awani",
+   "start": 953.281,
+   "end": 953.98,
+   "run": 11,
+   "text": "Genetik ni",
+   "wav_start": 953.241,
+   "wav_end": 953.94,
+   "out": 22.08
+  },
+  {
+   "source": "awani",
+   "start": 954.1,
+   "end": 954.615,
+   "run": 11,
+   "text": "keturunan.",
+   "wav_start": 954.06,
+   "wav_end": 954.575,
+   "out": 22.8
+  },
+  {
+   "source": "awani",
+   "start": 955.592,
+   "end": 956.52,
+   "run": 12,
+   "text": "contohnya kalau",
+   "wav_start": 955.552,
+   "wav_end": 956.48,
+   "out": 23.32
+  },
+  {
+   "source": "awani",
+   "start": 956.93,
+   "end": 959.625,
+   "run": 12,
+   "text": "kedua ibu bapa kita mengalami skizofrenia",
+   "wav_start": 956.89,
+   "wav_end": 959.585,
+   "out": 24.24
+  },
+  {
+   "source": "awani",
+   "start": 961.25,
+   "end": 962.275,
+   "run": 13,
+   "text": "anak-anak pun ada",
+   "wav_start": 961.21,
+   "wav_end": 962.235,
+   "out": 26.96
+  },
+  {
+   "source": "awani",
+   "start": 963.655,
+   "end": 964.61,
+   "run": 14,
+   "text": "beberapa peratus",
+   "wav_start": 963.615,
+   "wav_end": 964.57,
+   "out": 28.0
+  },
+  {
+   "source": "awani",
+   "start": 965.643,
+   "end": 967.83,
+   "run": 15,
+   "text": "faktor risiko juga untuk dapat skizofrenia.",
+   "wav_start": 965.603,
+   "wav_end": 967.79,
+   "out": 28.96
+  },
+  {
+   "source": "awani",
+   "start": 967.97,
+   "end": 970.97,
+   "run": 16,
+   "text": "Dan setiap penyakit mental dia ada peratusan-peratusan dia,",
+   "wav_start": 967.93,
+   "wav_end": 970.93,
+   "out": 31.16
+  },
+  {
+   "source": "awani",
+   "start": 971.598,
+   "end": 972.44,
+   "run": 16,
+   "text": "genetik dia.",
+   "wav_start": 971.558,
+   "wav_end": 972.4,
+   "out": 34.16
+  },
+  {
+   "source": "awani",
+   "start": 972.935,
+   "end": 973.87,
+   "run": 17,
+   "text": "yang kedua adalah",
+   "wav_start": 972.895,
+   "wav_end": 973.83,
+   "out": 35.0
+  },
+  {
+   "source": "awani",
+   "start": 974.252,
+   "end": 975.255,
+   "run": 18,
+   "text": "pengambilan bahan terlarang",
+   "wav_start": 974.212,
+   "wav_end": 975.215,
+   "out": 35.96
+  },
+  {
+   "source": "awani",
+   "start": 976.254,
+   "end": 978.05,
+   "run": 19,
+   "text": "pun memang boleh dikaitkan dengan",
+   "wav_start": 976.214,
+   "wav_end": 978.01,
+   "out": 36.96
+  },
+  {
+   "source": "awani",
+   "start": 978.13,
+   "end": 980.405,
+   "run": 19,
+   "text": "pembentukan sesuatu penyakit mental tertentu.",
+   "wav_start": 978.09,
+   "wav_end": 980.365,
+   "out": 38.76
+  },
+  {
+   "source": "awani",
+   "start": 981.07,
+   "end": 981.91,
+   "run": 20,
+   "text": "yang ketiga adalah",
+   "wav_start": 981.03,
+   "wav_end": 981.87,
+   "out": 41.04
+  },
+  {
+   "source": "awani",
+   "start": 982.88,
+   "end": 984.715,
+   "run": 20,
+   "text": "masalah kesihatan, ni dalam biologikal lagi,",
+   "wav_start": 982.84,
+   "wav_end": 984.675,
+   "out": 41.88
+  },
+  {
+   "source": "awani",
+   "start": 985.055,
+   "end": 987.248,
+   "run": 21,
+   "text": "masalah kesihatan yang tertentu seperti masalah thyroid ke,",
+   "wav_start": 985.015,
+   "wav_end": 987.208,
+   "out": 43.72
+  },
+  {
+   "source": "awani",
+   "start": 988.291,
+   "end": 989.015,
+   "run": 22,
+   "text": "kanser ke",
+   "wav_start": 988.251,
+   "wav_end": 988.975,
+   "out": 45.92
+  },
+  {
+   "source": "awani",
+   "start": 989.905,
+   "end": 991.15,
+   "run": 23,
+   "text": "yang boleh menyebabkan",
+   "wav_start": 989.865,
+   "wav_end": 991.11,
+   "out": 46.64
+  },
+  {
+   "source": "awani",
+   "start": 991.597,
+   "end": 992.56,
+   "run": 23,
+   "text": "penyakit mental tertentu.",
+   "wav_start": 991.557,
+   "wav_end": 992.52,
+   "out": 47.88
+  },
+  {
+   "source": "awani",
+   "start": 992.87,
+   "end": 993.505,
+   "run": 24,
+   "text": "Yang ni biologikal.",
+   "wav_start": 992.83,
+   "wav_end": 993.465,
+   "out": 48.84
+  },
+  {
+   "source": "awani",
+   "start": 993.672,
+   "end": 996.08,
+   "run": 25,
+   "text": "Yang kedua adalah psikologikal. Psikologikal tu adalah",
+   "wav_start": 993.632,
+   "wav_end": 996.04,
+   "out": 49.48
+  },
+  {
+   "source": "awani",
+   "start": 996.93,
+   "end": 999.52,
+   "run": 26,
+   "text": "dalaman kita juga, psikologi diri kita, iaitu",
+   "wav_start": 996.89,
+   "wav_end": 999.48,
+   "out": 51.88
+  },
+  {
+   "source": "awani",
+   "start": 1000.04,
+   "end": 1002.285,
+   "run": 26,
+   "text": "macam mana kita punya personaliti kita,",
+   "wav_start": 1000.0,
+   "wav_end": 1002.245,
+   "out": 54.48
+  },
+  {
+   "source": "awani",
+   "start": 1003.18,
+   "end": 1004.495,
+   "run": 27,
+   "text": "daya tahan diri kita,",
+   "wav_start": 1003.14,
+   "wav_end": 1004.455,
+   "out": 56.72
+  },
+  {
+   "source": "awani",
+   "start": 1004.615,
+   "end": 1005.775,
+   "run": 27,
+   "text": "sebab daya tahan diri kita",
+   "wav_start": 1004.575,
+   "wav_end": 1005.735,
+   "out": 58.0
+  },
+  {
+   "source": "awani",
+   "start": 1005.94,
+   "end": 1007.065,
+   "run": 27,
+   "text": "berbeza dengan individu",
+   "wav_start": 1005.9,
+   "wav_end": 1007.025,
+   "out": 59.16
+  },
+  {
+   "source": "awani",
+   "start": 1007.359,
+   "end": 1007.71,
+   "run": 28,
+   "text": "lain.",
+   "wav_start": 1007.319,
+   "wav_end": 1007.67,
+   "out": 60.32
+  },
+  {
+   "source": "awani",
+   "start": 1007.93,
+   "end": 1009.12,
+   "run": 29,
+   "text": "Setiap orang berbeza.",
+   "wav_start": 1007.89,
+   "wav_end": 1009.08,
+   "out": 60.68
+  },
+  {
+   "source": "awani",
+   "start": 1010.031,
+   "end": 1011.765,
+   "run": 30,
+   "text": "macam mana kita mengendalikan emosi,",
+   "wav_start": 1009.991,
+   "wav_end": 1011.725,
+   "out": 61.88
+  },
+  {
+   "source": "awani",
+   "start": 1012.05,
+   "end": 1013.84,
+   "run": 30,
+   "text": "macam mana kita mengendali masalah",
+   "wav_start": 1012.01,
+   "wav_end": 1013.8,
+   "out": 63.6
+  },
+  {
+   "source": "awani",
+   "start": 1014.05,
+   "end": 1017.575,
+   "run": 31,
+   "text": "dalam kehidupan kita, macam mana cara kita dibesarkan oleh kedua ibu bapa kita.",
+   "wav_start": 1014.01,
+   "wav_end": 1017.535,
+   "out": 65.4
+  },
+  {
+   "source": "awani",
+   "start": 1017.665,
+   "end": 1018.44,
+   "run": 31,
+   "text": "Ini adalah",
+   "wav_start": 1017.625,
+   "wav_end": 1018.4,
+   "out": 68.92
+  },
+  {
+   "source": "awani",
+   "start": 1018.65,
+   "end": 1022.47,
+   "run": 32,
+   "text": "faktor psikologikal. Dan yang ketiga adalah faktor sosial, faktor luaran.",
+   "wav_start": 1018.61,
+   "wav_end": 1022.43,
+   "out": 69.68
+  },
+  {
+   "source": "awani",
+   "start": 1022.75,
+   "end": 1024.84,
+   "run": 33,
+   "text": "Luaran ni kita tengok contohnya dari segi",
+   "wav_start": 1022.71,
+   "wav_end": 1024.8,
+   "out": 73.52
+  },
+  {
+   "source": "awani",
+   "start": 1025.671,
+   "end": 1027.47,
+   "run": 34,
+   "text": "kalau seorang itu mengalami konflik",
+   "wav_start": 1025.631,
+   "wav_end": 1027.43,
+   "out": 75.6
+  },
+  {
+   "source": "awani",
+   "start": 1027.836,
+   "end": 1029.56,
+   "run": 34,
+   "text": "rumah tangga yang berpanjangan,",
+   "wav_start": 1027.796,
+   "wav_end": 1029.52,
+   "out": 77.4
+  },
+  {
+   "source": "awani",
+   "start": 1029.69,
+   "end": 1031.135,
+   "run": 35,
+   "text": "konflik keluarga,",
+   "wav_start": 1029.65,
+   "wav_end": 1031.095,
+   "out": 79.12
+  },
+  {
+   "source": "awani",
+   "start": 1031.94,
+   "end": 1033.27,
+   "run": 35,
+   "text": "ataupun penderaan,",
+   "wav_start": 1031.9,
+   "wav_end": 1033.23,
+   "out": 80.56
+  },
+  {
+   "source": "awani",
+   "start": 1033.65,
+   "end": 1035.58,
+   "run": 36,
+   "text": "masalah kewangan yang sangat teruk,",
+   "wav_start": 1033.61,
+   "wav_end": 1035.54,
+   "out": 81.92
+  },
+  {
+   "source": "awani",
+   "start": 1035.95,
+   "end": 1037.635,
+   "run": 37,
+   "text": "persekitaran toksik di tempat kerja,",
+   "wav_start": 1035.91,
+   "wav_end": 1037.595,
+   "out": 83.88
+  },
+  {
+   "source": "awani",
+   "start": 1038.17,
+   "end": 1040.915,
+   "run": 37,
+   "text": "tak ada support system yang cukup di sekeliling kita.",
+   "wav_start": 1038.13,
+   "wav_end": 1040.875,
+   "out": 85.56
+  },
+  {
+   "source": "awani",
+   "start": 1040.985,
+   "end": 1043.53,
+   "run": 38,
+   "text": "Benda-benda ni semua, digabungkan ketiga-tiga ini,",
+   "wav_start": 1040.945,
+   "wav_end": 1043.49,
+   "out": 88.32
+  },
+  {
+   "source": "awani",
+   "start": 1044.05,
+   "end": 1045.755,
+   "run": 39,
+   "text": "seorang itu boleh menyebabkan",
+   "wav_start": 1044.01,
+   "wav_end": 1045.715,
+   "out": 90.84
+  },
+  {
+   "source": "awani",
+   "start": 1046.053,
+   "end": 1047.725,
+   "run": 40,
+   "text": "pembentukan sesuatu penyakit mental tu.",
+   "wav_start": 1046.013,
+   "wav_end": 1047.685,
+   "out": 92.56
+  },
+  {
+   "source": "awani",
+   "start": 1048.096,
+   "end": 1049.615,
+   "run": 41,
+   "text": "Risiko dia lagi meningkat.",
+   "wav_start": 1048.056,
+   "wav_end": 1049.575,
+   "out": 94.24
+  },
+  {
+   "source": "awani",
+   "start": 1050.43,
+   "end": 1051.635,
+   "run": 42,
+   "text": "Kita boleh anggapkan",
+   "wav_start": 1050.39,
+   "wav_end": 1051.595,
+   "out": 95.76
+  },
+  {
+   "source": "awani",
+   "start": 1051.916,
+   "end": 1053.915,
+   "run": 43,
+   "text": "perumpamaan dia seperti unggun api.",
+   "wav_start": 1051.876,
+   "wav_end": 1053.875,
+   "out": 96.96
+  },
+  {
+   "source": "awani",
+   "start": 1055.1,
+   "end": 1056.45,
+   "run": 44,
+   "text": "Di mana kita punya genetik",
+   "wav_start": 1055.06,
+   "wav_end": 1056.41,
+   "out": 98.96
+  },
+  {
+   "source": "awani",
+   "start": 1056.8,
+   "end": 1057.445,
+   "run": 44,
+   "text": "dan juga",
+   "wav_start": 1056.76,
+   "wav_end": 1057.405,
+   "out": 100.32
+  },
+  {
+   "source": "awani",
+   "start": 1057.517,
+   "end": 1060.19,
+   "run": 44,
+   "text": "kita punya perubahan kimia dekat otak tu adalah seperti",
+   "wav_start": 1057.477,
+   "wav_end": 1060.15,
+   "out": 100.96
+  },
+  {
+   "source": "awani",
+   "start": 1060.26,
+   "end": 1061.37,
+   "run": 44,
+   "text": "unggun api kita.",
+   "wav_start": 1060.22,
+   "wav_end": 1061.33,
+   "out": 103.64
+  },
+  {
+   "source": "awani",
+   "start": 1061.711,
+   "end": 1063.765,
+   "run": 45,
+   "text": "Tapi datang pula masalah kewangan,",
+   "wav_start": 1061.671,
+   "wav_end": 1063.725,
+   "out": 104.76
+  },
+  {
+   "source": "awani",
+   "start": 1064.195,
+   "end": 1065.275,
+   "run": 46,
+   "text": "trauma pada masa lalu.",
+   "wav_start": 1064.155,
+   "wav_end": 1065.235,
+   "out": 106.8
+  },
+  {
+   "source": "awani",
+   "start": 1065.505,
+   "end": 1066.63,
+   "run": 47,
+   "text": "Benda-benda ni semua dia jadi",
+   "wav_start": 1065.465,
+   "wav_end": 1066.59,
+   "out": 107.88
+  },
+  {
+   "source": "awani",
+   "start": 1066.7,
+   "end": 1067.99,
+   "run": 47,
+   "text": "pencetus kepada",
+   "wav_start": 1066.66,
+   "wav_end": 1067.95,
+   "out": 109.0
+  },
+  {
+   "source": "awani",
+   "start": 1069.095,
+   "end": 1070.405,
+   "run": 48,
+   "text": "bara api tu supaya",
+   "wav_start": 1069.055,
+   "wav_end": 1070.365,
+   "out": 110.28
+  },
+  {
+   "source": "awani",
+   "start": 1070.5,
+   "end": 1071.006,
+   "run": 48,
+   "text": "menyala.",
+   "wav_start": 1070.46,
+   "wav_end": 1070.966,
+   "out": 111.6
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 115.52
+}
