@@ -35,6 +35,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 01 | Apakah sebenarnya yang dimaksudkan dengan penyakit mental? (banyak jenis → persepsi gila/ganas/tidak waras → kelompok: psikosis, gangguan mood, anxiety → dimensi lain → ada yang perlu pemantauan jangka panjang, ada yang tak perlukan ubat) | 01:30–03:12 | 1:15 | **v2 (recut + retouch) with user for QC** |
 | 02 | Apakah perbezaan antara pesakit yang benar-benar pulih, pulih buat sementara dan pulih dalam tempoh yang panjang? (pulih itu subjektif → istilah yang maksudnya sama tapi berbeza-beza → 01 symptom control → 02 remission → 03 recovery: fungsi harian kembali asal) | 03:32–05:26 | 1:29 | **built, with user for QC** |
 | 03 | Apakah faktor yang menyebabkan semangatnya telah pun naik, boleh kembali bekerja? (faktor-faktor yang mempengaruhi pemulihan → 01 kepatuhan dengan ubat → 02 keluarga / support system → 03 stressor dekat luar, masalah kewangan → 04 gaya hidup, tidur) | 05:34–07:51 | 1:40 | **built, with user for QC** |
+| 04 | Sejauh mana peluang pemulihan itu, daripada segi tempoh rawatan, keperluan ubat dan juga risiko penyakit? (semua orang yang ada penyakit mental ada illness trajectory dia → 01 kemurungan: mild tak bagi ubat pun, moderate to severe antidepressant, 2 hingga 6 minggu → 02 anxiety: terapi → 03 bipolar: mania / kemurungan, mood stabilizer → 04 skizofrenia: antipsikotik, jangka masa sangat panjang, WHO 1 daripada 3 pulih sepenuhnya) | 08:09–11:21 | 2:15 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -184,9 +185,79 @@ pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
   frame pairs at thirteen switches (28, 105, 170, 265, 530, 809, 1100, 1280, 1296, 1310, 1386, 1553, 2423) land
   on their cut frame and no wipe frame is visible.
 
+### Short 04 — session 5 (25 Dec 2026)
+
+User: "hasilkan video seterusnya". Built with every standing preference (no question number, word-by-word filler
+pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
+
+- Source: host question 07:52–08:26 (only its core is used: "kita nak tahu, sejauh mana peluang pemulihan itu" +
+  "daripada segi tempoh rawatan, keperluan ubat dan juga risiko penyakit"), answer 08:28–11:21. Camera changes
+  (pts; source frames are pts×25): 478.56 host single · 496.40 wide two-shot (frame 12410) · 508.76 Dr Azren
+  single (12719) · **station wipe 12963–12984** into its split screen (12985–14397; Dr Azren in a window at
+  source x 109–602, y 207–856, face ≈ (356, 412)) · **station wipe 14398–14419** back to the wide two-shot
+  (14420) · 582.84 Dr single (14571) · 633.88 two-shot (15847) · 649.92 Dr single (16248) · 681.56 next question.
+  Points: host single ≈ (930, 300), 268 px; in the two-shot host ≈ (1452, 447), Dr ≈ (464, 418), 137 px.
+- Transcript: large-v3 on 470–684 s → MMS_FA per island → `spec.py`. Cut: 84 ranges, 131.4 s + 3.4 s hold.
+- Dropped: the host's "Jadi,", "mengetahui daripada skop itu", "sebenarnya", "sebab tentunya mungkin ada cara
+  yang berbeza-beza", "Jadi, bagaimana dengan mungkin" and "yang perlu dilihat sebenarnya, Doktor?"; Dr Azren's
+  "Okey, sebenarnya", "sebenarnya" ×4, "kan" ×2, "lah" ×6, "And then" ×2, "ataupun semua penyakit mental"
+  (restart), "berbanding pesakit," (slip, he corrects to *penyakit*), the repeated "doktor akan", "sama ada,
+  adakah", "boleh kata", the interjection "amalan kendiri / ya betul", the stutter "itu ka- kal-", "macam" before
+  *kita ajar*, the doubled "nak", "kan itu anxiety", the repeated "bipolar ni" and "mania", the false start "fasa
+  daripada kita kata", the false start "bipolar, a, dan bipolar ni" (no clean onset anywhere, so the sentence
+  starts "Kita kena bagi ubat mood stabilizer"), a false-start "mood", the repeated "ubat mood stabilizer",
+  "yang tadi kata skizofrenia tu,". Kept: "macam" in "Kalau macam moderate/bipolar" (a cut there lands inside
+  continuous speech), "ni/tu", "dia punya", "mungkin", "pula", "Tidak."
+- **Dropped because unclear** (to tell the user): "dan kita akan mempunyai/membuat pemantauan yang lebih lanjut
+  lah" after *rawatan ubat-ubatan* (mumbled over a drawn hesitation; the letter decode gives "dankitak_p_i"), and
+  the verb after "WHO, dia …" (hypotheses *menyenaraikan* .49 / *menyedari* .62, large-v3 "menyerahkan" /
+  "menyalahkan"), so the line reads "…skizofrenia ni pun, WHO, 1 daripada 3 orang…".
+- Wording checks: "doktor **akan** nilai mereka", not Whisper's "doktor tak akan" (aligner 0.76–0.79 vs 0.74 and
+  a single "t" in the letters; it would have inverted the meaning). "WHO" is spelled out (674.76–675.62; first
+  aligned as "hu", which clipped it). The host's fast "keperluan ubat" reads "ke peluang ubat" to large-v3 in the
+  source too.
+- Checks: `hear_cut.py` decodes every range to its intended words; large-v3 (no prompt) reads the intended text
+  end to end on the assembled cut (it writes "ke peluang ubat" and drops "idea" in "idea dia datang
+  mencurah-curah"; the letters read "idiadiratang"); `check_sync` worst lag 0.1 ms.
+- Picture: hook title "Sejauh mana peluang pemulihan itu?" → question card with one framed window (host in his
+  single → host out of the two-shot → Dr Azren out of the same two-shot as the answer starts) → full-bleed on
+  his single with the name lower-third and the stack (the four illnesses → "Semua orang yang ada penyakit
+  mental") → **station split screen: only Dr Azren's window, framed (`aw_st`/`aw_st2`)**, panels below: Illness
+  trajectory / perjalanan kehidupan mereka berbeza-beza → 01 Kemurungan: doktor akan nilai mereka, tahap
+  keterukan, Mild / Moderate / Severe → Mild: doktor tak bagi ubat pun; pengurusan stres, pengurusan emosi,
+  terapi-terapi yang tertentu → Moderate to severe: ubat antidepressant; pulih; patuh kepada ubat → efek dia
+  bukanlah ambil terus; 2 hingga 6 minggu → **full-screen kinetic card "mungkin lebih lama dia punya pemulihan
+  tu," (cut 54.88–57.00): the second wipe (cut frames 1382–1397) plays under it, unseen**; the first wipe falls
+  inside a dropped phrase and is never in the cut (asserted) → the wide two-shot, again only Dr Azren in the
+  framed window (`aw_tw`/`aw_tw2`): 02 Anxiety, lebih fokus kepada terapi → split on his single: Terapi, kita
+  ajar mereka (four rows) → ada juga patient-patient anxiety, rawatan ubat-ubatan → full-bleed stack 03 Bipolar
+  (berbeza sikit; fasa mania) → split: Fasa mania (five signs) → Mania card + Kemurungan card that steps down on
+  "turun ke bawah" → "Itu bipolar" → mood stabilizer, dua pola emosi, jangka masa lebih panjang, follow up (the
+  panel holds across the source's cut to the two-shot) → 04 Skizofrenia, psikosis → full-bleed stack halusinasi /
+  delusi / antipsikotik → split: mengurangkan gejala-gejala, kemahiran-kemahiran tertentu, berfungsi dengan baik →
+  full-bleed stack "jangka masa sangat panjang" → split: Data dan statistik, WHO, "1 daripada 3", ada peluang
+  untuk pulih sepenuhnya → end card "Perjalanan mereka berbeza-beza." with the four illnesses. The 01–04 labels
+  are editorial (he does not number them).
+- Captions at the source's mid-range camera changes: the page in progress ends 0.12 s before the change when the
+  position changes (seam → top at 105.32), and stays when it does not (seam → seam at 60.40 and 94.80).
+- Face tracks: one file per single shot (`face_dr0/1/2.json`, git-ignored; `tools/track_face.py` on
+  `raw/interview.mp4` over 508.8–518.44, 582.9–633.84 and 649.96–681.5 s), each its own `c.face_track()` so the
+  smoothing does not bleed across shots.
+- Face retouch: `shorts/s04/retouch.sh`, 3116 face frames (two-shot, single, station window), landmarks on all;
+  ≈2.2 s a frame, 2 h 15 min in seven parts. The host's shots and the wipe frames are left alone.
+- `hyperframes render` started with `setsid nohup … &` is cancelled when the launching shell exits
+  ("render_cancelled_parent_exited"): export `HYPERFRAMES_RENDER_DETACHED=1` as well.
+- Export: `exports/ASTROAWANI_SHORT_04.mp4`, 134.9 s, 1080×1920 @25. −14.0 LUFS, true peak −2.2 dBFS, music
+  17.3 dB under voice, SFX +8 dB (`finish.sh … -17.5 D 5 8 -2.4`). Audio offset vs cut 0.00–0.03 ms at ten
+  points; frame pairs at sixteen switches (28, 61, 153, 167, 350, 1372, 1425, 1510, 1804, 1962, 2370, 2633, 2752,
+  2961, 3091, 3283) land on their cut frame and no wipe frame is visible.
+- Length: 2:15, the longest so far (one question = one video). Offered the user a two-part split
+  (kemurungan + anxiety / bipolar + skizofrenia) if they want it shorter.
+
 ## Outstanding
 
-- User QC of Short 01 (second version), Short 02 and Short 03. Shorts 01 and 03 have no thumbnail/description yet.
+- User QC of Short 01 (second version), Short 02, Short 03 and Short 04. Shorts 01, 03 and 04 have no
+  thumbnail/description yet.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
-- Questions after 07:51 not segmented yet (the next one starts at 07:52, "Bercakap mengenai pemulihan …")
-- (old note) Questions after 05:26 not segmented yet (only the first 12 min transcribed with the medium model).
+- Questions after 11:21 not segmented yet (the next host question starts at 681.56 s; only the first 12 min are
+  transcribed with the medium model, in `edit/chunks/`).

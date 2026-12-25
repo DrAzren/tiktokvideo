@@ -1,0 +1,3020 @@
+{
+ "H1": {
+  "hyp": "Jadi, kita nak tahu, mengetahui daripada skop itu sejauh mana sebenarnya peluang pemulihan itu sebab tentunya mungkin ada cara yang berbeza-beza.",
+  "score": 0.839,
+  "words": [
+   {
+    "text": "Jadi,",
+    "start": 489.721,
+    "end": 489.841,
+    "score": 0.978
+   },
+   {
+    "text": "kita",
+    "start": 489.881,
+    "end": 490.021,
+    "score": 0.81
+   },
+   {
+    "text": "nak",
+    "start": 490.041,
+    "end": 490.161,
+    "score": 0.883
+   },
+   {
+    "text": "tahu,",
+    "start": 490.201,
+    "end": 490.361,
+    "score": 0.972
+   },
+   {
+    "text": "mengetahui",
+    "start": 490.402,
+    "end": 490.742,
+    "score": 0.917
+   },
+   {
+    "text": "daripada",
+    "start": 490.742,
+    "end": 491.002,
+    "score": 0.623
+   },
+   {
+    "text": "skop",
+    "start": 491.062,
+    "end": 491.243,
+    "score": 0.929
+   },
+   {
+    "text": "itu",
+    "start": 491.283,
+    "end": 491.403,
+    "score": 0.997
+   },
+   {
+    "text": "sejauh",
+    "start": 491.443,
+    "end": 491.683,
+    "score": 0.823
+   },
+   {
+    "text": "mana",
+    "start": 491.743,
+    "end": 491.924,
+    "score": 0.732
+   },
+   {
+    "text": "sebenarnya",
+    "start": 491.984,
+    "end": 492.264,
+    "score": 0.487
+   },
+   {
+    "text": "peluang",
+    "start": 492.364,
+    "end": 492.725,
+    "score": 0.994
+   },
+   {
+    "text": "pemulihan",
+    "start": 492.905,
+    "end": 493.386,
+    "score": 0.932
+   },
+   {
+    "text": "itu",
+    "start": 493.446,
+    "end": 493.586,
+    "score": 0.996
+   },
+   {
+    "text": "sebab",
+    "start": 493.666,
+    "end": 493.906,
+    "score": 0.994
+   },
+   {
+    "text": "tentunya",
+    "start": 494.267,
+    "end": 494.627,
+    "score": 0.838
+   },
+   {
+    "text": "mungkin",
+    "start": 494.667,
+    "end": 494.928,
+    "score": 0.978
+   },
+   {
+    "text": "ada",
+    "start": 494.988,
+    "end": 495.168,
+    "score": 0.922
+   },
+   {
+    "text": "cara",
+    "start": 495.529,
+    "end": 495.829,
+    "score": 0.995
+   },
+   {
+    "text": "yang",
+    "start": 495.929,
+    "end": 496.069,
+    "score": 0.964
+   },
+   {
+    "text": "berbeza-beza.",
+    "start": 496.109,
+    "end": 496.55,
+    "score": 0.617
+   }
+  ]
+ },
+ "H2": {
+  "hyp": "Jadi, bagaimana dengan mungkin daripada segi tempoh rawatan, keperluan ubat dan juga risiko penyakit yang perlu dilihat sebenarnya, Doktor?",
+  "score": 0.893,
+  "words": [
+   {
+    "text": "Jadi,",
+    "start": 496.9,
+    "end": 497.101,
+    "score": 0.991
+   },
+   {
+    "text": "bagaimana",
+    "start": 497.661,
+    "end": 498.042,
+    "score": 0.975
+   },
+   {
+    "text": "dengan",
+    "start": 498.102,
+    "end": 498.302,
+    "score": 0.997
+   },
+   {
+    "text": "mungkin",
+    "start": 498.402,
+    "end": 498.622,
+    "score": 0.859
+   },
+   {
+    "text": "daripada",
+    "start": 498.622,
+    "end": 498.842,
+    "score": 0.823
+   },
+   {
+    "text": "segi",
+    "start": 498.882,
+    "end": 499.043,
+    "score": 0.749
+   },
+   {
+    "text": "tempoh",
+    "start": 499.083,
+    "end": 499.343,
+    "score": 0.942
+   },
+   {
+    "text": "rawatan,",
+    "start": 499.383,
+    "end": 499.823,
+    "score": 0.995
+   },
+   {
+    "text": "keperluan",
+    "start": 500.384,
+    "end": 500.784,
+    "score": 0.856
+   },
+   {
+    "text": "ubat",
+    "start": 500.864,
+    "end": 501.145,
+    "score": 0.925
+   },
+   {
+    "text": "dan",
+    "start": 501.205,
+    "end": 501.305,
+    "score": 0.997
+   },
+   {
+    "text": "juga",
+    "start": 501.345,
+    "end": 501.565,
+    "score": 0.999
+   },
+   {
+    "text": "risiko",
+    "start": 502.266,
+    "end": 502.626,
+    "score": 0.986
+   },
+   {
+    "text": "penyakit",
+    "start": 502.967,
+    "end": 503.487,
+    "score": 0.97
+   },
+   {
+    "text": "yang",
+    "start": 503.547,
+    "end": 503.667,
+    "score": 0.992
+   },
+   {
+    "text": "perlu",
+    "start": 503.707,
+    "end": 503.988,
+    "score": 0.991
+   },
+   {
+    "text": "dilihat",
+    "start": 505.029,
+    "end": 505.489,
+    "score": 0.991
+   },
+   {
+    "text": "sebenarnya,",
+    "start": 505.569,
+    "end": 505.85,
+    "score": 0.586
+   },
+   {
+    "text": "Doktor?",
+    "start": 505.89,
+    "end": 506.13,
+    "score": 0.624
+   }
+  ]
+ },
+ "D1": {
+  "hyp": "Okey, sebenarnya kalau kita tengok dari penyakit-penyakit tadi tu, kan macam kemurungan, anxiety,|enzaiti bipolar,|baipolar skizofrenia, sebenarnya semua orang yang ada penyakit mental ni ataupun",
+  "score": 0.806,
+  "words": [
+   {
+    "text": "Okey,",
+    "start": 507.561,
+    "end": 507.761,
+    "score": 0.635
+   },
+   {
+    "text": "sebenarnya",
+    "start": 507.861,
+    "end": 508.182,
+    "score": 0.431
+   },
+   {
+    "text": "kalau",
+    "start": 508.202,
+    "end": 508.342,
+    "score": 0.892
+   },
+   {
+    "text": "kita",
+    "start": 508.362,
+    "end": 508.462,
+    "score": 0.983
+   },
+   {
+    "text": "tengok",
+    "start": 508.502,
+    "end": 508.722,
+    "score": 0.88
+   },
+   {
+    "text": "dari",
+    "start": 508.742,
+    "end": 508.882,
+    "score": 0.995
+   },
+   {
+    "text": "penyakit-penyakit",
+    "start": 509.002,
+    "end": 509.543,
+    "score": 0.86
+   },
+   {
+    "text": "tadi",
+    "start": 509.563,
+    "end": 509.743,
+    "score": 0.988
+   },
+   {
+    "text": "tu,",
+    "start": 509.783,
+    "end": 509.843,
+    "score": 0.865
+   },
+   {
+    "text": "kan",
+    "start": 509.883,
+    "end": 510.023,
+    "score": 0.931
+   },
+   {
+    "text": "macam",
+    "start": 510.083,
+    "end": 510.303,
+    "score": 0.926
+   },
+   {
+    "text": "kemurungan,",
+    "start": 510.344,
+    "end": 511.104,
+    "score": 0.985
+   },
+   {
+    "text": "anxiety,",
+    "start": 511.204,
+    "end": 511.765,
+    "score": 0.843
+   },
+   {
+    "text": "bipolar,",
+    "start": 511.965,
+    "end": 512.565,
+    "score": 0.821
+   },
+   {
+    "text": "skizofrenia,",
+    "start": 512.605,
+    "end": 513.266,
+    "score": 0.862
+   },
+   {
+    "text": "sebenarnya",
+    "start": 514.367,
+    "end": 514.667,
+    "score": 0.737
+   },
+   {
+    "text": "semua",
+    "start": 514.767,
+    "end": 515.188,
+    "score": 0.734
+   },
+   {
+    "text": "orang",
+    "start": 515.348,
+    "end": 515.668,
+    "score": 0.995
+   },
+   {
+    "text": "yang",
+    "start": 515.848,
+    "end": 515.988,
+    "score": 0.979
+   },
+   {
+    "text": "ada",
+    "start": 516.048,
+    "end": 516.229,
+    "score": 0.969
+   },
+   {
+    "text": "penyakit",
+    "start": 516.349,
+    "end": 516.669,
+    "score": 0.879
+   },
+   {
+    "text": "mental",
+    "start": 516.709,
+    "end": 517.089,
+    "score": 0.851
+   },
+   {
+    "text": "ni",
+    "start": 517.149,
+    "end": 517.249,
+    "score": 0.837
+   },
+   {
+    "text": "ataupun",
+    "start": 517.77,
+    "end": 517.95,
+    "score": 0.033
+   }
+  ]
+ },
+ "D1b": {
+  "hyp": "semua penyakit mental ada dia punya illness|ilnes trajectory|trejektori dia.",
+  "score": 0.877,
+  "words": [
+   {
+    "text": "semua",
+    "start": 518.251,
+    "end": 518.671,
+    "score": 0.991
+   },
+   {
+    "text": "penyakit",
+    "start": 519.172,
+    "end": 519.593,
+    "score": 0.985
+   },
+   {
+    "text": "mental",
+    "start": 519.633,
+    "end": 520.054,
+    "score": 0.91
+   },
+   {
+    "text": "ada",
+    "start": 520.635,
+    "end": 520.855,
+    "score": 0.986
+   },
+   {
+    "text": "dia",
+    "start": 520.995,
+    "end": 521.155,
+    "score": 0.962
+   },
+   {
+    "text": "punya",
+    "start": 521.256,
+    "end": 521.576,
+    "score": 0.916
+   },
+   {
+    "text": "illness",
+    "start": 522.458,
+    "end": 522.878,
+    "score": 0.849
+   },
+   {
+    "text": "trajectory",
+    "start": 522.979,
+    "end": 523.519,
+    "score": 0.787
+   },
+   {
+    "text": "dia.",
+    "start": 523.62,
+    "end": 523.72,
+    "score": 0.417
+   }
+  ]
+ },
+ "D2": {
+  "hyp": "Maksudnya perjalanan kehidupan mereka berbeza-beza berbanding pesakit, berbanding penyakit yang mereka alami.",
+  "score": 0.882,
+  "words": [
+   {
+    "text": "Maksudnya",
+    "start": 523.82,
+    "end": 524.202,
+    "score": 0.886
+   },
+   {
+    "text": "perjalanan",
+    "start": 524.282,
+    "end": 524.924,
+    "score": 0.994
+   },
+   {
+    "text": "kehidupan",
+    "start": 525.105,
+    "end": 525.607,
+    "score": 0.995
+   },
+   {
+    "text": "mereka",
+    "start": 525.627,
+    "end": 525.908,
+    "score": 0.996
+   },
+   {
+    "text": "berbeza-beza",
+    "start": 525.968,
+    "end": 526.57,
+    "score": 0.95
+   },
+   {
+    "text": "berbanding",
+    "start": 526.65,
+    "end": 527.032,
+    "score": 0.664
+   },
+   {
+    "text": "pesakit,",
+    "start": 527.072,
+    "end": 527.534,
+    "score": 0.855
+   },
+   {
+    "text": "berbanding",
+    "start": 527.714,
+    "end": 528.136,
+    "score": 0.902
+   },
+   {
+    "text": "penyakit",
+    "start": 528.176,
+    "end": 528.597,
+    "score": 0.959
+   },
+   {
+    "text": "yang",
+    "start": 528.658,
+    "end": 528.778,
+    "score": 0.901
+   },
+   {
+    "text": "mereka",
+    "start": 528.778,
+    "end": 529.039,
+    "score": 0.911
+   },
+   {
+    "text": "alami.",
+    "start": 529.099,
+    "end": 529.3,
+    "score": 0.428
+   }
+  ]
+ },
+ "D3": {
+  "hyp": "Contoh macam kemurungan. Kemurungan ni selalunya doktor akan|kan ekses doktor akan|kan nilai mereka, sama ada, adakah tahap keterukan dia tu, boleh kata sama ada dia mild,|maild moderate|moderet ataupun severe.|sevier",
+  "score": 0.873,
+  "words": [
+   {
+    "text": "Contoh",
+    "start": 530.182,
+    "end": 530.682,
+    "score": 0.964
+   },
+   {
+    "text": "macam",
+    "start": 530.762,
+    "end": 531.003,
+    "score": 0.9
+   },
+   {
+    "text": "kemurungan.",
+    "start": 531.083,
+    "end": 531.584,
+    "score": 0.995
+   },
+   {
+    "text": "Kemurungan",
+    "start": 531.904,
+    "end": 532.345,
+    "score": 0.984
+   },
+   {
+    "text": "ni",
+    "start": 532.365,
+    "end": 532.425,
+    "score": 0.7
+   },
+   {
+    "text": "selalunya",
+    "start": 532.485,
+    "end": 532.806,
+    "score": 0.952
+   },
+   {
+    "text": "doktor",
+    "start": 532.846,
+    "end": 533.126,
+    "score": 0.506
+   },
+   {
+    "text": "akan",
+    "start": 533.186,
+    "end": 533.307,
+    "score": 0.981
+   },
+   {
+    "text": "ekses",
+    "start": 533.527,
+    "end": 533.908,
+    "score": 0.962
+   },
+   {
+    "text": "doktor",
+    "start": 534.048,
+    "end": 534.308,
+    "score": 0.501
+   },
+   {
+    "text": "akan",
+    "start": 534.368,
+    "end": 534.488,
+    "score": 0.982
+   },
+   {
+    "text": "nilai",
+    "start": 534.569,
+    "end": 534.989,
+    "score": 0.992
+   },
+   {
+    "text": "mereka,",
+    "start": 535.049,
+    "end": 535.35,
+    "score": 0.999
+   },
+   {
+    "text": "sama",
+    "start": 535.43,
+    "end": 535.59,
+    "score": 0.998
+   },
+   {
+    "text": "ada,",
+    "start": 535.65,
+    "end": 535.811,
+    "score": 0.996
+   },
+   {
+    "text": "adakah",
+    "start": 536.291,
+    "end": 536.612,
+    "score": 0.994
+   },
+   {
+    "text": "tahap",
+    "start": 536.732,
+    "end": 537.153,
+    "score": 0.914
+   },
+   {
+    "text": "keterukan",
+    "start": 537.433,
+    "end": 538.014,
+    "score": 0.988
+   },
+   {
+    "text": "dia",
+    "start": 538.054,
+    "end": 538.154,
+    "score": 0.906
+   },
+   {
+    "text": "tu,",
+    "start": 538.194,
+    "end": 538.274,
+    "score": 0.983
+   },
+   {
+    "text": "boleh",
+    "start": 538.735,
+    "end": 538.895,
+    "score": 0.276
+   },
+   {
+    "text": "kata",
+    "start": 538.915,
+    "end": 539.136,
+    "score": 0.716
+   },
+   {
+    "text": "sama",
+    "start": 539.196,
+    "end": 539.336,
+    "score": 0.992
+   },
+   {
+    "text": "ada",
+    "start": 539.416,
+    "end": 539.536,
+    "score": 0.987
+   },
+   {
+    "text": "dia",
+    "start": 539.597,
+    "end": 539.717,
+    "score": 0.92
+   },
+   {
+    "text": "mild,",
+    "start": 539.877,
+    "end": 540.218,
+    "score": 0.686
+   },
+   {
+    "text": "moderate",
+    "start": 540.418,
+    "end": 540.819,
+    "score": 0.819
+   },
+   {
+    "text": "ataupun",
+    "start": 540.899,
+    "end": 541.239,
+    "score": 0.987
+   },
+   {
+    "text": "severe.",
+    "start": 541.279,
+    "end": 541.64,
+    "score": 0.639
+   }
+  ]
+ },
+ "D4": {
+  "hyp": "Kalau mild|maild itu ringan, kemungkinan besar doktor tak bagi ubat pun. Kita hanya ajar pengurusan stres, pengurusan emosi ataupun buat terapi-terapi yang tertentu. amalan kendiri ya betul",
+  "score": 0.85,
+  "words": [
+   {
+    "text": "Kalau",
+    "start": 542.421,
+    "end": 542.602,
+    "score": 0.611
+   },
+   {
+    "text": "mild",
+    "start": 542.722,
+    "end": 542.942,
+    "score": 0.744
+   },
+   {
+    "text": "itu",
+    "start": 542.942,
+    "end": 543.023,
+    "score": 0.625
+   },
+   {
+    "text": "ringan,",
+    "start": 543.103,
+    "end": 543.443,
+    "score": 0.951
+   },
+   {
+    "text": "kemungkinan",
+    "start": 543.584,
+    "end": 543.984,
+    "score": 0.912
+   },
+   {
+    "text": "besar",
+    "start": 544.024,
+    "end": 544.245,
+    "score": 0.829
+   },
+   {
+    "text": "doktor",
+    "start": 544.265,
+    "end": 544.485,
+    "score": 0.555
+   },
+   {
+    "text": "tak",
+    "start": 544.505,
+    "end": 544.585,
+    "score": 0.862
+   },
+   {
+    "text": "bagi",
+    "start": 544.606,
+    "end": 544.766,
+    "score": 0.992
+   },
+   {
+    "text": "ubat",
+    "start": 544.826,
+    "end": 545.006,
+    "score": 0.995
+   },
+   {
+    "text": "pun.",
+    "start": 545.066,
+    "end": 545.247,
+    "score": 0.768
+   },
+   {
+    "text": "Kita",
+    "start": 545.567,
+    "end": 545.808,
+    "score": 0.997
+   },
+   {
+    "text": "hanya",
+    "start": 545.868,
+    "end": 546.108,
+    "score": 0.959
+   },
+   {
+    "text": "ajar",
+    "start": 546.209,
+    "end": 546.529,
+    "score": 0.812
+   },
+   {
+    "text": "pengurusan",
+    "start": 546.629,
+    "end": 547.07,
+    "score": 0.977
+   },
+   {
+    "text": "stres,",
+    "start": 547.13,
+    "end": 547.611,
+    "score": 0.995
+   },
+   {
+    "text": "pengurusan",
+    "start": 547.691,
+    "end": 548.092,
+    "score": 0.969
+   },
+   {
+    "text": "emosi",
+    "start": 548.152,
+    "end": 548.513,
+    "score": 0.99
+   },
+   {
+    "text": "ataupun",
+    "start": 549.154,
+    "end": 549.475,
+    "score": 0.707
+   },
+   {
+    "text": "buat",
+    "start": 549.515,
+    "end": 549.655,
+    "score": 0.973
+   },
+   {
+    "text": "terapi-terapi",
+    "start": 549.695,
+    "end": 550.296,
+    "score": 0.932
+   },
+   {
+    "text": "yang",
+    "start": 550.336,
+    "end": 550.436,
+    "score": 0.288
+   },
+   {
+    "text": "tertentu.",
+    "start": 550.436,
+    "end": 550.817,
+    "score": 0.931
+   },
+   {
+    "text": "amalan",
+    "start": 550.978,
+    "end": 551.258,
+    "score": 0.702
+   },
+   {
+    "text": "kendiri",
+    "start": 551.298,
+    "end": 551.619,
+    "score": 0.86
+   },
+   {
+    "text": "ya",
+    "start": 551.859,
+    "end": 551.919,
+    "score": 0.958
+   },
+   {
+    "text": "betul",
+    "start": 552.08,
+    "end": 552.3,
+    "score": 0.631
+   }
+  ]
+ },
+ "D5": {
+  "hyp": "And|en then|den Kalau macam moderate|moderet to|tu severe|sevier tu, mungkin kita memerlukan ubat antidepressant|antidipresen untuk bantu mereka pulih. lah Dan mereka mestilah patuh kepada ubat yang telah diberikan. lah",
+  "score": 0.884,
+  "words": [
+   {
+    "text": "And",
+    "start": 552.861,
+    "end": 552.941,
+    "score": 0.198
+   },
+   {
+    "text": "then",
+    "start": 552.961,
+    "end": 553.101,
+    "score": 0.432
+   },
+   {
+    "text": "Kalau",
+    "start": 553.361,
+    "end": 553.542,
+    "score": 0.661
+   },
+   {
+    "text": "macam",
+    "start": 553.562,
+    "end": 553.782,
+    "score": 0.942
+   },
+   {
+    "text": "moderate",
+    "start": 553.822,
+    "end": 554.142,
+    "score": 0.658
+   },
+   {
+    "text": "to",
+    "start": 554.182,
+    "end": 554.242,
+    "score": 0.961
+   },
+   {
+    "text": "severe",
+    "start": 554.302,
+    "end": 554.663,
+    "score": 0.634
+   },
+   {
+    "text": "tu,",
+    "start": 554.703,
+    "end": 554.783,
+    "score": 0.984
+   },
+   {
+    "text": "mungkin",
+    "start": 554.903,
+    "end": 555.143,
+    "score": 0.998
+   },
+   {
+    "text": "kita",
+    "start": 555.183,
+    "end": 555.344,
+    "score": 0.996
+   },
+   {
+    "text": "memerlukan",
+    "start": 555.384,
+    "end": 555.904,
+    "score": 0.982
+   },
+   {
+    "text": "ubat",
+    "start": 556.105,
+    "end": 556.365,
+    "score": 0.908
+   },
+   {
+    "text": "antidepressant",
+    "start": 556.605,
+    "end": 557.346,
+    "score": 0.781
+   },
+   {
+    "text": "untuk",
+    "start": 557.406,
+    "end": 557.586,
+    "score": 0.995
+   },
+   {
+    "text": "bantu",
+    "start": 557.606,
+    "end": 557.867,
+    "score": 0.998
+   },
+   {
+    "text": "mereka",
+    "start": 557.907,
+    "end": 558.127,
+    "score": 0.997
+   },
+   {
+    "text": "pulih.",
+    "start": 558.187,
+    "end": 558.467,
+    "score": 0.986
+   },
+   {
+    "text": "lah",
+    "start": 558.507,
+    "end": 558.607,
+    "score": 0.973
+   },
+   {
+    "text": "Dan",
+    "start": 558.647,
+    "end": 558.748,
+    "score": 0.917
+   },
+   {
+    "text": "mereka",
+    "start": 558.748,
+    "end": 558.968,
+    "score": 0.973
+   },
+   {
+    "text": "mestilah",
+    "start": 559.028,
+    "end": 559.328,
+    "score": 0.881
+   },
+   {
+    "text": "patuh",
+    "start": 559.368,
+    "end": 559.669,
+    "score": 0.976
+   },
+   {
+    "text": "kepada",
+    "start": 559.689,
+    "end": 559.929,
+    "score": 0.993
+   },
+   {
+    "text": "ubat",
+    "start": 559.989,
+    "end": 560.149,
+    "score": 0.903
+   },
+   {
+    "text": "yang",
+    "start": 560.149,
+    "end": 560.229,
+    "score": 0.768
+   },
+   {
+    "text": "telah",
+    "start": 560.249,
+    "end": 560.389,
+    "score": 0.902
+   },
+   {
+    "text": "diberikan.",
+    "start": 560.409,
+    "end": 560.75,
+    "score": 0.989
+   },
+   {
+    "text": "lah",
+    "start": 560.77,
+    "end": 560.85,
+    "score": 0.96
+   }
+  ]
+ },
+ "D6": {
+  "hyp": "Sebab ubat antidepressant|antidipresen ni, efek dia bukanlah kita ambil terus, dia terus okey emosi tu. Tidak. Sebab dia memerlukan jangka masa panjang sikit, kira-kira 2|dua hingga 6|enam minggu. sebenarnya",
+  "score": 0.815,
+  "words": [
+   {
+    "text": "Sebab",
+    "start": 560.89,
+    "end": 561.05,
+    "score": 0.878
+   },
+   {
+    "text": "ubat",
+    "start": 561.09,
+    "end": 561.311,
+    "score": 0.978
+   },
+   {
+    "text": "antidepressant",
+    "start": 561.671,
+    "end": 562.291,
+    "score": 0.746
+   },
+   {
+    "text": "ni,",
+    "start": 562.311,
+    "end": 562.412,
+    "score": 0.986
+   },
+   {
+    "text": "efek",
+    "start": 562.532,
+    "end": 562.832,
+    "score": 0.812
+   },
+   {
+    "text": "dia",
+    "start": 562.872,
+    "end": 562.992,
+    "score": 0.962
+   },
+   {
+    "text": "bukanlah",
+    "start": 563.092,
+    "end": 563.393,
+    "score": 0.648
+   },
+   {
+    "text": "kita",
+    "start": 563.413,
+    "end": 563.593,
+    "score": 0.988
+   },
+   {
+    "text": "ambil",
+    "start": 563.673,
+    "end": 563.933,
+    "score": 0.756
+   },
+   {
+    "text": "terus,",
+    "start": 563.973,
+    "end": 564.213,
+    "score": 0.941
+   },
+   {
+    "text": "dia",
+    "start": 564.974,
+    "end": 565.054,
+    "score": 0.777
+   },
+   {
+    "text": "terus",
+    "start": 565.094,
+    "end": 565.314,
+    "score": 0.968
+   },
+   {
+    "text": "okey",
+    "start": 565.555,
+    "end": 565.835,
+    "score": 0.712
+   },
+   {
+    "text": "emosi",
+    "start": 565.955,
+    "end": 566.255,
+    "score": 0.966
+   },
+   {
+    "text": "tu.",
+    "start": 566.315,
+    "end": 566.375,
+    "score": 0.202
+   },
+   {
+    "text": "Tidak.",
+    "start": 566.415,
+    "end": 566.676,
+    "score": 0.971
+   },
+   {
+    "text": "Sebab",
+    "start": 566.976,
+    "end": 567.136,
+    "score": 0.956
+   },
+   {
+    "text": "dia",
+    "start": 567.176,
+    "end": 567.296,
+    "score": 0.985
+   },
+   {
+    "text": "memerlukan",
+    "start": 567.536,
+    "end": 567.997,
+    "score": 0.966
+   },
+   {
+    "text": "jangka",
+    "start": 568.037,
+    "end": 568.217,
+    "score": 0.655
+   },
+   {
+    "text": "masa",
+    "start": 568.257,
+    "end": 568.417,
+    "score": 0.994
+   },
+   {
+    "text": "panjang",
+    "start": 568.457,
+    "end": 568.838,
+    "score": 0.988
+   },
+   {
+    "text": "sikit,",
+    "start": 568.878,
+    "end": 569.098,
+    "score": 0.605
+   },
+   {
+    "text": "kira-kira",
+    "start": 569.498,
+    "end": 569.899,
+    "score": 0.972
+   },
+   {
+    "text": "2",
+    "start": 569.979,
+    "end": 570.139,
+    "score": 0.7
+   },
+   {
+    "text": "hingga",
+    "start": 570.199,
+    "end": 570.379,
+    "score": 0.767
+   },
+   {
+    "text": "6",
+    "start": 570.439,
+    "end": 570.579,
+    "score": 0.426
+   },
+   {
+    "text": "minggu.",
+    "start": 570.599,
+    "end": 570.9,
+    "score": 0.916
+   },
+   {
+    "text": "sebenarnya",
+    "start": 571.02,
+    "end": 571.3,
+    "score": 0.469
+   }
+  ]
+ },
+ "D7": {
+  "hyp": "Dan kalau macam severe|sevier tu, mungkin lebih lama lah dia punya pemulihan tu, itu ka kal kalau kemurungan.",
+  "score": 0.831,
+  "words": [
+   {
+    "text": "Dan",
+    "start": 572.321,
+    "end": 572.462,
+    "score": 0.882
+   },
+   {
+    "text": "kalau",
+    "start": 573.643,
+    "end": 573.843,
+    "score": 0.56
+   },
+   {
+    "text": "macam",
+    "start": 573.843,
+    "end": 574.024,
+    "score": 0.677
+   },
+   {
+    "text": "severe",
+    "start": 574.044,
+    "end": 574.484,
+    "score": 0.596
+   },
+   {
+    "text": "tu,",
+    "start": 574.564,
+    "end": 574.624,
+    "score": 0.974
+   },
+   {
+    "text": "mungkin",
+    "start": 575.526,
+    "end": 575.786,
+    "score": 0.979
+   },
+   {
+    "text": "lebih",
+    "start": 575.826,
+    "end": 576.026,
+    "score": 0.996
+   },
+   {
+    "text": "lama",
+    "start": 576.086,
+    "end": 576.367,
+    "score": 0.99
+   },
+   {
+    "text": "lah",
+    "start": 576.507,
+    "end": 576.627,
+    "score": 0.968
+   },
+   {
+    "text": "dia",
+    "start": 576.727,
+    "end": 576.847,
+    "score": 0.985
+   },
+   {
+    "text": "punya",
+    "start": 576.887,
+    "end": 577.128,
+    "score": 0.944
+   },
+   {
+    "text": "pemulihan",
+    "start": 577.488,
+    "end": 577.929,
+    "score": 0.967
+   },
+   {
+    "text": "tu,",
+    "start": 577.949,
+    "end": 578.009,
+    "score": 0.912
+   },
+   {
+    "text": "itu",
+    "start": 578.069,
+    "end": 578.149,
+    "score": 0.737
+   },
+   {
+    "text": "ka",
+    "start": 578.209,
+    "end": 578.269,
+    "score": 0.906
+   },
+   {
+    "text": "kal",
+    "start": 578.349,
+    "end": 578.449,
+    "score": 0.779
+   },
+   {
+    "text": "kalau",
+    "start": 578.509,
+    "end": 578.71,
+    "score": 0.632
+   },
+   {
+    "text": "kemurungan.",
+    "start": 578.75,
+    "end": 579.05,
+    "score": 0.738
+   }
+  ]
+ },
+ "D8": {
+  "hyp": "Kalau anxiety|enzaiti pula, kita akan lebih fokus kepada terapi. Terapi tu maksudnya macam kita ajar mereka pengurusan stres, macam mana nak mengendalikan anxiety,|enzaiti mengendalikan panik, macam mana nak nak bertenang dalam situasi yang genting. kan itu anxiety|enzaiti",
+  "score": 0.911,
+  "words": [
+   {
+    "text": "Kalau",
+    "start": 579.18,
+    "end": 579.421,
+    "score": 0.936
+   },
+   {
+    "text": "anxiety",
+    "start": 579.801,
+    "end": 580.202,
+    "score": 0.887
+   },
+   {
+    "text": "pula,",
+    "start": 580.262,
+    "end": 580.422,
+    "score": 0.699
+   },
+   {
+    "text": "kita",
+    "start": 581.203,
+    "end": 581.443,
+    "score": 0.979
+   },
+   {
+    "text": "akan",
+    "start": 581.503,
+    "end": 581.643,
+    "score": 0.994
+   },
+   {
+    "text": "lebih",
+    "start": 581.683,
+    "end": 581.884,
+    "score": 0.996
+   },
+   {
+    "text": "fokus",
+    "start": 581.904,
+    "end": 582.264,
+    "score": 0.976
+   },
+   {
+    "text": "kepada",
+    "start": 582.464,
+    "end": 582.745,
+    "score": 0.996
+   },
+   {
+    "text": "terapi.",
+    "start": 582.805,
+    "end": 583.205,
+    "score": 0.98
+   },
+   {
+    "text": "Terapi",
+    "start": 583.666,
+    "end": 583.966,
+    "score": 0.977
+   },
+   {
+    "text": "tu",
+    "start": 584.046,
+    "end": 584.107,
+    "score": 0.987
+   },
+   {
+    "text": "maksudnya",
+    "start": 584.147,
+    "end": 584.507,
+    "score": 0.971
+   },
+   {
+    "text": "macam",
+    "start": 584.547,
+    "end": 584.807,
+    "score": 0.972
+   },
+   {
+    "text": "kita",
+    "start": 584.847,
+    "end": 585.028,
+    "score": 0.994
+   },
+   {
+    "text": "ajar",
+    "start": 585.108,
+    "end": 585.388,
+    "score": 0.749
+   },
+   {
+    "text": "mereka",
+    "start": 585.568,
+    "end": 585.929,
+    "score": 0.996
+   },
+   {
+    "text": "pengurusan",
+    "start": 586.069,
+    "end": 586.449,
+    "score": 0.976
+   },
+   {
+    "text": "stres,",
+    "start": 586.49,
+    "end": 586.85,
+    "score": 0.978
+   },
+   {
+    "text": "macam",
+    "start": 587.13,
+    "end": 587.291,
+    "score": 0.921
+   },
+   {
+    "text": "mana",
+    "start": 587.311,
+    "end": 587.411,
+    "score": 0.824
+   },
+   {
+    "text": "nak",
+    "start": 587.451,
+    "end": 587.551,
+    "score": 0.913
+   },
+   {
+    "text": "mengendalikan",
+    "start": 587.571,
+    "end": 588.172,
+    "score": 0.859
+   },
+   {
+    "text": "anxiety,",
+    "start": 588.212,
+    "end": 588.652,
+    "score": 0.928
+   },
+   {
+    "text": "mengendalikan",
+    "start": 588.853,
+    "end": 589.413,
+    "score": 0.851
+   },
+   {
+    "text": "panik,",
+    "start": 589.453,
+    "end": 589.834,
+    "score": 0.791
+   },
+   {
+    "text": "macam",
+    "start": 590.655,
+    "end": 590.835,
+    "score": 0.767
+   },
+   {
+    "text": "mana",
+    "start": 590.855,
+    "end": 591.015,
+    "score": 0.752
+   },
+   {
+    "text": "nak",
+    "start": 591.095,
+    "end": 591.216,
+    "score": 0.716
+   },
+   {
+    "text": "nak",
+    "start": 591.336,
+    "end": 591.436,
+    "score": 0.932
+   },
+   {
+    "text": "bertenang",
+    "start": 591.476,
+    "end": 592.037,
+    "score": 0.976
+   },
+   {
+    "text": "dalam",
+    "start": 592.097,
+    "end": 592.277,
+    "score": 0.965
+   },
+   {
+    "text": "situasi",
+    "start": 592.317,
+    "end": 592.798,
+    "score": 0.997
+   },
+   {
+    "text": "yang",
+    "start": 592.878,
+    "end": 592.978,
+    "score": 0.984
+   },
+   {
+    "text": "genting.",
+    "start": 593.018,
+    "end": 593.478,
+    "score": 0.873
+   },
+   {
+    "text": "kan",
+    "start": 593.478,
+    "end": 593.659,
+    "score": 0.567
+   },
+   {
+    "text": "itu",
+    "start": 594.079,
+    "end": 594.219,
+    "score": 0.746
+   },
+   {
+    "text": "anxiety",
+    "start": 594.279,
+    "end": 594.62,
+    "score": 0.933
+   }
+  ]
+ },
+ "D9": {
+  "hyp": "Dan ada juga patient-patient|pesyenpesyen anxiety|enzaiti yang memerlukan rawatan ubat-ubatan. lah dan kita akan mempunyai pemantauan yang lebih lanjut lah",
+  "score": 0.751,
+  "words": [
+   {
+    "text": "Dan",
+    "start": 594.841,
+    "end": 594.941,
+    "score": 0.934
+   },
+   {
+    "text": "ada",
+    "start": 595.001,
+    "end": 595.122,
+    "score": 0.976
+   },
+   {
+    "text": "juga",
+    "start": 595.142,
+    "end": 595.302,
+    "score": 0.982
+   },
+   {
+    "text": "patient-patient",
+    "start": 595.443,
+    "end": 595.824,
+    "score": 0.377
+   },
+   {
+    "text": "anxiety",
+    "start": 595.864,
+    "end": 596.225,
+    "score": 0.86
+   },
+   {
+    "text": "yang",
+    "start": 596.606,
+    "end": 596.706,
+    "score": 0.983
+   },
+   {
+    "text": "memerlukan",
+    "start": 596.726,
+    "end": 597.087,
+    "score": 0.844
+   },
+   {
+    "text": "rawatan",
+    "start": 597.108,
+    "end": 597.368,
+    "score": 0.818
+   },
+   {
+    "text": "ubat-ubatan.",
+    "start": 597.388,
+    "end": 597.89,
+    "score": 0.822
+   },
+   {
+    "text": "lah",
+    "start": 597.93,
+    "end": 598.03,
+    "score": 0.979
+   },
+   {
+    "text": "dan",
+    "start": 598.231,
+    "end": 598.331,
+    "score": 0.982
+   },
+   {
+    "text": "kita",
+    "start": 598.371,
+    "end": 598.532,
+    "score": 0.988
+   },
+   {
+    "text": "akan",
+    "start": 598.572,
+    "end": 598.712,
+    "score": 0.658
+   },
+   {
+    "text": "mempunyai",
+    "start": 598.772,
+    "end": 599.555,
+    "score": 0.313
+   },
+   {
+    "text": "pemantauan",
+    "start": 600.397,
+    "end": 600.818,
+    "score": 0.81
+   },
+   {
+    "text": "yang",
+    "start": 600.838,
+    "end": 600.919,
+    "score": 0.412
+   },
+   {
+    "text": "lebih",
+    "start": 600.919,
+    "end": 601.039,
+    "score": 0.744
+   },
+   {
+    "text": "lanjut",
+    "start": 601.059,
+    "end": 601.26,
+    "score": 0.85
+   },
+   {
+    "text": "lah",
+    "start": 601.28,
+    "end": 601.36,
+    "score": 0.976
+   }
+  ]
+ },
+ "D10": {
+  "hyp": "And|en then|den Kalau macam bipolar|baipolar ni pula, * bipolar|baipolar ni dia berbeza sikit daripada kemurungan, anxiety,|enzaiti sebab bipolar|baipolar ni seseorang itu dia akan * ada fasa daripada kita kata fasa mania,|menia",
+  "score": 0.855,
+  "words": [
+   {
+    "text": "And",
+    "start": 601.8,
+    "end": 601.881,
+    "score": 0.683
+   },
+   {
+    "text": "then",
+    "start": 601.881,
+    "end": 602.041,
+    "score": 0.539
+   },
+   {
+    "text": "Kalau",
+    "start": 602.181,
+    "end": 602.321,
+    "score": 0.783
+   },
+   {
+    "text": "macam",
+    "start": 602.341,
+    "end": 602.521,
+    "score": 0.929
+   },
+   {
+    "text": "bipolar",
+    "start": 602.541,
+    "end": 603.002,
+    "score": 0.802
+   },
+   {
+    "text": "ni",
+    "start": 603.102,
+    "end": 603.142,
+    "score": 0.645
+   },
+   {
+    "text": "pula,",
+    "start": 603.182,
+    "end": 603.342,
+    "score": 0.948
+   },
+   {
+    "text": "*",
+    "start": 603.342,
+    "end": 603.802,
+    "score": 1.0
+   },
+   {
+    "text": "bipolar",
+    "start": 603.802,
+    "end": 604.163,
+    "score": 0.808
+   },
+   {
+    "text": "ni",
+    "start": 604.183,
+    "end": 604.243,
+    "score": 0.99
+   },
+   {
+    "text": "dia",
+    "start": 604.283,
+    "end": 604.343,
+    "score": 0.483
+   },
+   {
+    "text": "berbeza",
+    "start": 604.363,
+    "end": 604.703,
+    "score": 0.882
+   },
+   {
+    "text": "sikit",
+    "start": 604.783,
+    "end": 604.964,
+    "score": 0.544
+   },
+   {
+    "text": "daripada",
+    "start": 604.984,
+    "end": 605.264,
+    "score": 0.986
+   },
+   {
+    "text": "kemurungan,",
+    "start": 605.284,
+    "end": 605.624,
+    "score": 0.941
+   },
+   {
+    "text": "anxiety,",
+    "start": 605.664,
+    "end": 605.985,
+    "score": 0.767
+   },
+   {
+    "text": "sebab",
+    "start": 606.045,
+    "end": 606.225,
+    "score": 0.994
+   },
+   {
+    "text": "bipolar",
+    "start": 606.265,
+    "end": 606.665,
+    "score": 0.822
+   },
+   {
+    "text": "ni",
+    "start": 606.705,
+    "end": 606.785,
+    "score": 0.867
+   },
+   {
+    "text": "seseorang",
+    "start": 606.825,
+    "end": 607.186,
+    "score": 0.868
+   },
+   {
+    "text": "itu",
+    "start": 607.206,
+    "end": 607.366,
+    "score": 0.976
+   },
+   {
+    "text": "dia",
+    "start": 607.486,
+    "end": 607.706,
+    "score": 0.987
+   },
+   {
+    "text": "akan",
+    "start": 608.247,
+    "end": 608.547,
+    "score": 0.993
+   },
+   {
+    "text": "*",
+    "start": 608.547,
+    "end": 609.268,
+    "score": 1.0
+   },
+   {
+    "text": "ada",
+    "start": 609.268,
+    "end": 609.428,
+    "score": 0.99
+   },
+   {
+    "text": "fasa",
+    "start": 609.528,
+    "end": 609.848,
+    "score": 0.993
+   },
+   {
+    "text": "daripada",
+    "start": 609.988,
+    "end": 610.369,
+    "score": 0.608
+   },
+   {
+    "text": "kita",
+    "start": 610.489,
+    "end": 610.629,
+    "score": 0.907
+   },
+   {
+    "text": "kata",
+    "start": 610.669,
+    "end": 610.829,
+    "score": 0.962
+   },
+   {
+    "text": "fasa",
+    "start": 610.929,
+    "end": 611.13,
+    "score": 0.989
+   },
+   {
+    "text": "mania,",
+    "start": 611.19,
+    "end": 611.49,
+    "score": 0.984
+   }
+  ]
+ },
+ "D11": {
+  "hyp": "mania|menia di mana dia gembira yang berlebih-lebihan sampai tahap tidur dia jadi terganggu, tenaga dia jadi berlebih-lebihan, idea dia datang mencurah-curah, dia rasa macam nak marah.",
+  "score": 0.895,
+  "words": [
+   {
+    "text": "mania",
+    "start": 611.65,
+    "end": 611.95,
+    "score": 0.967
+   },
+   {
+    "text": "di",
+    "start": 612.631,
+    "end": 612.691,
+    "score": 0.998
+   },
+   {
+    "text": "mana",
+    "start": 612.751,
+    "end": 612.951,
+    "score": 0.952
+   },
+   {
+    "text": "dia",
+    "start": 613.072,
+    "end": 613.212,
+    "score": 0.999
+   },
+   {
+    "text": "gembira",
+    "start": 613.292,
+    "end": 613.692,
+    "score": 0.997
+   },
+   {
+    "text": "yang",
+    "start": 613.772,
+    "end": 613.872,
+    "score": 0.925
+   },
+   {
+    "text": "berlebih-lebihan",
+    "start": 613.872,
+    "end": 614.533,
+    "score": 0.985
+   },
+   {
+    "text": "sampai",
+    "start": 614.733,
+    "end": 614.973,
+    "score": 0.964
+   },
+   {
+    "text": "tahap",
+    "start": 615.013,
+    "end": 615.254,
+    "score": 0.973
+   },
+   {
+    "text": "tidur",
+    "start": 615.594,
+    "end": 615.894,
+    "score": 0.73
+   },
+   {
+    "text": "dia",
+    "start": 615.894,
+    "end": 615.974,
+    "score": 0.68
+   },
+   {
+    "text": "jadi",
+    "start": 615.994,
+    "end": 616.114,
+    "score": 0.984
+   },
+   {
+    "text": "terganggu,",
+    "start": 616.154,
+    "end": 616.535,
+    "score": 0.96
+   },
+   {
+    "text": "tenaga",
+    "start": 616.775,
+    "end": 617.175,
+    "score": 0.998
+   },
+   {
+    "text": "dia",
+    "start": 617.255,
+    "end": 617.336,
+    "score": 0.721
+   },
+   {
+    "text": "jadi",
+    "start": 617.336,
+    "end": 617.496,
+    "score": 0.933
+   },
+   {
+    "text": "berlebih-lebihan,",
+    "start": 617.536,
+    "end": 618.517,
+    "score": 0.997
+   },
+   {
+    "text": "idea",
+    "start": 619.057,
+    "end": 619.297,
+    "score": 0.716
+   },
+   {
+    "text": "dia",
+    "start": 619.337,
+    "end": 619.397,
+    "score": 0.46
+   },
+   {
+    "text": "datang",
+    "start": 619.438,
+    "end": 619.638,
+    "score": 0.539
+   },
+   {
+    "text": "mencurah-curah,",
+    "start": 619.638,
+    "end": 620.358,
+    "score": 0.819
+   },
+   {
+    "text": "dia",
+    "start": 620.438,
+    "end": 620.519,
+    "score": 0.828
+   },
+   {
+    "text": "rasa",
+    "start": 620.559,
+    "end": 620.819,
+    "score": 0.873
+   },
+   {
+    "text": "macam",
+    "start": 620.859,
+    "end": 621.119,
+    "score": 0.828
+   },
+   {
+    "text": "nak",
+    "start": 621.159,
+    "end": 621.279,
+    "score": 0.873
+   },
+   {
+    "text": "marah.",
+    "start": 621.299,
+    "end": 621.82,
+    "score": 0.992
+   }
+  ]
+ },
+ "D12": {
+  "hyp": "Lepas tu bila dah sampai tahap tu, tiba-tiba dalam satu fasa tu kemurungan pula. Dia turun ke bawah, jadi kemurungan pula. Itu bipolar.|baipolar",
+  "score": 0.916,
+  "words": [
+   {
+    "text": "Lepas",
+    "start": 622.582,
+    "end": 622.802,
+    "score": 0.959
+   },
+   {
+    "text": "tu",
+    "start": 622.822,
+    "end": 622.903,
+    "score": 0.998
+   },
+   {
+    "text": "bila",
+    "start": 622.943,
+    "end": 623.103,
+    "score": 0.987
+   },
+   {
+    "text": "dah",
+    "start": 623.143,
+    "end": 623.243,
+    "score": 0.957
+   },
+   {
+    "text": "sampai",
+    "start": 623.284,
+    "end": 623.604,
+    "score": 0.999
+   },
+   {
+    "text": "tahap",
+    "start": 623.625,
+    "end": 623.845,
+    "score": 0.968
+   },
+   {
+    "text": "tu,",
+    "start": 623.865,
+    "end": 623.925,
+    "score": 0.993
+   },
+   {
+    "text": "tiba-tiba",
+    "start": 623.965,
+    "end": 624.326,
+    "score": 0.794
+   },
+   {
+    "text": "dalam",
+    "start": 624.387,
+    "end": 624.507,
+    "score": 0.403
+   },
+   {
+    "text": "satu",
+    "start": 624.527,
+    "end": 624.667,
+    "score": 0.995
+   },
+   {
+    "text": "fasa",
+    "start": 624.708,
+    "end": 624.968,
+    "score": 0.788
+   },
+   {
+    "text": "tu",
+    "start": 625.008,
+    "end": 625.089,
+    "score": 0.956
+   },
+   {
+    "text": "kemurungan",
+    "start": 625.59,
+    "end": 626.011,
+    "score": 0.988
+   },
+   {
+    "text": "pula.",
+    "start": 626.051,
+    "end": 626.172,
+    "score": 0.98
+   },
+   {
+    "text": "Dia",
+    "start": 626.613,
+    "end": 626.733,
+    "score": 0.662
+   },
+   {
+    "text": "turun",
+    "start": 626.733,
+    "end": 626.994,
+    "score": 0.999
+   },
+   {
+    "text": "ke",
+    "start": 627.114,
+    "end": 627.174,
+    "score": 0.995
+   },
+   {
+    "text": "bawah,",
+    "start": 627.214,
+    "end": 627.455,
+    "score": 0.994
+   },
+   {
+    "text": "jadi",
+    "start": 627.495,
+    "end": 627.636,
+    "score": 0.997
+   },
+   {
+    "text": "kemurungan",
+    "start": 627.656,
+    "end": 628.077,
+    "score": 0.99
+   },
+   {
+    "text": "pula.",
+    "start": 628.117,
+    "end": 628.257,
+    "score": 0.985
+   },
+   {
+    "text": "Itu",
+    "start": 628.498,
+    "end": 628.598,
+    "score": 0.997
+   },
+   {
+    "text": "bipolar.",
+    "start": 628.638,
+    "end": 629.08,
+    "score": 0.821
+   }
+  ]
+ },
+ "D13": {
+  "hyp": "bipolar|baipola a dan bipolar|baipolar ni Kita kena bagi mood|mud ubat mood|mud stabilizer|stebilaizer ubat mood|mud stabilizer|stebilaizer untuk menstabilkan dua pola emosi dia tu. sebenarnya",
+  "score": 0.747,
+  "words": [
+   {
+    "text": "bipolar",
+    "start": 629.711,
+    "end": 630.032,
+    "score": 0.499
+   },
+   {
+    "text": "a",
+    "start": 630.092,
+    "end": 630.112,
+    "score": 0.006
+   },
+   {
+    "text": "dan",
+    "start": 630.112,
+    "end": 630.212,
+    "score": 0.858
+   },
+   {
+    "text": "bipolar",
+    "start": 630.252,
+    "end": 630.713,
+    "score": 0.681
+   },
+   {
+    "text": "ni",
+    "start": 630.773,
+    "end": 630.853,
+    "score": 0.868
+   },
+   {
+    "text": "Kita",
+    "start": 631.414,
+    "end": 631.655,
+    "score": 0.974
+   },
+   {
+    "text": "kena",
+    "start": 631.715,
+    "end": 631.895,
+    "score": 0.961
+   },
+   {
+    "text": "bagi",
+    "start": 631.935,
+    "end": 632.176,
+    "score": 0.975
+   },
+   {
+    "text": "mood",
+    "start": 632.316,
+    "end": 632.477,
+    "score": 0.595
+   },
+   {
+    "text": "ubat",
+    "start": 633.358,
+    "end": 633.599,
+    "score": 0.861
+   },
+   {
+    "text": "mood",
+    "start": 633.739,
+    "end": 633.859,
+    "score": 0.719
+   },
+   {
+    "text": "stabilizer",
+    "start": 633.899,
+    "end": 634.5,
+    "score": 0.591
+   },
+   {
+    "text": "ubat",
+    "start": 635.322,
+    "end": 635.522,
+    "score": 0.075
+   },
+   {
+    "text": "mood",
+    "start": 635.563,
+    "end": 635.683,
+    "score": 0.247
+   },
+   {
+    "text": "stabilizer",
+    "start": 635.703,
+    "end": 636.184,
+    "score": 0.644
+   },
+   {
+    "text": "untuk",
+    "start": 636.284,
+    "end": 636.524,
+    "score": 0.959
+   },
+   {
+    "text": "menstabilkan",
+    "start": 636.544,
+    "end": 637.286,
+    "score": 0.938
+   },
+   {
+    "text": "dua",
+    "start": 637.366,
+    "end": 637.567,
+    "score": 0.971
+   },
+   {
+    "text": "pola",
+    "start": 637.687,
+    "end": 637.927,
+    "score": 0.987
+   },
+   {
+    "text": "emosi",
+    "start": 638.047,
+    "end": 638.388,
+    "score": 0.969
+   },
+   {
+    "text": "dia",
+    "start": 638.488,
+    "end": 638.568,
+    "score": 0.586
+   },
+   {
+    "text": "tu.",
+    "start": 638.609,
+    "end": 638.689,
+    "score": 0.902
+   },
+   {
+    "text": "sebenarnya",
+    "start": 638.829,
+    "end": 639.15,
+    "score": 0.841
+   }
+  ]
+ },
+ "D14": {
+  "hyp": "Dan kemungkinan ubat mood|mud stabilizer|stebilaizer itu diperlukan untuk jangka masa yang lebih panjang lah dan follow|folo up.|ap",
+  "score": 0.9,
+  "words": [
+   {
+    "text": "Dan",
+    "start": 639.53,
+    "end": 639.691,
+    "score": 0.998
+   },
+   {
+    "text": "kemungkinan",
+    "start": 639.811,
+    "end": 640.352,
+    "score": 0.921
+   },
+   {
+    "text": "ubat",
+    "start": 640.813,
+    "end": 640.993,
+    "score": 0.832
+   },
+   {
+    "text": "mood",
+    "start": 641.033,
+    "end": 641.113,
+    "score": 0.648
+   },
+   {
+    "text": "stabilizer",
+    "start": 641.133,
+    "end": 641.574,
+    "score": 0.77
+   },
+   {
+    "text": "itu",
+    "start": 641.614,
+    "end": 641.754,
+    "score": 0.97
+   },
+   {
+    "text": "diperlukan",
+    "start": 641.834,
+    "end": 642.315,
+    "score": 0.923
+   },
+   {
+    "text": "untuk",
+    "start": 642.355,
+    "end": 642.516,
+    "score": 0.985
+   },
+   {
+    "text": "jangka",
+    "start": 642.536,
+    "end": 642.796,
+    "score": 0.792
+   },
+   {
+    "text": "masa",
+    "start": 642.836,
+    "end": 643.057,
+    "score": 0.897
+   },
+   {
+    "text": "yang",
+    "start": 643.097,
+    "end": 643.197,
+    "score": 0.952
+   },
+   {
+    "text": "lebih",
+    "start": 643.217,
+    "end": 643.357,
+    "score": 0.999
+   },
+   {
+    "text": "panjang",
+    "start": 643.377,
+    "end": 643.738,
+    "score": 0.986
+   },
+   {
+    "text": "lah",
+    "start": 643.758,
+    "end": 643.838,
+    "score": 0.993
+   },
+   {
+    "text": "dan",
+    "start": 644.339,
+    "end": 644.479,
+    "score": 0.992
+   },
+   {
+    "text": "follow",
+    "start": 644.539,
+    "end": 644.719,
+    "score": 0.906
+   },
+   {
+    "text": "up.",
+    "start": 644.759,
+    "end": 644.84,
+    "score": 0.802
+   }
+  ]
+ },
+ "D15": {
+  "hyp": "Kalau skizofrenia pula, yang tadi kata skizofrenia tu, seseorang itu mengalami psikosis, gangguan seperti halusinasi, delusi|dilusi tu, mereka memerlukan rawatan seperti antipsikotik.",
+  "score": 0.897,
+  "words": [
+   {
+    "text": "Kalau",
+    "start": 645.42,
+    "end": 645.721,
+    "score": 0.997
+   },
+   {
+    "text": "skizofrenia",
+    "start": 645.761,
+    "end": 646.401,
+    "score": 0.837
+   },
+   {
+    "text": "pula,",
+    "start": 646.461,
+    "end": 646.581,
+    "score": 0.739
+   },
+   {
+    "text": "yang",
+    "start": 646.702,
+    "end": 646.802,
+    "score": 0.981
+   },
+   {
+    "text": "tadi",
+    "start": 646.822,
+    "end": 646.922,
+    "score": 0.966
+   },
+   {
+    "text": "kata",
+    "start": 647.022,
+    "end": 647.162,
+    "score": 0.988
+   },
+   {
+    "text": "skizofrenia",
+    "start": 647.202,
+    "end": 647.923,
+    "score": 0.819
+   },
+   {
+    "text": "tu,",
+    "start": 648.043,
+    "end": 648.123,
+    "score": 0.971
+   },
+   {
+    "text": "seseorang",
+    "start": 648.703,
+    "end": 649.024,
+    "score": 0.544
+   },
+   {
+    "text": "itu",
+    "start": 649.024,
+    "end": 649.124,
+    "score": 0.919
+   },
+   {
+    "text": "mengalami",
+    "start": 649.144,
+    "end": 649.464,
+    "score": 0.976
+   },
+   {
+    "text": "psikosis,",
+    "start": 649.464,
+    "end": 650.065,
+    "score": 0.843
+   },
+   {
+    "text": "gangguan",
+    "start": 650.745,
+    "end": 651.046,
+    "score": 0.968
+   },
+   {
+    "text": "seperti",
+    "start": 651.066,
+    "end": 651.346,
+    "score": 0.999
+   },
+   {
+    "text": "halusinasi,",
+    "start": 651.386,
+    "end": 651.946,
+    "score": 0.99
+   },
+   {
+    "text": "delusi",
+    "start": 652.007,
+    "end": 652.347,
+    "score": 0.996
+   },
+   {
+    "text": "tu,",
+    "start": 652.427,
+    "end": 652.487,
+    "score": 0.997
+   },
+   {
+    "text": "mereka",
+    "start": 652.547,
+    "end": 652.927,
+    "score": 0.999
+   },
+   {
+    "text": "memerlukan",
+    "start": 653.468,
+    "end": 653.908,
+    "score": 0.882
+   },
+   {
+    "text": "rawatan",
+    "start": 653.928,
+    "end": 654.229,
+    "score": 0.994
+   },
+   {
+    "text": "seperti",
+    "start": 654.269,
+    "end": 654.589,
+    "score": 0.999
+   },
+   {
+    "text": "antipsikotik.",
+    "start": 654.669,
+    "end": 655.39,
+    "score": 0.777
+   }
+  ]
+ },
+ "D16": {
+  "hyp": "Antipsikotik untuk kita bantu mereka mengurangkan gejala-gejala itu. Dan kita akan ajar juga kemahiran-kemahiran tertentu lah supaya mereka dapat berfungsi dengan baik dalam kehidupan.",
+  "score": 0.91,
+  "words": [
+   {
+    "text": "Antipsikotik",
+    "start": 655.79,
+    "end": 656.351,
+    "score": 0.649
+   },
+   {
+    "text": "untuk",
+    "start": 656.391,
+    "end": 656.531,
+    "score": 0.998
+   },
+   {
+    "text": "kita",
+    "start": 656.571,
+    "end": 656.751,
+    "score": 0.999
+   },
+   {
+    "text": "bantu",
+    "start": 656.791,
+    "end": 657.112,
+    "score": 1.0
+   },
+   {
+    "text": "mereka",
+    "start": 657.172,
+    "end": 657.472,
+    "score": 0.999
+   },
+   {
+    "text": "mengurangkan",
+    "start": 657.572,
+    "end": 658.133,
+    "score": 0.986
+   },
+   {
+    "text": "gejala-gejala",
+    "start": 658.193,
+    "end": 658.773,
+    "score": 0.969
+   },
+   {
+    "text": "itu.",
+    "start": 658.813,
+    "end": 658.894,
+    "score": 0.608
+   },
+   {
+    "text": "Dan",
+    "start": 658.934,
+    "end": 659.034,
+    "score": 0.995
+   },
+   {
+    "text": "kita",
+    "start": 659.074,
+    "end": 659.274,
+    "score": 0.997
+   },
+   {
+    "text": "akan",
+    "start": 659.334,
+    "end": 659.494,
+    "score": 0.984
+   },
+   {
+    "text": "ajar",
+    "start": 659.574,
+    "end": 659.815,
+    "score": 0.972
+   },
+   {
+    "text": "juga",
+    "start": 659.835,
+    "end": 659.975,
+    "score": 0.984
+   },
+   {
+    "text": "kemahiran-kemahiran",
+    "start": 660.075,
+    "end": 660.796,
+    "score": 0.928
+   },
+   {
+    "text": "tertentu",
+    "start": 660.816,
+    "end": 661.156,
+    "score": 0.876
+   },
+   {
+    "text": "lah",
+    "start": 661.236,
+    "end": 661.336,
+    "score": 0.998
+   },
+   {
+    "text": "supaya",
+    "start": 661.677,
+    "end": 661.997,
+    "score": 0.988
+   },
+   {
+    "text": "mereka",
+    "start": 662.097,
+    "end": 662.457,
+    "score": 0.998
+   },
+   {
+    "text": "dapat",
+    "start": 662.558,
+    "end": 662.958,
+    "score": 0.997
+   },
+   {
+    "text": "berfungsi",
+    "start": 663.358,
+    "end": 663.899,
+    "score": 0.983
+   },
+   {
+    "text": "dengan",
+    "start": 663.959,
+    "end": 664.119,
+    "score": 0.954
+   },
+   {
+    "text": "baik",
+    "start": 664.159,
+    "end": 664.279,
+    "score": 0.741
+   },
+   {
+    "text": "dalam",
+    "start": 664.279,
+    "end": 664.4,
+    "score": 0.466
+   },
+   {
+    "text": "kehidupan.",
+    "start": 664.44,
+    "end": 664.8,
+    "score": 0.85
+   }
+  ]
+ },
+ "D17": {
+  "hyp": "Dan selalunya lah kalau skizofrenia ni perlukan rawatan untuk jangka masa yang sangat panjang. sebenarnya",
+  "score": 0.876,
+  "words": [
+   {
+    "text": "Dan",
+    "start": 664.901,
+    "end": 665.021,
+    "score": 0.973
+   },
+   {
+    "text": "selalunya",
+    "start": 665.101,
+    "end": 665.884,
+    "score": 0.981
+   },
+   {
+    "text": "lah",
+    "start": 665.944,
+    "end": 666.064,
+    "score": 0.995
+   },
+   {
+    "text": "kalau",
+    "start": 666.345,
+    "end": 666.506,
+    "score": 0.717
+   },
+   {
+    "text": "skizofrenia",
+    "start": 666.546,
+    "end": 667.128,
+    "score": 0.791
+   },
+   {
+    "text": "ni",
+    "start": 667.228,
+    "end": 667.308,
+    "score": 0.994
+   },
+   {
+    "text": "perlukan",
+    "start": 667.649,
+    "end": 668.311,
+    "score": 0.97
+   },
+   {
+    "text": "rawatan",
+    "start": 668.432,
+    "end": 668.853,
+    "score": 0.996
+   },
+   {
+    "text": "untuk",
+    "start": 668.953,
+    "end": 669.194,
+    "score": 0.986
+   },
+   {
+    "text": "jangka",
+    "start": 669.234,
+    "end": 669.515,
+    "score": 0.858
+   },
+   {
+    "text": "masa",
+    "start": 669.575,
+    "end": 669.796,
+    "score": 0.751
+   },
+   {
+    "text": "yang",
+    "start": 669.796,
+    "end": 669.896,
+    "score": 0.388
+   },
+   {
+    "text": "sangat",
+    "start": 669.916,
+    "end": 670.237,
+    "score": 0.943
+   },
+   {
+    "text": "panjang.",
+    "start": 670.257,
+    "end": 670.618,
+    "score": 0.985
+   },
+   {
+    "text": "sebenarnya",
+    "start": 670.659,
+    "end": 670.96,
+    "score": 0.787
+   }
+  ]
+ },
+ "D18": {
+  "hyp": "Tapi kalau kita tengok data dan statistik, orang yang ada skizofrenia ni pun, WHO,|dabelyueco dia * 1|satu daripada 3|tiga orang yang ada skizofrenia ni ada peluang untuk pulih sepenuhnya.",
+  "score": 0.738,
+  "words": [
+   {
+    "text": "Tapi",
+    "start": 671.581,
+    "end": 671.761,
+    "score": 0.991
+   },
+   {
+    "text": "kalau",
+    "start": 671.802,
+    "end": 671.962,
+    "score": 0.937
+   },
+   {
+    "text": "kita",
+    "start": 671.962,
+    "end": 672.062,
+    "score": 0.458
+   },
+   {
+    "text": "tengok",
+    "start": 672.062,
+    "end": 672.202,
+    "score": 0.145
+   },
+   {
+    "text": "data",
+    "start": 672.563,
+    "end": 672.783,
+    "score": 0.964
+   },
+   {
+    "text": "dan",
+    "start": 672.844,
+    "end": 672.904,
+    "score": 0.336
+   },
+   {
+    "text": "statistik,",
+    "start": 672.904,
+    "end": 673.425,
+    "score": 0.895
+   },
+   {
+    "text": "orang",
+    "start": 673.625,
+    "end": 673.805,
+    "score": 0.943
+   },
+   {
+    "text": "yang",
+    "start": 673.805,
+    "end": 673.906,
+    "score": 0.89
+   },
+   {
+    "text": "ada",
+    "start": 673.906,
+    "end": 674.026,
+    "score": 0.91
+   },
+   {
+    "text": "skizofrenia",
+    "start": 674.046,
+    "end": 674.567,
+    "score": 0.803
+   },
+   {
+    "text": "ni",
+    "start": 674.627,
+    "end": 674.687,
+    "score": 0.903
+   },
+   {
+    "text": "pun,",
+    "start": 674.727,
+    "end": 674.868,
+    "score": 0.783
+   },
+   {
+    "text": "WHO,",
+    "start": 674.908,
+    "end": 675.449,
+    "score": 0.17
+   },
+   {
+    "text": "dia",
+    "start": 676.05,
+    "end": 676.13,
+    "score": 0.742
+   },
+   {
+    "text": "*",
+    "start": 676.13,
+    "end": 676.571,
+    "score": 1.0
+   },
+   {
+    "text": "1",
+    "start": 676.571,
+    "end": 676.891,
+    "score": 0.983
+   },
+   {
+    "text": "daripada",
+    "start": 676.952,
+    "end": 677.212,
+    "score": 0.866
+   },
+   {
+    "text": "3",
+    "start": 677.252,
+    "end": 677.553,
+    "score": 0.965
+   },
+   {
+    "text": "orang",
+    "start": 677.673,
+    "end": 677.813,
+    "score": 0.942
+   },
+   {
+    "text": "yang",
+    "start": 677.813,
+    "end": 677.893,
+    "score": 0.414
+   },
+   {
+    "text": "ada",
+    "start": 677.893,
+    "end": 677.954,
+    "score": 0.017
+   },
+   {
+    "text": "skizofrenia",
+    "start": 677.954,
+    "end": 678.515,
+    "score": 0.627
+   },
+   {
+    "text": "ni",
+    "start": 678.595,
+    "end": 678.675,
+    "score": 0.961
+   },
+   {
+    "text": "ada",
+    "start": 678.795,
+    "end": 678.915,
+    "score": 0.987
+   },
+   {
+    "text": "peluang",
+    "start": 678.975,
+    "end": 679.296,
+    "score": 0.836
+   },
+   {
+    "text": "untuk",
+    "start": 679.316,
+    "end": 679.476,
+    "score": 0.96
+   },
+   {
+    "text": "pulih",
+    "start": 679.517,
+    "end": 679.757,
+    "score": 0.87
+   },
+   {
+    "text": "sepenuhnya.",
+    "start": 679.797,
+    "end": 680.218,
+    "score": 0.808
+   }
+  ]
+ }
+}

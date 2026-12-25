@@ -1,0 +1,852 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 489.9,
+   "end": 490.445,
+   "run": 0,
+   "text": "kita nak tahu,",
+   "wav_start": 489.86,
+   "wav_end": 490.405,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 491.453,
+   "end": 491.99,
+   "run": 1,
+   "text": "sejauh mana",
+   "wav_start": 491.413,
+   "wav_end": 491.95,
+   "out": 0.52
+  },
+  {
+   "source": "awani",
+   "start": 492.374,
+   "end": 493.725,
+   "run": 2,
+   "text": "peluang pemulihan itu",
+   "wav_start": 492.334,
+   "wav_end": 493.685,
+   "out": 1.08
+  },
+  {
+   "source": "awani",
+   "start": 498.632,
+   "end": 500.01,
+   "run": 3,
+   "text": "daripada segi tempoh rawatan,",
+   "wav_start": 498.592,
+   "wav_end": 499.97,
+   "out": 2.44
+  },
+  {
+   "source": "awani",
+   "start": 500.394,
+   "end": 501.625,
+   "run": 3,
+   "text": "keperluan ubat dan juga",
+   "wav_start": 500.354,
+   "wav_end": 501.585,
+   "out": 3.8
+  },
+  {
+   "source": "awani",
+   "start": 502.276,
+   "end": 502.785,
+   "run": 3,
+   "text": "risiko",
+   "wav_start": 502.236,
+   "wav_end": 502.745,
+   "out": 5.04
+  },
+  {
+   "source": "awani",
+   "start": 502.95,
+   "end": 503.525,
+   "run": 3,
+   "text": "penyakit",
+   "wav_start": 502.91,
+   "wav_end": 503.485,
+   "out": 5.56
+  },
+  {
+   "source": "awani",
+   "start": 508.212,
+   "end": 509.915,
+   "run": 4,
+   "text": "kalau kita tengok dari penyakit-penyakit tadi tu,",
+   "wav_start": 508.172,
+   "wav_end": 509.875,
+   "out": 6.12
+  },
+  {
+   "source": "awani",
+   "start": 510.093,
+   "end": 513.53,
+   "run": 5,
+   "text": "macam kemurungan, anxiety, bipolar, skizofrenia,",
+   "wav_start": 510.053,
+   "wav_end": 513.49,
+   "out": 7.84
+  },
+  {
+   "source": "awani",
+   "start": 514.775,
+   "end": 517.47,
+   "run": 6,
+   "text": "semua orang yang ada penyakit mental ni",
+   "wav_start": 514.735,
+   "wav_end": 517.43,
+   "out": 11.28
+  },
+  {
+   "source": "awani",
+   "start": 520.57,
+   "end": 521.765,
+   "run": 7,
+   "text": "ada dia punya",
+   "wav_start": 520.53,
+   "wav_end": 521.725,
+   "out": 14.0
+  },
+  {
+   "source": "awani",
+   "start": 522.41,
+   "end": 523.825,
+   "run": 7,
+   "text": "illness trajectory dia.",
+   "wav_start": 522.37,
+   "wav_end": 523.785,
+   "out": 15.2
+  },
+  {
+   "source": "awani",
+   "start": 523.825,
+   "end": 526.665,
+   "run": 8,
+   "text": "Maksudnya perjalanan kehidupan mereka berbeza-beza",
+   "wav_start": 523.785,
+   "wav_end": 526.625,
+   "out": 16.64
+  },
+  {
+   "source": "awani",
+   "start": 527.705,
+   "end": 529.475,
+   "run": 9,
+   "text": "berbanding penyakit yang mereka alami.",
+   "wav_start": 527.665,
+   "wav_end": 529.435,
+   "out": 19.48
+  },
+  {
+   "source": "awani",
+   "start": 530.192,
+   "end": 531.81,
+   "run": 10,
+   "text": "Contoh macam kemurungan.",
+   "wav_start": 530.152,
+   "wav_end": 531.77,
+   "out": 21.24
+  },
+  {
+   "source": "awani",
+   "start": 531.94,
+   "end": 533.52,
+   "run": 11,
+   "text": "Kemurungan ni selalunya doktor akan",
+   "wav_start": 531.9,
+   "wav_end": 533.48,
+   "out": 22.84
+  },
+  {
+   "source": "awani",
+   "start": 534.515,
+   "end": 535.44,
+   "run": 12,
+   "text": "nilai mereka,",
+   "wav_start": 534.475,
+   "wav_end": 535.4,
+   "out": 24.4
+  },
+  {
+   "source": "awani",
+   "start": 536.742,
+   "end": 537.26,
+   "run": 13,
+   "text": "tahap",
+   "wav_start": 536.702,
+   "wav_end": 537.22,
+   "out": 25.32
+  },
+  {
+   "source": "awani",
+   "start": 537.42,
+   "end": 538.47,
+   "run": 13,
+   "text": "keterukan dia tu,",
+   "wav_start": 537.38,
+   "wav_end": 538.43,
+   "out": 25.84
+  },
+  {
+   "source": "awani",
+   "start": 539.206,
+   "end": 541.87,
+   "run": 14,
+   "text": "sama ada dia mild, moderate ataupun severe.",
+   "wav_start": 539.166,
+   "wav_end": 541.83,
+   "out": 26.92
+  },
+  {
+   "source": "awani",
+   "start": 542.431,
+   "end": 545.47,
+   "run": 15,
+   "text": "Kalau mild itu ringan, kemungkinan besar doktor tak bagi ubat pun.",
+   "wav_start": 542.391,
+   "wav_end": 545.43,
+   "out": 29.6
+  },
+  {
+   "source": "awani",
+   "start": 545.55,
+   "end": 548.623,
+   "run": 15,
+   "text": "Kita hanya ajar pengurusan stres, pengurusan emosi",
+   "wav_start": 545.51,
+   "wav_end": 548.583,
+   "out": 32.64
+  },
+  {
+   "source": "awani",
+   "start": 549.12,
+   "end": 550.835,
+   "run": 15,
+   "text": "ataupun buat terapi-terapi yang tertentu.",
+   "wav_start": 549.08,
+   "wav_end": 550.795,
+   "out": 35.72
+  },
+  {
+   "source": "awani",
+   "start": 553.35,
+   "end": 556.47,
+   "run": 16,
+   "text": "Kalau macam moderate to severe tu, mungkin kita memerlukan ubat",
+   "wav_start": 553.31,
+   "wav_end": 556.43,
+   "out": 37.44
+  },
+  {
+   "source": "awani",
+   "start": 556.56,
+   "end": 558.515,
+   "run": 16,
+   "text": "antidepressant untuk bantu mereka pulih.",
+   "wav_start": 556.52,
+   "wav_end": 558.475,
+   "out": 40.56
+  },
+  {
+   "source": "awani",
+   "start": 558.657,
+   "end": 560.795,
+   "run": 17,
+   "text": "Dan mereka mestilah patuh kepada ubat yang telah diberikan.",
+   "wav_start": 558.617,
+   "wav_end": 560.755,
+   "out": 42.52
+  },
+  {
+   "source": "awani",
+   "start": 560.9,
+   "end": 561.42,
+   "run": 18,
+   "text": "Sebab ubat",
+   "wav_start": 560.86,
+   "wav_end": 561.38,
+   "out": 44.68
+  },
+  {
+   "source": "awani",
+   "start": 561.66,
+   "end": 564.36,
+   "run": 18,
+   "text": "antidepressant ni, efek dia bukanlah kita ambil terus,",
+   "wav_start": 561.62,
+   "wav_end": 564.32,
+   "out": 45.2
+  },
+  {
+   "source": "awani",
+   "start": 564.984,
+   "end": 565.45,
+   "run": 18,
+   "text": "dia terus",
+   "wav_start": 564.944,
+   "wav_end": 565.41,
+   "out": 47.88
+  },
+  {
+   "source": "awani",
+   "start": 565.52,
+   "end": 566.84,
+   "run": 18,
+   "text": "okey emosi tu. Tidak.",
+   "wav_start": 565.48,
+   "wav_end": 566.8,
+   "out": 48.32
+  },
+  {
+   "source": "awani",
+   "start": 566.96,
+   "end": 567.475,
+   "run": 18,
+   "text": "Sebab dia",
+   "wav_start": 566.92,
+   "wav_end": 567.435,
+   "out": 49.64
+  },
+  {
+   "source": "awani",
+   "start": 567.546,
+   "end": 569.22,
+   "run": 18,
+   "text": "memerlukan jangka masa panjang sikit,",
+   "wav_start": 567.506,
+   "wav_end": 569.18,
+   "out": 50.16
+  },
+  {
+   "source": "awani",
+   "start": 569.508,
+   "end": 571.075,
+   "run": 18,
+   "text": "kira-kira 2 hingga 6 minggu.",
+   "wav_start": 569.468,
+   "wav_end": 571.035,
+   "out": 51.8
+  },
+  {
+   "source": "awani",
+   "start": 572.315,
+   "end": 572.66,
+   "run": 19,
+   "text": "Dan",
+   "wav_start": 572.275,
+   "wav_end": 572.62,
+   "out": 53.36
+  },
+  {
+   "source": "awani",
+   "start": 573.653,
+   "end": 574.83,
+   "run": 19,
+   "text": "kalau macam severe tu,",
+   "wav_start": 573.613,
+   "wav_end": 574.79,
+   "out": 53.68
+  },
+  {
+   "source": "awani",
+   "start": 575.515,
+   "end": 576.445,
+   "run": 19,
+   "text": "mungkin lebih lama",
+   "wav_start": 575.475,
+   "wav_end": 576.405,
+   "out": 54.88
+  },
+  {
+   "source": "awani",
+   "start": 576.695,
+   "end": 577.225,
+   "run": 20,
+   "text": "dia punya",
+   "wav_start": 576.655,
+   "wav_end": 577.185,
+   "out": 55.8
+  },
+  {
+   "source": "awani",
+   "start": 577.47,
+   "end": 578.125,
+   "run": 20,
+   "text": "pemulihan tu,",
+   "wav_start": 577.43,
+   "wav_end": 578.085,
+   "out": 56.36
+  },
+  {
+   "source": "awani",
+   "start": 578.54,
+   "end": 579.205,
+   "run": 21,
+   "text": "kalau kemurungan.",
+   "wav_start": 578.5,
+   "wav_end": 579.165,
+   "out": 57.0
+  },
+  {
+   "source": "awani",
+   "start": 579.19,
+   "end": 579.56,
+   "run": 22,
+   "text": "Kalau",
+   "wav_start": 579.15,
+   "wav_end": 579.52,
+   "out": 57.64
+  },
+  {
+   "source": "awani",
+   "start": 579.77,
+   "end": 580.59,
+   "run": 22,
+   "text": "anxiety pula,",
+   "wav_start": 579.73,
+   "wav_end": 580.55,
+   "out": 58.0
+  },
+  {
+   "source": "awani",
+   "start": 581.19,
+   "end": 582.38,
+   "run": 22,
+   "text": "kita akan lebih fokus",
+   "wav_start": 581.15,
+   "wav_end": 582.34,
+   "out": 58.84
+  },
+  {
+   "source": "awani",
+   "start": 582.474,
+   "end": 583.4,
+   "run": 22,
+   "text": "kepada terapi.",
+   "wav_start": 582.434,
+   "wav_end": 583.36,
+   "out": 60.04
+  },
+  {
+   "source": "awani",
+   "start": 583.68,
+   "end": 584.565,
+   "run": 23,
+   "text": "Terapi tu maksudnya",
+   "wav_start": 583.64,
+   "wav_end": 584.525,
+   "out": 60.96
+  },
+  {
+   "source": "awani",
+   "start": 584.857,
+   "end": 586.98,
+   "run": 24,
+   "text": "kita ajar mereka pengurusan stres,",
+   "wav_start": 584.817,
+   "wav_end": 586.94,
+   "out": 61.84
+  },
+  {
+   "source": "awani",
+   "start": 587.12,
+   "end": 588.695,
+   "run": 24,
+   "text": "macam mana nak mengendalikan anxiety,",
+   "wav_start": 587.08,
+   "wav_end": 588.655,
+   "out": 63.96
+  },
+  {
+   "source": "awani",
+   "start": 588.863,
+   "end": 589.96,
+   "run": 24,
+   "text": "mengendalikan panik,",
+   "wav_start": 588.823,
+   "wav_end": 589.92,
+   "out": 65.52
+  },
+  {
+   "source": "awani",
+   "start": 590.645,
+   "end": 591.23,
+   "run": 24,
+   "text": "macam mana nak",
+   "wav_start": 590.605,
+   "wav_end": 591.19,
+   "out": 66.6
+  },
+  {
+   "source": "awani",
+   "start": 591.47,
+   "end": 593.515,
+   "run": 25,
+   "text": "bertenang dalam situasi yang genting.",
+   "wav_start": 591.43,
+   "wav_end": 593.475,
+   "out": 67.2
+  },
+  {
+   "source": "awani",
+   "start": 594.78,
+   "end": 596.4,
+   "run": 26,
+   "text": "Dan ada juga patient-patient anxiety",
+   "wav_start": 594.74,
+   "wav_end": 596.36,
+   "out": 69.24
+  },
+  {
+   "source": "awani",
+   "start": 596.58,
+   "end": 597.935,
+   "run": 26,
+   "text": "yang memerlukan rawatan ubat-ubatan.",
+   "wav_start": 596.54,
+   "wav_end": 597.895,
+   "out": 70.84
+  },
+  {
+   "source": "awani",
+   "start": 602.195,
+   "end": 603.405,
+   "run": 27,
+   "text": "Kalau macam bipolar ni pula,",
+   "wav_start": 602.155,
+   "wav_end": 603.365,
+   "out": 72.16
+  },
+  {
+   "source": "awani",
+   "start": 604.293,
+   "end": 607.95,
+   "run": 28,
+   "text": "dia berbeza sikit daripada kemurungan, anxiety, sebab bipolar ni seseorang itu dia",
+   "wav_start": 604.253,
+   "wav_end": 607.91,
+   "out": 73.36
+  },
+  {
+   "source": "awani",
+   "start": 608.2,
+   "end": 608.595,
+   "run": 28,
+   "text": "akan",
+   "wav_start": 608.16,
+   "wav_end": 608.555,
+   "out": 77.04
+  },
+  {
+   "source": "awani",
+   "start": 609.278,
+   "end": 609.535,
+   "run": 29,
+   "text": "ada",
+   "wav_start": 609.238,
+   "wav_end": 609.495,
+   "out": 77.44
+  },
+  {
+   "source": "awani",
+   "start": 610.83,
+   "end": 611.655,
+   "run": 30,
+   "text": "fasa mania,",
+   "wav_start": 610.79,
+   "wav_end": 611.615,
+   "out": 77.68
+  },
+  {
+   "source": "awani",
+   "start": 612.62,
+   "end": 614.643,
+   "run": 31,
+   "text": "di mana dia gembira yang berlebih-lebihan",
+   "wav_start": 612.58,
+   "wav_end": 614.603,
+   "out": 78.48
+  },
+  {
+   "source": "awani",
+   "start": 614.743,
+   "end": 615.36,
+   "run": 31,
+   "text": "sampai tahap",
+   "wav_start": 614.703,
+   "wav_end": 615.32,
+   "out": 80.48
+  },
+  {
+   "source": "awani",
+   "start": 615.58,
+   "end": 618.7,
+   "run": 31,
+   "text": "tidur dia jadi terganggu, tenaga dia jadi berlebih-lebihan,",
+   "wav_start": 615.54,
+   "wav_end": 618.66,
+   "out": 81.08
+  },
+  {
+   "source": "awani",
+   "start": 619.045,
+   "end": 622.02,
+   "run": 31,
+   "text": "idea dia datang mencurah-curah, dia rasa macam nak marah.",
+   "wav_start": 619.005,
+   "wav_end": 621.98,
+   "out": 84.2
+  },
+  {
+   "source": "awani",
+   "start": 622.592,
+   "end": 625.26,
+   "run": 32,
+   "text": "Lepas tu bila dah sampai tahap tu, tiba-tiba dalam satu fasa tu",
+   "wav_start": 622.552,
+   "wav_end": 625.22,
+   "out": 87.16
+  },
+  {
+   "source": "awani",
+   "start": 625.58,
+   "end": 626.4,
+   "run": 32,
+   "text": "kemurungan pula.",
+   "wav_start": 625.54,
+   "wav_end": 626.36,
+   "out": 89.84
+  },
+  {
+   "source": "awani",
+   "start": 626.605,
+   "end": 628.38,
+   "run": 32,
+   "text": "Dia turun ke bawah, jadi kemurungan pula.",
+   "wav_start": 626.565,
+   "wav_end": 628.34,
+   "out": 90.64
+  },
+  {
+   "source": "awani",
+   "start": 628.42,
+   "end": 629.28,
+   "run": 33,
+   "text": "Itu bipolar.",
+   "wav_start": 628.38,
+   "wav_end": 629.24,
+   "out": 92.44
+  },
+  {
+   "source": "awani",
+   "start": 631.4,
+   "end": 632.305,
+   "run": 34,
+   "text": "Kita kena bagi",
+   "wav_start": 631.36,
+   "wav_end": 632.265,
+   "out": 93.32
+  },
+  {
+   "source": "awani",
+   "start": 633.31,
+   "end": 634.67,
+   "run": 35,
+   "text": "ubat mood stabilizer",
+   "wav_start": 633.27,
+   "wav_end": 634.63,
+   "out": 94.24
+  },
+  {
+   "source": "awani",
+   "start": 636.265,
+   "end": 638.845,
+   "run": 36,
+   "text": "untuk menstabilkan dua pola emosi dia tu.",
+   "wav_start": 636.225,
+   "wav_end": 638.805,
+   "out": 95.6
+  },
+  {
+   "source": "awani",
+   "start": 639.51,
+   "end": 640.49,
+   "run": 37,
+   "text": "Dan kemungkinan",
+   "wav_start": 639.47,
+   "wav_end": 640.45,
+   "out": 98.16
+  },
+  {
+   "source": "awani",
+   "start": 640.75,
+   "end": 643.785,
+   "run": 37,
+   "text": "ubat mood stabilizer itu diperlukan untuk jangka masa yang lebih panjang",
+   "wav_start": 640.71,
+   "wav_end": 643.745,
+   "out": 99.12
+  },
+  {
+   "source": "awani",
+   "start": 644.349,
+   "end": 645.01,
+   "run": 38,
+   "text": "dan follow up.",
+   "wav_start": 644.309,
+   "wav_end": 644.97,
+   "out": 102.16
+  },
+  {
+   "source": "awani",
+   "start": 645.4,
+   "end": 646.705,
+   "run": 39,
+   "text": "Kalau skizofrenia pula,",
+   "wav_start": 645.36,
+   "wav_end": 646.665,
+   "out": 102.8
+  },
+  {
+   "source": "awani",
+   "start": 648.713,
+   "end": 650.18,
+   "run": 40,
+   "text": "seseorang itu mengalami psikosis,",
+   "wav_start": 648.673,
+   "wav_end": 650.14,
+   "out": 104.12
+  },
+  {
+   "source": "awani",
+   "start": 650.735,
+   "end": 653.115,
+   "run": 40,
+   "text": "gangguan seperti halusinasi, delusi tu, mereka",
+   "wav_start": 650.695,
+   "wav_end": 653.075,
+   "out": 105.56
+  },
+  {
+   "source": "awani",
+   "start": 653.45,
+   "end": 655.56,
+   "run": 40,
+   "text": "memerlukan rawatan seperti antipsikotik.",
+   "wav_start": 653.41,
+   "wav_end": 655.52,
+   "out": 107.96
+  },
+  {
+   "source": "awani",
+   "start": 655.785,
+   "end": 661.215,
+   "run": 41,
+   "text": "Antipsikotik untuk kita bantu mereka mengurangkan gejala-gejala itu. Dan kita akan ajar juga kemahiran-kemahiran tertentu",
+   "wav_start": 655.745,
+   "wav_end": 661.175,
+   "out": 110.08
+  },
+  {
+   "source": "awani",
+   "start": 661.66,
+   "end": 663.06,
+   "run": 42,
+   "text": "supaya mereka dapat",
+   "wav_start": 661.62,
+   "wav_end": 663.02,
+   "out": 115.48
+  },
+  {
+   "source": "awani",
+   "start": 663.34,
+   "end": 664.955,
+   "run": 42,
+   "text": "berfungsi dengan baik dalam kehidupan.",
+   "wav_start": 663.3,
+   "wav_end": 664.915,
+   "out": 116.84
+  },
+  {
+   "source": "awani",
+   "start": 664.911,
+   "end": 665.935,
+   "run": 43,
+   "text": "Dan selalunya",
+   "wav_start": 664.871,
+   "wav_end": 665.895,
+   "out": 118.44
+  },
+  {
+   "source": "awani",
+   "start": 666.33,
+   "end": 667.54,
+   "run": 44,
+   "text": "kalau skizofrenia ni",
+   "wav_start": 666.29,
+   "wav_end": 667.5,
+   "out": 119.44
+  },
+  {
+   "source": "awani",
+   "start": 667.63,
+   "end": 670.65,
+   "run": 44,
+   "text": "perlukan rawatan untuk jangka masa yang sangat panjang.",
+   "wav_start": 667.59,
+   "wav_end": 670.61,
+   "out": 120.64
+  },
+  {
+   "source": "awani",
+   "start": 671.591,
+   "end": 672.37,
+   "run": 45,
+   "text": "Tapi kalau kita tengok",
+   "wav_start": 671.551,
+   "wav_end": 672.33,
+   "out": 123.64
+  },
+  {
+   "source": "awani",
+   "start": 672.53,
+   "end": 673.55,
+   "run": 45,
+   "text": "data dan statistik,",
+   "wav_start": 672.49,
+   "wav_end": 673.51,
+   "out": 124.4
+  },
+  {
+   "source": "awani",
+   "start": 673.61,
+   "end": 675.67,
+   "run": 45,
+   "text": "orang yang ada skizofrenia ni pun, WHO,",
+   "wav_start": 673.57,
+   "wav_end": 675.63,
+   "out": 125.44
+  },
+  {
+   "source": "awani",
+   "start": 676.575,
+   "end": 680.46,
+   "run": 46,
+   "text": "1 daripada 3 orang yang ada skizofrenia ni ada peluang untuk pulih sepenuhnya.",
+   "wav_start": 676.535,
+   "wav_end": 680.42,
+   "out": 127.52
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 134.84
+}
