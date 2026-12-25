@@ -265,11 +265,12 @@ class Comp:
 
     # ---- captions -----------------------------------------------------------------------------------
     def captions(self, spans: list[tuple], marks: dict | None = None, breaks: set | None = None,
-                 max_chars: int = 21, max_lines: int = 2) -> list[dict]:
+                 max_chars: int = 21, max_lines: int = 2, no_start: set | None = None) -> list[dict]:
         """spans: (t_from, t_to, pos|None) — where captions sit while each layout is up (None hides them:
         the kinetic card on screen is the subtitle). marks: word id -> 'y'|'c'|'bar'|'u' (space-joined).
-        breaks: word ids that must start a new page."""
-        marks, breaks = marks or {}, breaks or set()
+        breaks: word ids that must start a new page. no_start: word ids that never open the second line
+        (particles such as "ni"/"je", the "laku" of "tingkah laku", the unit after a number)."""
+        marks, breaks, no_start = marks or {}, breaks or set(), no_start or set()
 
         def pos_at(t):
             for a, b, p in spans:
@@ -329,7 +330,8 @@ class Comp:
             lines = [list(range(len(pg)))]
             if total > max_chars and len(pg) > 1:          # balance two lines
                 best, acc = None, 0
-                for i in range(1, len(pg)):
+                allowed = [i for i in range(1, len(pg)) if pg[i]["id"] not in no_start] or list(range(1, len(pg)))
+                for i in allowed:
                     acc = sum(len(x) for x in texts[:i]) + i - 1
                     diff = abs(acc - (total - acc - 1))
                     if best is None or diff < best[0]:

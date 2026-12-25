@@ -1,0 +1,642 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 698.26,
+   "end": 698.655,
+   "run": 0,
+   "text": "apa",
+   "wav_start": 698.22,
+   "wav_end": 698.615,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 699.035,
+   "end": 701.57,
+   "run": 1,
+   "text": "perubahan awal yang perlu dilihat kepada pesakit ini,",
+   "wav_start": 698.995,
+   "wav_end": 701.53,
+   "out": 0.4
+  },
+  {
+   "source": "awani",
+   "start": 715.84,
+   "end": 717.465,
+   "run": 2,
+   "text": "daripada segi perubahan emosi ke?",
+   "wav_start": 715.8,
+   "wav_end": 717.425,
+   "out": 2.92
+  },
+  {
+   "source": "awani",
+   "start": 719.08,
+   "end": 719.94,
+   "run": 3,
+   "text": "kalau kita tengok",
+   "wav_start": 719.04,
+   "wav_end": 719.9,
+   "out": 4.56
+  },
+  {
+   "source": "awani",
+   "start": 720.08,
+   "end": 722.685,
+   "run": 3,
+   "text": "perubahan yang kita alami, mungkin diri kita",
+   "wav_start": 720.04,
+   "wav_end": 722.645,
+   "out": 5.4
+  },
+  {
+   "source": "awani",
+   "start": 723.83,
+   "end": 724.605,
+   "run": 4,
+   "text": "tak dapat detect",
+   "wav_start": 723.79,
+   "wav_end": 724.565,
+   "out": 8.0
+  },
+  {
+   "source": "awani",
+   "start": 725.945,
+   "end": 727.48,
+   "run": 5,
+   "text": "mungkin orang lain yang detect dulu.",
+   "wav_start": 725.905,
+   "wav_end": 727.44,
+   "out": 8.76
+  },
+  {
+   "source": "awani",
+   "start": 727.96,
+   "end": 729.625,
+   "run": 6,
+   "text": "Mungkin antara perubahan yang kita boleh tengok",
+   "wav_start": 727.92,
+   "wav_end": 729.585,
+   "out": 10.28
+  },
+  {
+   "source": "awani",
+   "start": 729.925,
+   "end": 732.15,
+   "run": 7,
+   "text": "saya akan bahagikan kepada tiga kumpulan, iaitu",
+   "wav_start": 729.885,
+   "wav_end": 732.11,
+   "out": 11.96
+  },
+  {
+   "source": "awani",
+   "start": 732.731,
+   "end": 733.352,
+   "run": 8,
+   "text": "dari segi",
+   "wav_start": 732.691,
+   "wav_end": 733.312,
+   "out": 14.2
+  },
+  {
+   "source": "awani",
+   "start": 733.96,
+   "end": 734.79,
+   "run": 8,
+   "text": "emosi dia,",
+   "wav_start": 733.92,
+   "wav_end": 734.75,
+   "out": 14.84
+  },
+  {
+   "source": "awani",
+   "start": 735.49,
+   "end": 737.45,
+   "run": 8,
+   "text": "pemikiran dia dan juga tingkah laku dia.",
+   "wav_start": 735.45,
+   "wav_end": 737.41,
+   "out": 15.68
+  },
+  {
+   "source": "awani",
+   "start": 737.625,
+   "end": 739.6,
+   "run": 9,
+   "text": "Emosi ni mungkin kita boleh nampak dari segi",
+   "wav_start": 737.585,
+   "wav_end": 739.56,
+   "out": 17.64
+  },
+  {
+   "source": "awani",
+   "start": 740.605,
+   "end": 743.69,
+   "run": 10,
+   "text": "dia mengalami perubahan emosi yang sangat-sangat drastik.",
+   "wav_start": 740.565,
+   "wav_end": 743.65,
+   "out": 19.6
+  },
+  {
+   "source": "awani",
+   "start": 744.13,
+   "end": 746.35,
+   "run": 11,
+   "text": "Contoh, sebelum ni okey je, tak ada masalah,",
+   "wav_start": 744.09,
+   "wav_end": 746.31,
+   "out": 22.68
+  },
+  {
+   "source": "awani",
+   "start": 746.4,
+   "end": 748.58,
+   "run": 12,
+   "text": "tiba-tiba dalam 2 minggu kebelakangan ni",
+   "wav_start": 746.36,
+   "wav_end": 748.54,
+   "out": 24.92
+  },
+  {
+   "source": "awani",
+   "start": 749.11,
+   "end": 750.15,
+   "run": 12,
+   "text": "sedih je,",
+   "wav_start": 749.07,
+   "wav_end": 750.11,
+   "out": 27.08
+  },
+  {
+   "source": "awani",
+   "start": 751.24,
+   "end": 755.585,
+   "run": 13,
+   "text": "almost everyday dia sedih je berpanjangan, sampai tahap dah tak ada minat nak buat benda-benda yang dia suka,",
+   "wav_start": 751.2,
+   "wav_end": 755.545,
+   "out": 28.12
+  },
+  {
+   "source": "awani",
+   "start": 756.245,
+   "end": 757.95,
+   "run": 14,
+   "text": "dia rasa diri macam tak ada harapan",
+   "wav_start": 756.205,
+   "wav_end": 757.91,
+   "out": 32.48
+  },
+  {
+   "source": "awani",
+   "start": 758.12,
+   "end": 760.02,
+   "run": 14,
+   "text": "ataupun pemikiran tentang kematian.",
+   "wav_start": 758.08,
+   "wav_end": 759.98,
+   "out": 34.2
+  },
+  {
+   "source": "awani",
+   "start": 760.51,
+   "end": 762.205,
+   "run": 14,
+   "text": "Ni adalah perubahan emosi yang drastik.",
+   "wav_start": 760.47,
+   "wav_end": 762.165,
+   "out": 36.08
+  },
+  {
+   "source": "awani",
+   "start": 762.62,
+   "end": 763.22,
+   "run": 15,
+   "text": "Ataupun",
+   "wav_start": 762.58,
+   "wav_end": 763.18,
+   "out": 37.76
+  },
+  {
+   "source": "awani",
+   "start": 763.425,
+   "end": 763.83,
+   "run": 15,
+   "text": "dia bukan",
+   "wav_start": 763.385,
+   "wav_end": 763.79,
+   "out": 38.32
+  },
+  {
+   "source": "awani",
+   "start": 763.94,
+   "end": 765.155,
+   "run": 15,
+   "text": "setakat sedih. Mungkin seseorang tu",
+   "wav_start": 763.9,
+   "wav_end": 765.115,
+   "out": 38.72
+  },
+  {
+   "source": "awani",
+   "start": 766.06,
+   "end": 768.2,
+   "run": 16,
+   "text": "dia jadi happy, gembira yang berlebih-lebihan.",
+   "wav_start": 766.02,
+   "wav_end": 768.16,
+   "out": 39.96
+  },
+  {
+   "source": "awani",
+   "start": 768.532,
+   "end": 770.69,
+   "run": 17,
+   "text": "Sampai tahap berbelanja berlebih-lebihan,",
+   "wav_start": 768.492,
+   "wav_end": 770.65,
+   "out": 42.08
+  },
+  {
+   "source": "awani",
+   "start": 770.85,
+   "end": 771.715,
+   "run": 17,
+   "text": "shopping spree,",
+   "wav_start": 770.81,
+   "wav_end": 771.675,
+   "out": 44.24
+  },
+  {
+   "source": "awani",
+   "start": 772.11,
+   "end": 772.845,
+   "run": 18,
+   "text": "memandu laju.",
+   "wav_start": 772.07,
+   "wav_end": 772.805,
+   "out": 45.12
+  },
+  {
+   "source": "awani",
+   "start": 773.63,
+   "end": 775.02,
+   "run": 19,
+   "text": "Dulu elok je, tak ada apa pun,",
+   "wav_start": 773.59,
+   "wav_end": 774.98,
+   "out": 45.84
+  },
+  {
+   "source": "awani",
+   "start": 775.13,
+   "end": 776.5,
+   "run": 19,
+   "text": "tiba-tiba jadi cepat marah.",
+   "wav_start": 775.09,
+   "wav_end": 776.46,
+   "out": 47.24
+  },
+  {
+   "source": "awani",
+   "start": 776.605,
+   "end": 778.2,
+   "run": 20,
+   "text": "Itu pun perubahan emosi yang drastik.",
+   "wav_start": 776.565,
+   "wav_end": 778.16,
+   "out": 48.6
+  },
+  {
+   "source": "awani",
+   "start": 780.08,
+   "end": 782.23,
+   "run": 21,
+   "text": "Kriteria yang kedua adalah dari segi pemikiran dia, di mana",
+   "wav_start": 780.04,
+   "wav_end": 782.19,
+   "out": 50.2
+  },
+  {
+   "source": "awani",
+   "start": 782.98,
+   "end": 783.88,
+   "run": 22,
+   "text": "mereka ini selalu",
+   "wav_start": 782.94,
+   "wav_end": 783.84,
+   "out": 52.36
+  },
+  {
+   "source": "awani",
+   "start": 784.635,
+   "end": 785.79,
+   "run": 23,
+   "text": "berfikiran negatif.",
+   "wav_start": 784.595,
+   "wav_end": 785.75,
+   "out": 53.28
+  },
+  {
+   "source": "awani",
+   "start": 786.091,
+   "end": 788.68,
+   "run": 24,
+   "text": "Fokus mereka terganggu. Concentration terganggu.",
+   "wav_start": 786.051,
+   "wav_end": 788.64,
+   "out": 54.44
+  },
+  {
+   "source": "awani",
+   "start": 791.135,
+   "end": 794.24,
+   "run": 25,
+   "text": "Yang ketiga adalah tingkah laku. Perubahan tingkah laku yang ekstrem,",
+   "wav_start": 791.095,
+   "wav_end": 794.2,
+   "out": 57.04
+  },
+  {
+   "source": "awani",
+   "start": 794.39,
+   "end": 798.6,
+   "run": 26,
+   "text": "perubahan tingkah laku yang sangat drastik. Contohnya, sebelum ni elok je, okey je, tapi tiba-tiba",
+   "wav_start": 794.35,
+   "wav_end": 798.56,
+   "out": 60.16
+  },
+  {
+   "source": "awani",
+   "start": 798.91,
+   "end": 799.84,
+   "run": 27,
+   "text": "sejak kebelakangan ni",
+   "wav_start": 798.87,
+   "wav_end": 799.8,
+   "out": 64.36
+  },
+  {
+   "source": "awani",
+   "start": 800.559,
+   "end": 801.84,
+   "run": 28,
+   "text": "tumbuk pintu kat rumah.",
+   "wav_start": 800.519,
+   "wav_end": 801.8,
+   "out": 65.28
+  },
+  {
+   "source": "awani",
+   "start": 802.99,
+   "end": 803.845,
+   "run": 29,
+   "text": "Kalau orang yang ada",
+   "wav_start": 802.95,
+   "wav_end": 803.805,
+   "out": 66.56
+  },
+  {
+   "source": "awani",
+   "start": 804.034,
+   "end": 805.04,
+   "run": 30,
+   "text": "skizofrenia pula,",
+   "wav_start": 803.994,
+   "wav_end": 805.0,
+   "out": 67.4
+  },
+  {
+   "source": "awani",
+   "start": 806.011,
+   "end": 807.24,
+   "run": 31,
+   "text": "curiga dekat orang lain,",
+   "wav_start": 805.971,
+   "wav_end": 807.2,
+   "out": 68.4
+  },
+  {
+   "source": "awani",
+   "start": 807.413,
+   "end": 810.72,
+   "run": 32,
+   "text": "dia ada rasa macam diri dia tak selamat, jadi dia pergi serang jiran",
+   "wav_start": 807.373,
+   "wav_end": 810.68,
+   "out": 69.64
+  },
+  {
+   "source": "awani",
+   "start": 810.89,
+   "end": 811.755,
+   "run": 33,
+   "text": "sebelah rumah dia,",
+   "wav_start": 810.85,
+   "wav_end": 811.715,
+   "out": 72.96
+  },
+  {
+   "source": "awani",
+   "start": 811.919,
+   "end": 812.52,
+   "run": 33,
+   "text": "contoh.",
+   "wav_start": 811.879,
+   "wav_end": 812.48,
+   "out": 73.84
+  },
+  {
+   "source": "awani",
+   "start": 812.941,
+   "end": 814.41,
+   "run": 34,
+   "text": "Ataupun kalau orang yang ada anxiety,",
+   "wav_start": 812.901,
+   "wav_end": 814.37,
+   "out": 74.44
+  },
+  {
+   "source": "awani",
+   "start": 814.786,
+   "end": 816.16,
+   "run": 35,
+   "text": "tingkah laku dia lebih kepada",
+   "wav_start": 814.746,
+   "wav_end": 816.12,
+   "out": 75.88
+  },
+  {
+   "source": "awani",
+   "start": 816.735,
+   "end": 820.28,
+   "run": 36,
+   "text": "mengelakkan diri daripada situasi-situasi yang boleh menyebabkan dia jadi",
+   "wav_start": 816.695,
+   "wav_end": 820.24,
+   "out": 77.24
+  },
+  {
+   "source": "awani",
+   "start": 820.6,
+   "end": 821.285,
+   "run": 37,
+   "text": "anxious.",
+   "wav_start": 820.56,
+   "wav_end": 821.245,
+   "out": 80.8
+  },
+  {
+   "source": "awani",
+   "start": 821.535,
+   "end": 822.54,
+   "run": 38,
+   "text": "Ataupun kemurungan,",
+   "wav_start": 821.495,
+   "wav_end": 822.5,
+   "out": 81.48
+  },
+  {
+   "source": "awani",
+   "start": 823.041,
+   "end": 824.08,
+   "run": 39,
+   "text": "tingkah laku dia lebih kepada,",
+   "wav_start": 823.001,
+   "wav_end": 824.04,
+   "out": 82.52
+  },
+  {
+   "source": "awani",
+   "start": 824.266,
+   "end": 827.915,
+   "run": 40,
+   "text": "sebelum ni dia boleh keluar jalan-jalan dengan kawan-kawan, sekarang ni dah mula menyendiri.",
+   "wav_start": 824.226,
+   "wav_end": 827.875,
+   "out": 83.56
+  },
+  {
+   "source": "awani",
+   "start": 828.091,
+   "end": 828.95,
+   "run": 41,
+   "text": "Kita akan nilai",
+   "wav_start": 828.051,
+   "wav_end": 828.91,
+   "out": 87.2
+  },
+  {
+   "source": "awani",
+   "start": 829.09,
+   "end": 830.35,
+   "run": 41,
+   "text": "perubahan-perubahan tersebut.",
+   "wav_start": 829.05,
+   "wav_end": 830.31,
+   "out": 88.08
+  },
+  {
+   "source": "awani",
+   "start": 830.735,
+   "end": 832.43,
+   "run": 42,
+   "text": "Apabila kita mengalami perubahan-perubahan",
+   "wav_start": 830.695,
+   "wav_end": 832.39,
+   "out": 89.36
+  },
+  {
+   "source": "awani",
+   "start": 832.63,
+   "end": 833.37,
+   "run": 42,
+   "text": "sebegini,",
+   "wav_start": 832.59,
+   "wav_end": 833.33,
+   "out": 91.08
+  },
+  {
+   "source": "awani",
+   "start": 833.7,
+   "end": 834.92,
+   "run": 42,
+   "text": "kita kena cepat-cepat",
+   "wav_start": 833.66,
+   "wav_end": 834.88,
+   "out": 91.8
+  },
+  {
+   "source": "awani",
+   "start": 835.523,
+   "end": 837.525,
+   "run": 43,
+   "text": "dapatkan bantuan daripada profesional kesihatan mental.",
+   "wav_start": 835.483,
+   "wav_end": 837.485,
+   "out": 93.04
+  },
+  {
+   "source": "awani",
+   "start": 838.285,
+   "end": 840.99,
+   "run": 44,
+   "text": "Ataupun kita nampak ada kawan-kawan, kenalan yang ada",
+   "wav_start": 838.245,
+   "wav_end": 840.95,
+   "out": 95.04
+  },
+  {
+   "source": "awani",
+   "start": 841.17,
+   "end": 842.14,
+   "run": 44,
+   "text": "gejala-gejala macam ni,",
+   "wav_start": 841.13,
+   "wav_end": 842.1,
+   "out": 97.76
+  },
+  {
+   "source": "awani",
+   "start": 842.28,
+   "end": 842.82,
+   "run": 44,
+   "text": "cepat-cepat",
+   "wav_start": 842.24,
+   "wav_end": 842.78,
+   "out": 98.76
+  },
+  {
+   "source": "awani",
+   "start": 843.09,
+   "end": 844.37,
+   "run": 44,
+   "text": "galakkan mereka untuk",
+   "wav_start": 843.05,
+   "wav_end": 844.33,
+   "out": 99.28
+  },
+  {
+   "source": "awani",
+   "start": 844.87,
+   "end": 845.6,
+   "run": 45,
+   "text": "dapatkan rawatan.",
+   "wav_start": 844.83,
+   "wav_end": 845.56,
+   "out": 100.56
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 104.68
+}
