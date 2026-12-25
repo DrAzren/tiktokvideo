@@ -37,6 +37,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 03 | Apakah faktor yang menyebabkan semangatnya telah pun naik, boleh kembali bekerja? (faktor-faktor yang mempengaruhi pemulihan → 01 kepatuhan dengan ubat → 02 keluarga / support system → 03 stressor dekat luar, masalah kewangan → 04 gaya hidup, tidur) | 05:34–07:51 | 1:40 | **built, with user for QC** |
 | 04 | Sejauh mana peluang pemulihan itu, daripada segi tempoh rawatan, keperluan ubat dan juga risiko penyakit? (semua orang yang ada penyakit mental ada illness trajectory dia → 01 kemurungan: mild tak bagi ubat pun, moderate to severe antidepressant, 2 hingga 6 minggu → 02 anxiety: terapi → 03 bipolar: mania / kemurungan, mood stabilizer → 04 skizofrenia: antipsikotik, jangka masa sangat panjang, WHO 1 daripada 3 pulih sepenuhnya) | 08:09–11:21 | 2:15 | **built, with user for QC** |
 | 05 | Apa perubahan awal yang perlu dilihat kepada pesakit ini, daripada segi perubahan emosi ke? (diri kita mungkin tak dapat detect, orang lain yang detect dulu → tiga kumpulan → 01 emosi: perubahan yang sangat-sangat drastik (sedih berpanjangan / gembira berlebih-lebihan / cepat marah) → 02 pemikiran: berfikiran negatif, fokus terganggu → 03 tingkah laku: perubahan yang ekstrem; skizofrenia, anxiety, kemurungan → cepat-cepat dapatkan bantuan) | 11:38–14:05 | 1:45 | **built, with user for QC** |
+| 06 | Apakah faktor perubahan drastik secara mengejut itu? (penyakit mental bukan satu faktor je, hasil gabungan beberapa faktor yang berinteraksi → tiga kumpulan → 01 biologikal: genetik / pengambilan bahan terlarang / masalah kesihatan → 02 psikologikal: personaliti, daya tahan diri, cara mengendalikan emosi dan masalah, cara dibesarkan → 03 sosial, faktor luaran: konflik, penderaan, masalah kewangan, persekitaran toksik, tak ada support system → digabungkan, risiko lagi meningkat → perumpamaan unggun api) | 15:20–17:51 | 1:56 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -333,10 +334,80 @@ pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
   2180, 2277, 2376, 2532) land on their cut frame.
 - No thumbnail/description yet (not asked).
 
+### Short 06 — session 7 (25 Dec 2026)
+
+User: "Hasilkan video soalan seterusnya". The first question after the commercial break. Built with every standing
+preference (no question number, word-by-word filler pass with whole words, SFX +8 dB, face retouch, music 17 dB
+under the voice).
+
+- Source: the break bumper runs ≈866–880 s; the host comes back at 881 and asks at 15:19–15:30 (only its core is
+  used: "apakah faktor perubahan drastik secara mengejut itu"), answer 15:31–17:51. Camera changes (pts; source
+  frames are pts×25): host single from 881 · 902.40 wide two-shot (22560) · 933.56 Dr Azren single (23339) ·
+  **station wipe 25838–25860** into its split screen (25861–26751; Dr Azren's window at source x 110–604,
+  y 206–854) · **station wipe 26752–26774** · 1071.00 Dr single (26775), the host answers "Betul-betul" at 1071.7.
+  Points in the two-shot: host ≈ (1470, 440), Dr ≈ (476, 392) (he sits a little higher than before the break).
+- Transcript: large-v3 on 878–1178 s (`edit/s06/`) → MMS_FA per island → `spec.py`. Cut: 70 ranges, 308 words,
+  112.12 s + 3.4 s hold.
+- Dropped: the host's lead-in ("jadi kita juga nak mengetahui sebenarnya") and his follow-up ("jadi adakah ia
+  berkait rapat dengan emosi, tingkah laku, fizikal dan sebagainya, Doktor?"); Dr Azren's opener "Okay sebenarnya",
+  "kita kata" ×2, "sebenarnya" ×2 (after *dia*, after *meningkat lah*), "selalu", "lah" ×9 (after *kumpulan*,
+  *keturunan*, *terlarang*, *tertentu*, *penyakit mental tu*, *meningkat*, *unggun api*, *kewangan*, *masa lalu*),
+  "macam" ×3 (before *genetik*, before the second *contohnya*, before *perumpamaan*), "yang saya katakan tadi tu",
+  "beberapa persen" (he corrects himself to *beberapa peratus*), "And then" ×3, "of course" ×2, "dan lain-lain lagi
+  lah", "apa" ×2, the repeat "pengambilan bahan terlarang" (the first one runs straight into "pun memang boleh
+  dikaitkan…"), the false starts "a mas-" before *kanser* and "yang da-" before *Yang kedua adalah psikologikal*,
+  a short sound between *individu* and *lain*, and the hesitation "a… a" before *bara api*. Kept: "dia" (several),
+  "ni/tu", "je", "pun", "thyroid ke, kanser ke", "sebab daya tahan diri kita" (an elaboration, not a restart),
+  "Ini adalah faktor psikologikal".
+- Wording checks (timestamped MMS_FA letters, source vs cut): the host's "apakah" is run into "sebenarnya" (the
+  range starts on the shared vowel at 920.44); "konflik keluarga" is spoken "ko–nnn–flik" with a drawn nasal (the
+  aligner put the word start after the "ko", so the cut-in is pinned to 1029.65); "pembentukan … penyakit mental tu"
+  is slurred to "pebetukan" in the source (large-v3 hears "bentukkan" on the cut and "pembentukan" on the source);
+  "trauma" has a very soft onset in the source. Captions spell "kanser" (he says the English *cancer*),
+  "personaliti", "dekat".
+- Checks: `hear_cut.py` decodes every range to its intended words; large-v3 (no prompt) reads the intended text
+  end to end on the assembled cut (plus its usual "Terima kasih kerana menonton" hallucination on the silent
+  hold); `check_sync` worst lag 0.1 ms.
+- Picture: hook title "Apakah faktor perubahan drastik secara mengejut itu?" → question card with one framed
+  window (host out of the two-shot → Dr Azren out of the two-shot as the answer starts) → full-bleed on his single
+  with the name lower-third and the stack (Dia bukanlah satu faktor je / hasil gabungan / beberapa faktor yang
+  berinteraksi) → split: "Saya akan bahagikan kepada tiga kumpulan" with three numbered cards (only 01 gets its
+  label, when he says it) → 01 Biologikal: benda yang dalaman kita; contohnya genetik; genetik ni keturunan →
+  full-bleed stack 01 Genetik (kedua ibu bapa: skizofrenia / anak-anak: beberapa peratus faktor risiko / setiap
+  penyakit mental ada peratusan dia) → split: yang kedua, pengambilan bahan terlarang → full-bleed stack: yang
+  ketiga, masalah kesihatan (thyroid, kanser) → split: 02 Psikologikal (dalaman kita juga, psikologi diri kita;
+  personaliti) → daya tahan diri kita, berbeza dengan individu lain; setiap orang berbeza → full-bleed stack:
+  macam mana kita mengendalikan emosi / mengendali masalah / cara kita dibesarkan → split: the three cards again
+  (01, 02 dimmed; 03 Sosial named, "faktor luaran") → full-bleed stack 03 Sosial (konflik rumah tangga yang
+  berpanjangan / konflik keluarga / penderaan) → **kinetic card "masalah kewangan yang sangat teruk," (cut
+  81.92–83.88): the first wipe plays under it** → the station split screen, only his window, framed
+  (`aw_st`/`aw_st2`), panels below: persekitaran toksik di tempat kerja / tak ada support system yang cukup →
+  Ketiga-tiga (Biologikal, Psikologikal, Sosial): boleh menyebabkan pembentukan sesuatu penyakit mental; risiko dia
+  lagi meningkat → Perumpamaan: unggun api (genetik / perubahan kimia dekat otak) → Pencetus: masalah kewangan,
+  trauma pada masa lalu → **kinetic card "bara api tu supaya menyala." (cut 110.28–112.2): the second wipe plays
+  under it and under the end card** → end card "Hasil gabungan beberapa faktor." with the three groups. The 01–03
+  numbering is his own ("tiga kumpulan… yang pertama… Yang kedua adalah psikologikal… yang ketiga adalah faktor
+  sosial"); inside biologikal he also counts "yang kedua… yang ketiga" for bahan terlarang and masalah kesihatan,
+  shown as "Yang kedua / Yang ketiga" under the 01 chip. The end card's three sub-lines are summaries.
+- `storyboard.py` was assembled from the Short 05 storyboard's helper code plus new content; it stands alone.
+  The end-card portrait is the AWANI one (`avatar_end.jpg` copied from `shorts/s05/comp/`; `prep.sh` writes the
+  TV AlHijrah one).
+- Face track: `face_dr0.json` (933.56–1033.50 s).
+- Face retouch: `shorts/s06/retouch.sh`, 2610 face frames (two-shot, single, station window), landmarks on
+  all; ≈2.2 s a frame, 1 h 40 min in six parts (`retouch/all.sh` runs them in turn). The host's question, the frames under the two kinetic cards and
+  the end hold are left alone.
+- Export: `exports/ASTROAWANI_SHORT_06.mp4`, 115.6 s, 1080×1920 @25. −14.0 LUFS, true peak −2.2 dBFS, music
+  17.3 dB under voice, SFX +8 dB (`finish.sh … -17.5 D 5 8 -2.4`). Audio offset vs cut within 0.06 ms at twelve
+  points; frame pairs at thirty-three switches (98, 143, 244, 325, 397, 519, 583, 674, 779, 875, 969, 1026, 1093,
+  1166, 1237, 1362, 1450, 1547, 1635, 1723, 1838, 1890, 1978, 2048, 2097, 2208, 2271, 2356, 2424, 2508, 2591, 2670,
+  2757) land on their cut frame; no wipe frame is visible.
+- No thumbnail/description yet (not asked).
+
 ## Outstanding
 
-- User QC of Short 01 (second version), Short 02, Short 03, Short 04 and Short 05. Shorts 01, 03 and 05 have no
-  thumbnail/description yet; Short 04's are made but nothing is scheduled.
+- User QC of Short 01 (second version) and Shorts 02–06. Shorts 01, 03, 05 and 06 have no thumbnail/description
+  yet; Short 04's are made but nothing is scheduled.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
-- After 14:06 the host sums up and goes to a break; the segments after the break are not transcribed or
-  segmented yet (`edit/chunks/` holds only the first 12 min, medium model; `edit/s05/` runs to 15:26).
+- Next question: the host asks at ≈17:55–18:20 ("adakah ketiadaan simptom … sudah mencukupi untuk menganggap
+  seseorang itu pulih?"), Dr Azren's single starts at 1106.00 s. `edit/s06/` (large-v3) runs to 19:38; nothing
+  after that is transcribed (`edit/chunks/` holds only the first 12 min, medium model).
