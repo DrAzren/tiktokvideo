@@ -36,6 +36,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 02 | Apakah perbezaan antara pesakit yang benar-benar pulih, pulih buat sementara dan pulih dalam tempoh yang panjang? (pulih itu subjektif → istilah yang maksudnya sama tapi berbeza-beza → 01 symptom control → 02 remission → 03 recovery: fungsi harian kembali asal) | 03:32–05:26 | 1:29 | **built, with user for QC** |
 | 03 | Apakah faktor yang menyebabkan semangatnya telah pun naik, boleh kembali bekerja? (faktor-faktor yang mempengaruhi pemulihan → 01 kepatuhan dengan ubat → 02 keluarga / support system → 03 stressor dekat luar, masalah kewangan → 04 gaya hidup, tidur) | 05:34–07:51 | 1:40 | **built, with user for QC** |
 | 04 | Sejauh mana peluang pemulihan itu, daripada segi tempoh rawatan, keperluan ubat dan juga risiko penyakit? (semua orang yang ada penyakit mental ada illness trajectory dia → 01 kemurungan: mild tak bagi ubat pun, moderate to severe antidepressant, 2 hingga 6 minggu → 02 anxiety: terapi → 03 bipolar: mania / kemurungan, mood stabilizer → 04 skizofrenia: antipsikotik, jangka masa sangat panjang, WHO 1 daripada 3 pulih sepenuhnya) | 08:09–11:21 | 2:15 | **built, with user for QC** |
+| 05 | Apa perubahan awal yang perlu dilihat kepada pesakit ini, daripada segi perubahan emosi ke? (diri kita mungkin tak dapat detect, orang lain yang detect dulu → tiga kumpulan → 01 emosi: perubahan yang sangat-sangat drastik (sedih berpanjangan / gembira berlebih-lebihan / cepat marah) → 02 pemikiran: berfikiran negatif, fokus terganggu → 03 tingkah laku: perubahan yang ekstrem; skizofrenia, anxiety, kemurungan → cepat-cepat dapatkan bantuan) | 11:38–14:05 | 1:45 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -268,10 +269,74 @@ shot with playwright at 1080×1920 → `exports/ASTROAWANI_SHORT_04_thumbnail.{p
   Doktor Psikiatri", a three-sentence description from his own words, the source line and
   `#spreadpositivity #kesihatanmental #mentalhealth #psikiatri #pemulihan`. Nothing scheduled.
 
+### Short 05 — session 6 (25 Dec 2026)
+
+User: "hasilkan video seterusnya". Built with every standing preference (no question number, word-by-word filler
+pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
+
+- Source: host question 11:38–11:57 (only its core is used: "apa perubahan awal yang perlu dilihat kepada pesakit
+  ini," + "daripada segi perubahan emosi ke?"), answer 11:59–14:05. Camera changes (pts; source frames are
+  pts×25): wide two-shot until 711.28 · host single (frame 17783) · 718.72 wide two-shot (17968) · 721.72
+  Dr Azren single (18043) · **station wipe 18254–18276** into its split screen (18277–20027; Dr Azren's window
+  at source x 108–603, y 207–855, face ≈ (350, 390)) · **station wipe 20028–20050** · 802.04 Dr single (20051)
+  to the end of the answer (845.6). After it the host sums up and goes to a break.
+  Points: host single ≈ (975, 300); in the two-shot host ≈ (1452, 447), Dr ≈ (464, 418).
+- Transcript: large-v3 on 676–926 s (`edit/s05/`) → MMS_FA per island → `spec.py`. Cut: 63 ranges, 319 words,
+  101.28 s + 3.4 s hold.
+- Dropped: the host's "mungkin" and the middle of his question ("yang kita tengok, kalau pesakit ini dah berada
+  pada tahap sedemikian perlu mendapatkan rawatan, namun kalau ada pada tahap yang mungkin sedikit rendah, hanya
+  memerlukan sekadar nasihat. Mungkin apa faktor"); Dr Azren's opener "Faham. Okey, sebenarnya", "lah" ×4 (after
+  *detect*, *drastik* ×2, *mental*), "kan" ×4, "apa", "adalah", "And then", "apa yang perubahan yang dialami"
+  (redundant), the first "everyday" (he corrects to *almost everyday*), "dia mengalami" (restart), "kan tiba-tiba"
+  (false start), "anxiety" before *anxious* (self-correction), the first "dapatkan" of "untuk dapatkan,
+  mendapatkan rawatan", and the hesitation sounds. Two sentences that repeat their neighbours: "Ini satu kriteria
+  lah yang kita tengok. Yang" (slurred) and "Fokus pun jadi affected." Kept: "Mungkin" (several), "ni/tu", "pula",
+  "je", "contoh.", "almost everyday", "happy", "shopping spree", "Concentration".
+- **Dropped because unclear** (to tell the user): one short word between "sejak kebelakangan ni" and "tumbuk
+  pintu kat rumah".
+- Wording checks (timestamped MMS_FA letters, source vs cut): "tiba-tiba jadi cepat marah" reads "bedibe jadi
+  cepat mara" in the source too (large-v3 hears "Bila dia berjadi"): his articulation, not the cut. "Kriteria"
+  keeps its k (30 ms after the range start). The last range starts inside the m of "mendapatkan" (844.84; moving
+  it either way clips the d or adds a vowel blip), so what is heard, and captioned, is "dapatkan rawatan".
+  Captions spell "setakat" (he says *takat*), "memandu" (*mandu*) and "dekat" (*kat*).
+- Checks: `hear_cut.py` decodes every range to its intended words; large-v3 (no prompt) reads the intended text
+  end to end on the assembled cut; `check_sync` worst lag 0.1 ms.
+- Picture: hook title "Apa perubahan awal yang perlu dilihat?" → question card with one framed window (host out
+  of the two-shot → his single on "daripada segi" → Dr Azren out of the two-shot as the answer starts) →
+  full-bleed on his single with the name lower-third and the stack (Mungkin diri kita: tak dapat detect / Mungkin
+  orang lain: yang detect dulu) → **kinetic card "saya akan bahagikan kepada tiga kumpulan, iaitu" (cut
+  11.96–14.20): the first wipe plays under it** → the station split screen, only his window, framed
+  (`aw_st`/`aw_st2`), panels below: Tiga kumpulan 01 Emosi / 02 Pemikiran / 03 Tingkah laku → 01 Emosi:
+  perubahan emosi yang sangat-sangat drastik → Contoh: okey je, tak ada masalah / 2 minggu kebelakangan ni /
+  Sedih je → Almost everyday, sedih je berpanjangan; sampai tahap (three rows) → "Ni adalah perubahan emosi yang
+  drastik" → Bukan setakat sedih; happy, gembira yang berlebih-lebihan → sampai tahap berbelanja, shopping spree,
+  memandu laju; tiba-tiba jadi cepat marah → "Itu pun perubahan emosi yang drastik" → 02 Pemikiran (three rows) →
+  03 Tingkah laku: ekstrem / sangat drastik → **kinetic card "sejak kebelakangan ni tumbuk pintu kat rumah."
+  (cut 64.36–66.56): the second wipe plays under it** → split on his single: Skizofrenia (three rows) →
+  full-bleed stack Anxiety → split: Kemurungan, sebelum ni / sekarang ni → full-bleed stack: nilai perubahan →
+  cepat-cepat dapatkan bantuan → profesional kesihatan mental → split: kawan-kawan, kenalan → cepat-cepat
+  galakkan mereka, dapatkan rawatan → end card "Cepat-cepat dapatkan bantuan." with the three groups. The 01–03
+  numbering is his own ("tiga kumpulan… Kriteria yang kedua… Yang ketiga"); the end card's three sub-lines are
+  summaries. No video is drawn while a kinetic card is up (camera `off`), so a wipe frame cannot show.
+- Full-bleed framing: he is turned further towards the host here than in Short 04, so the face lands at x 378 /
+  368 (not 395 / 400) to keep his fringe clear of the side stack.
+- `kit.captions(no_start=…)`: word ids that never open the second caption line (particles "ni, tu, je, pun, ke,
+  pula", "laku" of *tingkah laku*, "minggu" of *2 minggu*). Words that start within a frame of a layout change
+  are held to the change frame so a caption never shows one frame early in the old position.
+- Face tracks: `face_dr0/1.json` (721.72–730.12 and 802.04–846.64 s), one `c.face_track()` each.
+- Face retouch: `shorts/s05/retouch.sh`, 2307 face frames (two-shot, both singles, station window), landmarks
+  on all; ≈2.2 s a frame, 1 h 30 min in five parts. The host's shots, the frames under the two kinetic cards
+  and the end hold are left alone.
+- Export: `exports/ASTROAWANI_SHORT_05.mp4`, 104.7 s, 1080×1920 @25. −14.0 LUFS, true peak −2.2 dBFS, music
+  17.2 dB under voice, SFX +8 dB (`finish.sh … -17.5 D 5 8 -2.4`). Audio offset vs cut 0.00–0.05 ms at eleven
+  points; frame pairs at seventeen switches (73, 114, 176, 257, 299, 355, 441, 902, 1609, 1664, 1741, 1861, 2037,
+  2180, 2277, 2376, 2532) land on their cut frame.
+- No thumbnail/description yet (not asked).
+
 ## Outstanding
 
-- User QC of Short 01 (second version), Short 02, Short 03 and Short 04. Shorts 01 and 03 have no
+- User QC of Short 01 (second version), Short 02, Short 03, Short 04 and Short 05. Shorts 01, 03 and 05 have no
   thumbnail/description yet; Short 04's are made but nothing is scheduled.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
-- Questions after 11:21 not segmented yet (the next host question starts at 681.56 s; only the first 12 min are
-  transcribed with the medium model, in `edit/chunks/`).
+- After 14:06 the host sums up and goes to a break; the segments after the break are not transcribed or
+  segmented yet (`edit/chunks/` holds only the first 12 min, medium model; `edit/s05/` runs to 15:26).
