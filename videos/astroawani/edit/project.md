@@ -254,10 +254,24 @@ pass with whole words, SFX +8 dB, face retouch, music 17 dB under the voice).
 - Length: 2:15, the longest so far (one question = one video). Offered the user a two-part split
   (kemurungan + anxiety / bipolar + skizofrenia) if they want it shorter.
 
+### Short 04 — thumbnail + description (25 Dec 2026)
+
+User: "Buat thumbnail" (the offered thumbnail + description). `shorts/s04/thumb/thumb.html` (same design as Short 02),
+shot with playwright at 1080×1920 → `exports/ASTROAWANI_SHORT_04_thumbnail.{png,jpg}`.
+
+- Still: retouched cut frame 1645 (65.80 s): three-quarter face, eyes open, right hand raised. Chosen for the hand
+  gesture because the user replaced Short 02's closed-mouth still with a gesturing one.
+- Text: "Sejauh mana peluang *pulih?*" + box "4 penyakit mental · kemurungan · anxiety / bipolar · skizofrenia".
+- The studio LED wall has a top edge at still y 27 and a wall-panel edge at still x 780–788: the photo is placed so
+  the first sits under the solid part of the top gradient and the second is off the left side.
+- `exports/ASTROAWANI_SHORT_04_description.txt`: title "Sejauh mana peluang pulih dari penyakit mental? | Dr Azren,
+  Doktor Psikiatri", a three-sentence description from his own words, the source line and
+  `#spreadpositivity #kesihatanmental #mentalhealth #psikiatri #pemulihan`. Nothing scheduled.
+
 ## Outstanding
 
-- User QC of Short 01 (second version), Short 02, Short 03 and Short 04. Shorts 01, 03 and 04 have no
-  thumbnail/description yet.
+- User QC of Short 01 (second version), Short 02, Short 03 and Short 04. Shorts 01 and 03 have no
+  thumbnail/description yet; Short 04's are made but nothing is scheduled.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
 - Questions after 11:21 not segmented yet (the next host question starts at 681.56 s; only the first 12 min are
   transcribed with the medium model, in `edit/chunks/`).
