@@ -1,0 +1,582 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 1251.155,
+   "end": 1251.605,
+   "run": 0,
+   "text": "episod",
+   "wav_start": 1251.115,
+   "wav_end": 1251.565,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 1252.055,
+   "end": 1253.71,
+   "run": 1,
+   "text": "kemurungan dia, keresahan,",
+   "wav_start": 1252.015,
+   "wav_end": 1253.67,
+   "out": 0.44
+  },
+  {
+   "source": "awani",
+   "start": 1254.785,
+   "end": 1255.485,
+   "run": 2,
+   "text": "kembali berulang.",
+   "wav_start": 1254.745,
+   "wav_end": 1255.445,
+   "out": 2.12
+  },
+  {
+   "source": "awani",
+   "start": 1263.57,
+   "end": 1266.19,
+   "run": 3,
+   "text": "kenapa perkara sedemikian kembali berulang kepada mereka",
+   "wav_start": 1263.53,
+   "wav_end": 1266.15,
+   "out": 2.8
+  },
+  {
+   "source": "awani",
+   "start": 1267.053,
+   "end": 1269.135,
+   "run": 4,
+   "text": "gejala berulang ni kita panggil sebagai relapse.",
+   "wav_start": 1267.013,
+   "wav_end": 1269.095,
+   "out": 5.44
+  },
+  {
+   "source": "awani",
+   "start": 1269.471,
+   "end": 1270.54,
+   "run": 5,
+   "text": "Relapse maksudnya",
+   "wav_start": 1269.431,
+   "wav_end": 1270.5,
+   "out": 7.52
+  },
+  {
+   "source": "awani",
+   "start": 1271.397,
+   "end": 1274.39,
+   "run": 5,
+   "text": "gejala, simptom-simptom yang mereka pernah alami sebelum ni",
+   "wav_start": 1271.357,
+   "wav_end": 1274.35,
+   "out": 8.6
+  },
+  {
+   "source": "awani",
+   "start": 1274.6,
+   "end": 1275.6,
+   "run": 5,
+   "text": "dah tak ada dah sekarang.",
+   "wav_start": 1274.56,
+   "wav_end": 1275.56,
+   "out": 11.6
+  },
+  {
+   "source": "awani",
+   "start": 1275.56,
+   "end": 1278.13,
+   "run": 6,
+   "text": "Tapi at a certain point of time berlaku balik.",
+   "wav_start": 1275.52,
+   "wav_end": 1278.09,
+   "out": 12.6
+  },
+  {
+   "source": "awani",
+   "start": 1278.893,
+   "end": 1280.09,
+   "run": 7,
+   "text": "Bila dia berlaku balik,",
+   "wav_start": 1278.853,
+   "wav_end": 1280.05,
+   "out": 15.16
+  },
+  {
+   "source": "awani",
+   "start": 1280.55,
+   "end": 1284.57,
+   "run": 7,
+   "text": "kadang-kadang ada kes juga yang saya pernah jumpa, dia berlaku lagi teruk daripada sebelum ni.",
+   "wav_start": 1280.51,
+   "wav_end": 1284.53,
+   "out": 16.36
+  },
+  {
+   "source": "awani",
+   "start": 1285.172,
+   "end": 1287.735,
+   "run": 8,
+   "text": "Sampai tahap mungkin dia rasa macam dah tak nak hidup dah.",
+   "wav_start": 1285.132,
+   "wav_end": 1287.695,
+   "out": 20.36
+  },
+  {
+   "source": "awani",
+   "start": 1288.237,
+   "end": 1289.915,
+   "run": 9,
+   "text": "Rasa macam nak mengakhiri riwayat dia.",
+   "wav_start": 1288.197,
+   "wav_end": 1289.875,
+   "out": 22.92
+  },
+  {
+   "source": "awani",
+   "start": 1290.597,
+   "end": 1292.255,
+   "run": 10,
+   "text": "Rasa macam nak cederakan orang lain.",
+   "wav_start": 1290.557,
+   "wav_end": 1292.215,
+   "out": 24.6
+  },
+  {
+   "source": "awani",
+   "start": 1292.616,
+   "end": 1294.15,
+   "run": 11,
+   "text": "Sampai tahap macam tu pun saya pernah jumpa.",
+   "wav_start": 1292.576,
+   "wav_end": 1294.11,
+   "out": 26.24
+  },
+  {
+   "source": "awani",
+   "start": 1294.685,
+   "end": 1296.91,
+   "run": 12,
+   "text": "Kalau kes macam ni, saya akan minta dia datang balik,",
+   "wav_start": 1294.645,
+   "wav_end": 1296.87,
+   "out": 27.8
+  },
+  {
+   "source": "awani",
+   "start": 1297.8,
+   "end": 1298.76,
+   "run": 13,
+   "text": "jumpa dengan doktor",
+   "wav_start": 1297.76,
+   "wav_end": 1298.72,
+   "out": 30.04
+  },
+  {
+   "source": "awani",
+   "start": 1298.85,
+   "end": 1299.48,
+   "run": 13,
+   "text": "yang merawat,",
+   "wav_start": 1298.81,
+   "wav_end": 1299.44,
+   "out": 31.0
+  },
+  {
+   "source": "awani",
+   "start": 1299.89,
+   "end": 1302.495,
+   "run": 14,
+   "text": "jumpa balik dengan profesional kesihatan mental. Kita akan tanya",
+   "wav_start": 1299.85,
+   "wav_end": 1302.455,
+   "out": 31.64
+  },
+  {
+   "source": "awani",
+   "start": 1302.58,
+   "end": 1303.365,
+   "run": 14,
+   "text": "beberapa soalan.",
+   "wav_start": 1302.54,
+   "wav_end": 1303.325,
+   "out": 34.24
+  },
+  {
+   "source": "awani",
+   "start": 1303.312,
+   "end": 1303.635,
+   "run": 15,
+   "text": "Sebab",
+   "wav_start": 1303.272,
+   "wav_end": 1303.595,
+   "out": 35.04
+  },
+  {
+   "source": "awani",
+   "start": 1304.6,
+   "end": 1306.225,
+   "run": 16,
+   "text": "faktor dia banyak tau yang menyebabkan relapse ni.",
+   "wav_start": 1304.56,
+   "wav_end": 1306.185,
+   "out": 35.36
+  },
+  {
+   "source": "awani",
+   "start": 1306.201,
+   "end": 1306.84,
+   "run": 17,
+   "text": "Yang pertama,",
+   "wav_start": 1306.161,
+   "wav_end": 1306.8,
+   "out": 37.0
+  },
+  {
+   "source": "awani",
+   "start": 1308.89,
+   "end": 1311.73,
+   "run": 18,
+   "text": "tidak patuh kepada rawatan ubat, rawatan yang telah diberikan.",
+   "wav_start": 1308.85,
+   "wav_end": 1311.69,
+   "out": 37.64
+  },
+  {
+   "source": "awani",
+   "start": 1313.3,
+   "end": 1314.925,
+   "run": 19,
+   "text": "Kadang-kadang kita rasa dah okey,",
+   "wav_start": 1313.26,
+   "wav_end": 1314.885,
+   "out": 40.48
+  },
+  {
+   "source": "awani",
+   "start": 1314.982,
+   "end": 1315.985,
+   "run": 19,
+   "text": "dah kembali berfungsi,",
+   "wav_start": 1314.942,
+   "wav_end": 1315.945,
+   "out": 42.12
+  },
+  {
+   "source": "awani",
+   "start": 1316.72,
+   "end": 1317.65,
+   "run": 19,
+   "text": "tak payahlah makan ubat.",
+   "wav_start": 1316.68,
+   "wav_end": 1317.61,
+   "out": 43.12
+  },
+  {
+   "source": "awani",
+   "start": 1317.833,
+   "end": 1320.09,
+   "run": 20,
+   "text": "Ataupun ada persepsi yang negatif dengan ubat-ubatan.",
+   "wav_start": 1317.793,
+   "wav_end": 1320.05,
+   "out": 44.04
+  },
+  {
+   "source": "awani",
+   "start": 1320.29,
+   "end": 1321.0,
+   "run": 21,
+   "text": "Contohnya,",
+   "wav_start": 1320.25,
+   "wav_end": 1320.96,
+   "out": 46.28
+  },
+  {
+   "source": "awani",
+   "start": 1321.21,
+   "end": 1322.146,
+   "run": 21,
+   "text": "rasa macam",
+   "wav_start": 1321.17,
+   "wav_end": 1322.106,
+   "out": 47.0
+  },
+  {
+   "source": "awani",
+   "start": 1324.5,
+   "end": 1325.865,
+   "run": 22,
+   "text": "takut bergantung dengan ubat.",
+   "wav_start": 1324.46,
+   "wav_end": 1325.825,
+   "out": 47.96
+  },
+  {
+   "source": "awani",
+   "start": 1326.51,
+   "end": 1328.605,
+   "run": 23,
+   "text": "Takut orang kata kalau aku makan ubat psikiatri ni,",
+   "wav_start": 1326.47,
+   "wav_end": 1328.565,
+   "out": 49.36
+  },
+  {
+   "source": "awani",
+   "start": 1328.87,
+   "end": 1329.66,
+   "run": 23,
+   "text": "aku ni gila.",
+   "wav_start": 1328.83,
+   "wav_end": 1329.62,
+   "out": 51.44
+  },
+  {
+   "source": "awani",
+   "start": 1329.96,
+   "end": 1331.62,
+   "run": 24,
+   "text": "Takut dengan perspektif macam tu.",
+   "wav_start": 1329.92,
+   "wav_end": 1331.58,
+   "out": 52.24
+  },
+  {
+   "source": "awani",
+   "start": 1332.09,
+   "end": 1333.02,
+   "run": 25,
+   "text": "Seterusnya adalah",
+   "wav_start": 1332.05,
+   "wav_end": 1332.98,
+   "out": 53.88
+  },
+  {
+   "source": "awani",
+   "start": 1333.52,
+   "end": 1334.55,
+   "run": 25,
+   "text": "support system.",
+   "wav_start": 1333.48,
+   "wav_end": 1334.51,
+   "out": 54.84
+  },
+  {
+   "source": "awani",
+   "start": 1335.28,
+   "end": 1336.07,
+   "run": 26,
+   "text": "Dia makan ubat,",
+   "wav_start": 1335.24,
+   "wav_end": 1336.03,
+   "out": 55.88
+  },
+  {
+   "source": "awani",
+   "start": 1336.12,
+   "end": 1337.725,
+   "run": 26,
+   "text": "patuh dengan rawatan yang doktor berikan.",
+   "wav_start": 1336.08,
+   "wav_end": 1337.685,
+   "out": 56.68
+  },
+  {
+   "source": "awani",
+   "start": 1338.131,
+   "end": 1339.34,
+   "run": 27,
+   "text": "Support system dia pula,",
+   "wav_start": 1338.091,
+   "wav_end": 1339.3,
+   "out": 58.28
+  },
+  {
+   "source": "awani",
+   "start": 1340.92,
+   "end": 1343.805,
+   "run": 28,
+   "text": "hari-hari balik rumah tekanan daripada ibu bapa.",
+   "wav_start": 1340.88,
+   "wav_end": 1343.765,
+   "out": 59.52
+  },
+  {
+   "source": "awani",
+   "start": 1347.04,
+   "end": 1348.0,
+   "run": 29,
+   "text": "Ibu bapa kadang-kadang,",
+   "wav_start": 1347.0,
+   "wav_end": 1347.96,
+   "out": 62.4
+  },
+  {
+   "source": "awani",
+   "start": 1348.575,
+   "end": 1349.545,
+   "run": 30,
+   "text": "especially remaja,",
+   "wav_start": 1348.535,
+   "wav_end": 1349.505,
+   "out": 63.36
+  },
+  {
+   "source": "awani",
+   "start": 1349.819,
+   "end": 1350.635,
+   "run": 31,
+   "text": "suruh stop ubat.",
+   "wav_start": 1349.779,
+   "wav_end": 1350.595,
+   "out": 64.36
+  },
+  {
+   "source": "awani",
+   "start": 1350.842,
+   "end": 1352.068,
+   "run": 32,
+   "text": "Kata kau tak gila pun,",
+   "wav_start": 1350.802,
+   "wav_end": 1352.028,
+   "out": 65.2
+  },
+  {
+   "source": "awani",
+   "start": 1352.129,
+   "end": 1352.98,
+   "run": 32,
+   "text": "tak payah makan ubat.",
+   "wav_start": 1352.089,
+   "wav_end": 1352.94,
+   "out": 66.44
+  },
+  {
+   "source": "awani",
+   "start": 1353.135,
+   "end": 1354.085,
+   "run": 32,
+   "text": "Sampai tahap macam tu.",
+   "wav_start": 1353.095,
+   "wav_end": 1354.045,
+   "out": 67.28
+  },
+  {
+   "source": "awani",
+   "start": 1354.692,
+   "end": 1356.155,
+   "run": 33,
+   "text": "Support system dekat tempat kerja,",
+   "wav_start": 1354.652,
+   "wav_end": 1356.115,
+   "out": 68.24
+  },
+  {
+   "source": "awani",
+   "start": 1356.455,
+   "end": 1358.0,
+   "run": 33,
+   "text": "mungkin ada bos yang tidak memahami.",
+   "wav_start": 1356.415,
+   "wav_end": 1357.96,
+   "out": 69.72
+  },
+  {
+   "source": "awani",
+   "start": 1358.09,
+   "end": 1360.02,
+   "run": 34,
+   "text": "Kadang-kadang kalau patient ni dapat rawatan",
+   "wav_start": 1358.05,
+   "wav_end": 1359.98,
+   "out": 71.28
+  },
+  {
+   "source": "awani",
+   "start": 1360.29,
+   "end": 1362.69,
+   "run": 34,
+   "text": "ataupun tengah relapse, simptom mereka mungkin memerlukan MC.",
+   "wav_start": 1360.25,
+   "wav_end": 1362.65,
+   "out": 73.2
+  },
+  {
+   "source": "awani",
+   "start": 1362.812,
+   "end": 1364.21,
+   "run": 35,
+   "text": "Tapi bila bagi MC dekat bos,",
+   "wav_start": 1362.772,
+   "wav_end": 1364.17,
+   "out": 75.6
+  },
+  {
+   "source": "awani",
+   "start": 1364.41,
+   "end": 1366.475,
+   "run": 35,
+   "text": "alah kau ni mengada-ngada je ni, tak payah MC.",
+   "wav_start": 1364.37,
+   "wav_end": 1366.435,
+   "out": 77.0
+  },
+  {
+   "source": "awani",
+   "start": 1367.91,
+   "end": 1370.365,
+   "run": 36,
+   "text": "Benda tu boleh menyebabkan simptom relapse tu berlaku semula.",
+   "wav_start": 1367.87,
+   "wav_end": 1370.325,
+   "out": 79.08
+  },
+  {
+   "source": "awani",
+   "start": 1370.73,
+   "end": 1371.64,
+   "run": 37,
+   "text": "Kadang-kadang ada juga",
+   "wav_start": 1370.69,
+   "wav_end": 1371.6,
+   "out": 81.52
+  },
+  {
+   "source": "awani",
+   "start": 1373.101,
+   "end": 1374.975,
+   "run": 38,
+   "text": "penggunaan bahan terlarang pun boleh jadi juga.",
+   "wav_start": 1373.061,
+   "wav_end": 1374.935,
+   "out": 82.44
+  },
+  {
+   "source": "awani",
+   "start": 1376.29,
+   "end": 1377.34,
+   "run": 39,
+   "text": "Yang ni antara faktor-faktor",
+   "wav_start": 1376.25,
+   "wav_end": 1377.3,
+   "out": 84.28
+  },
+  {
+   "source": "awani",
+   "start": 1377.635,
+   "end": 1379.39,
+   "run": 40,
+   "text": "yang selalunya saya akan explore dulu.",
+   "wav_start": 1377.595,
+   "wav_end": 1379.35,
+   "out": 85.36
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 90.52
+}
