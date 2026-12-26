@@ -39,6 +39,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 05 | Apa perubahan awal yang perlu dilihat kepada pesakit ini, daripada segi perubahan emosi ke? (diri kita mungkin tak dapat detect, orang lain yang detect dulu → tiga kumpulan → 01 emosi: perubahan yang sangat-sangat drastik (sedih berpanjangan / gembira berlebih-lebihan / cepat marah) → 02 pemikiran: berfikiran negatif, fokus terganggu → 03 tingkah laku: perubahan yang ekstrem; skizofrenia, anxiety, kemurungan → cepat-cepat dapatkan bantuan) | 11:38–14:05 | 1:45 | **built, with user for QC** |
 | 06 | Apakah faktor perubahan drastik secara mengejut itu? (penyakit mental bukan satu faktor je, hasil gabungan beberapa faktor yang berinteraksi → tiga kumpulan → 01 biologikal: genetik / pengambilan bahan terlarang / masalah kesihatan → 02 psikologikal: personaliti, daya tahan diri, cara mengendalikan emosi dan masalah, cara dibesarkan → 03 sosial, faktor luaran: konflik, penderaan, masalah kewangan, persekitaran toksik, tak ada support system → digabungkan, risiko lagi meningkat → perumpamaan unggun api) | 15:20–17:51 | 1:56 | **built, with user for QC** |
 | 07 | Adakah ketiadaan simptom sudah mencukupi untuk menganggap seseorang itu pulih? (banyak elemen yang doktor tengok → sit down satu hingga dua jam, tanya everything: masalah personal, bahan terlarang, waktu kecil → kaitkan dengan simptom → mental status examination, tengok depan-depan, by observation: nangis-nangis / pandang sekeliling, curiga → ubat yang sewajarnya, appointment seterusnya → penilaian: simptom yang sebelum ni → yang kedua keupayaan tidur → fokus dan motivation → fungsi harian → hubungan dengan orang lain) | 18:03–20:30 | 1:42 | **built, with user for QC** |
+| 08 | Kenapa perkara sedemikian kembali berulang kepada mereka? (gejala berulang ni kita panggil relapse → simptom yang dah tak ada berlaku balik at a certain point of time → kadang-kadang lagi teruk daripada sebelum ni → saya akan minta dia datang balik, jumpa doktor yang merawat → faktor dia banyak: yang pertama tidak patuh kepada rawatan ubat (rasa dah okey; persepsi negatif) → seterusnya support system: ibu bapa, tempat kerja, MC → ada juga penggunaan bahan terlarang) | 20:51–23:00 | 1:31 | **built, with user for QC** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -467,12 +468,76 @@ pass with whole words, SFX +8 dB, face retouch, music 17.5 dB under the voice).
   on their cut frame.
 - No thumbnail/description yet (not asked).
 
+### Short 08 — session 9 (26 Dec 2026)
+
+User: "Hasilkan shorts yg seterusnya". Built with every standing preference (no question number, word-by-word filler
+pass with whole words, SFX +8 dB, face retouch, music 17.5 dB under the voice).
+
+- Source: after the station wipe (1232.84–1233.76) the host asks at 20:34–21:06, all of it on the wide two-shot
+  (1233.76–1268.68). Kept: one line of context and the core, "episod kemurungan dia, keresahan kembali berulang. /
+  kenapa perkara sedemikian kembali berulang kepada mereka" (two parts of his question joined, 5.4 s). Answer
+  21:07–23:00. Camera (pts; source frames are pts×25): **1268.68 Dr Azren single (31717)**, inside "…panggil
+  sebagai relapse", to 1381.60 (34540, two-shot, after the answer). No station wipe or split screen falls inside
+  this short. The station's name super replaces the strap text ≈1286–1291 (strap area, out of frame). Points in the
+  two-shot: host ≈ (1465, 428), Dr ≈ (436, 362).
+- Transcript: large-v3 on 1226–1629 s (`edit/s08/`, runs to the end of the recording) → MMS_FA per island →
+  `spec.py`. Cut: 57 ranges, 297 words, 87.12 s + 3.4 s hold.
+- Dropped: the host's lead-in, "mungkin", "dan sebagainya", "jadi", the middle of his question and "tetapi"; Dr
+  Azren's opener "Okey sebenarnya", "lah" ×6 (after *relapse*, the drawn one after *gila*, *remaja*, *stop ubat*,
+  *semula*, and "lah kan" after *ubat*), the restart "antara faktor dia", "of course", "macam tadilah saya kata
+  kalau", "apa orang panggil" ×2, "and yang" before *Seterusnya*, "kan" after *berikan*, "yang katakan macam",
+  "ataupun", the slip "certain" before *especially*, "tak apa sebenarnya" after *tak payah MC* (slurred into
+  "sebenarnya"), the restart "yang ambil bahan" before *penggunaan bahan terlarang*, "sebenarnya" ×2 (after *boleh
+  jadi juga* and at the very end), a doubled "yang" after *faktor-faktor*. Kept: "tau" in "faktor dia banyak tau
+  yang menyebabkan" (tau + yang are 0.08 s each and run together), "ni/tu", "pun", "je", "dah".
+- Wording checks: "sekarang" really runs to 1275.50 and "Tapi" is a soft word at 1275.54–1275.65 (the first islands
+  split inside "sekarang"); pins at *Tapi*, *Kadang-kadang* (×2: after "kalau", and after *memahami* with no dip
+  between), *Seterusnya* (drops "and yang"), *kadang-kadang,* / *especially* (drops "certain"), *gila.* / *Takut*
+  (drops the drawn "lah"), *faktor-faktor* and *dulu.*; `NO_SHRINK` keeps his own pauses after *rumah* and *Tapi*.
+  Captions spell "relapse", "support system", "patient" (he says "pesen"), "psikiatri", "especially", "explore",
+  "MC", and "Kadang-kadang" where he says "kekadang".
+- Checks: `hear_cut.py` decodes every range to its intended words ("Tapi" decodes weakly: it is soft in the source,
+  large-v3 reads "Tapi at the certain point of time"); large-v3 (no prompt) reads the intended text end to end on
+  the assembled cut (`verify.log`; it hears "terkanan" for *tekanan* and "mengandung ada je ni" for *mengada-ngada
+  je ni*, both his own pronunciation in the source); `check_sync` worst lag 0.1 ms.
+- **Sensitive lines** ("rasa macam dah tak nak hidup dah / nak mengakhiri riwayat dia / nak cederakan orang lain",
+  0:20–0:26): his own words, kept in the voice and in the captions without highlight colours; no graphic repeats
+  them and no SFX cue lands on them (the first build listed them as three panel rows; removed). No helpline, per
+  the standing preference.
+- Picture: hook title "Kenapa perkara sedemikian kembali berulang?" → question card with one framed window (host
+  out of the two-shot, `aw_qh` → Dr Azren out of the two-shot, `aw_qd`, for the answer's first words) → ten beats
+  alternating full-bleed (stack right of him) and split (panel below), each alternating two framings on its jump
+  cuts: full "Gejala berulang" (Relapse / simptom pernah alami, dah tak ada / at a certain point of time, berlaku
+  balik) + name lower-third → split "Bila berlaku balik" (ada kes juga yang saya pernah jumpa / berlaku lagi teruk
+  daripada sebelum ni / sampai tahap macam tu pun saya pernah jumpa) → full "Kes macam ni" (datang balik / doktor
+  yang merawat, profesional kesihatan mental / beberapa soalan) → split "Yang pertama" (faktor dia banyak / tidak
+  patuh kepada rawatan ubat / rasa dah okey / persepsi negatif) → full "Persepsi negatif" (takut bergantung / "aku
+  ni gila" / perspektif macam tu) → split "Seterusnya" (support system / patuh dengan rawatan / tekanan daripada
+  ibu bapa) → full "Ibu bapa" (suruh stop ubat / "kau tak gila pun" / sampai tahap macam tu) → split "Tempat
+  kerja" (bos yang tidak memahami / memerlukan MC) → full "Bila bagi MC" ("mengada-ngada je ni" / simptom relapse
+  berlaku semula) → split "Ada juga" (the three factors as small cards, the third lit; penggunaan bahan terlarang;
+  faktor-faktor yang selalunya saya akan explore dulu) → end card "Faktor dia banyak." with the three. **Only
+  "Yang pertama" and "Seterusnya" are his own counts; the end card's 01–03 are my labels** and its sub-lines are
+  summaries.
+- `storyboard.py` was assembled from the Short 07 storyboard's helper code plus new content; it stands alone.
+  End-card portrait: the AWANI one (copied from `shorts/s05/comp/` **after** prep.sh, which copies the TV AlHijrah
+  one). prep.sh was still upscaling when the first snapshots ran (38 undrawn video frames): wait for its "exit 0".
+- Face track: `face_dr0.json` (1268.68–1379.80 s, 556/556 detected).
+- Face retouch: `shorts/s08/retouch.sh`, 2042 face frames (two-shot + single), landmarks on all; 60 min in five
+  parts. The host's question and the end hold are left alone.
+- Export: `exports/ASTROAWANI_SHORT_08.mp4`, 90.6 s, 1080×1920 @25, 2263 frames. −14.0 LUFS, peak −2.2 dBFS,
+  music 17.6 dB under voice, SFX +8 dB, 73 cues (`finish.sh … -17.5 D 5 8 -2.4`). Audio offset vs cut within
+  0.05 ms at twelve points; frame pairs at twenty-seven switches (28, 136, 177, 290, 379, 509, 573, 695, 775, 876,
+  941, 1012, 1078, 1157, 1234, 1306, 1347, 1457, 1560, 1630, 1706, 1782, 1890, 1977, 2038, 2107, 2178) land on
+  their cut frame.
+- No thumbnail/description yet (not asked).
+
 ## Outstanding
 
-- User QC of Short 01 (second version) and Shorts 02–07. Shorts 01, 03, 05, 06 and 07 have no
+- User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06, 07 and 08 have no
   thumbnail/description yet; Short 04's are made but nothing is scheduled.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
-- Next question: after the wipe at 1232.84 s the host asks (≈20:34–21:03) "…kenapa perkara sedemikian kembali
-  berulang kepada mereka"; Dr Azren answers from ≈1264 s ("gejala berulang ni kita panggil sebagai relapse"), his
-  single starts at 1268.68 s. `edit/s07/` (large-v3) runs to 22:52; nothing after that is transcribed
-  (`edit/chunks/` holds only the first 12 min, medium model).
+- Next question: the host asks at 23:00–23:34 (1380.3–1414 s, two-shot then his single from 1389.20) "sejauh mana
+  pentingnya support system…"; Dr Azren answers from ≈1414.5 s, his single starts at 1417.76 (two-shot again
+  1510.92–1524.00 and from 1537.36; host single 1561.72; closing ≈1619). `edit/s08/` (large-v3) covers 1226 s to
+  the end of the recording, so that short needs no new transcription.
