@@ -1,0 +1,602 @@
+{
+ "version": 1,
+ "sources": {
+  "awani": "/home/user/tiktokvideo/videos/astroawani/raw/interview.mp4"
+ },
+ "ranges": [
+  {
+   "source": "awani",
+   "start": 1083.505,
+   "end": 1083.845,
+   "run": 0,
+   "text": "adakah",
+   "wav_start": 1083.465,
+   "wav_end": 1083.805,
+   "out": 0.0
+  },
+  {
+   "source": "awani",
+   "start": 1084.813,
+   "end": 1086.18,
+   "run": 1,
+   "text": "ketiadaan simptom",
+   "wav_start": 1084.773,
+   "wav_end": 1086.14,
+   "out": 0.32
+  },
+  {
+   "source": "awani",
+   "start": 1089.0,
+   "end": 1091.415,
+   "run": 2,
+   "text": "sudah mencukupi untuk menganggap seseorang itu pulih",
+   "wav_start": 1088.96,
+   "wav_end": 1091.375,
+   "out": 1.68
+  },
+  {
+   "source": "awani",
+   "start": 1101.732,
+   "end": 1102.785,
+   "run": 3,
+   "text": "banyak elemen",
+   "wav_start": 1101.692,
+   "wav_end": 1102.745,
+   "out": 4.08
+  },
+  {
+   "source": "awani",
+   "start": 1102.955,
+   "end": 1105.395,
+   "run": 4,
+   "text": "yang doktor tengok apabila doktor jumpa dengan patient",
+   "wav_start": 1102.915,
+   "wav_end": 1105.355,
+   "out": 5.16
+  },
+  {
+   "source": "awani",
+   "start": 1109.24,
+   "end": 1110.84,
+   "run": 5,
+   "text": "doktor akan sit down dengan dia,",
+   "wav_start": 1109.2,
+   "wav_end": 1110.8,
+   "out": 7.6
+  },
+  {
+   "source": "awani",
+   "start": 1110.99,
+   "end": 1113.26,
+   "run": 5,
+   "text": "duduk kira-kira dalam satu hingga dua jam.",
+   "wav_start": 1110.95,
+   "wav_end": 1113.22,
+   "out": 9.2
+  },
+  {
+   "source": "awani",
+   "start": 1113.48,
+   "end": 1115.055,
+   "run": 6,
+   "text": "doktor akan tanya everything",
+   "wav_start": 1113.44,
+   "wav_end": 1115.015,
+   "out": 11.48
+  },
+  {
+   "source": "awani",
+   "start": 1115.41,
+   "end": 1117.145,
+   "run": 7,
+   "text": "daripada masalah personal dia,",
+   "wav_start": 1115.37,
+   "wav_end": 1117.105,
+   "out": 13.04
+  },
+  {
+   "source": "awani",
+   "start": 1118.792,
+   "end": 1120.315,
+   "run": 8,
+   "text": "sejarah pengambilan bahan terlarang ke,",
+   "wav_start": 1118.752,
+   "wav_end": 1120.275,
+   "out": 14.8
+  },
+  {
+   "source": "awani",
+   "start": 1120.439,
+   "end": 1122.365,
+   "run": 8,
+   "text": "sejarah dia waktu kecil dulu macam mana.",
+   "wav_start": 1120.399,
+   "wav_end": 1122.325,
+   "out": 16.32
+  },
+  {
+   "source": "awani",
+   "start": 1122.89,
+   "end": 1123.925,
+   "run": 9,
+   "text": "everything kita akan tengok.",
+   "wav_start": 1122.85,
+   "wav_end": 1123.885,
+   "out": 18.24
+  },
+  {
+   "source": "awani",
+   "start": 1125.43,
+   "end": 1131.255,
+   "run": 10,
+   "text": "kita cuba kaitkan sama ada, adakah perubahan-perubahan benda-benda yang dia alami dalam kehidupan dia ni menyebabkan sesuatu",
+   "wav_start": 1125.39,
+   "wav_end": 1131.215,
+   "out": 19.28
+  },
+  {
+   "source": "awani",
+   "start": 1131.315,
+   "end": 1132.75,
+   "run": 10,
+   "text": "simptom tersebut berlaku.",
+   "wav_start": 1131.275,
+   "wav_end": 1132.71,
+   "out": 25.08
+  },
+  {
+   "source": "awani",
+   "start": 1133.185,
+   "end": 1135.45,
+   "run": 11,
+   "text": "Dan kalau kita dah dapat dia punya linkage tu,",
+   "wav_start": 1133.145,
+   "wav_end": 1135.41,
+   "out": 26.52
+  },
+  {
+   "source": "awani",
+   "start": 1136.195,
+   "end": 1136.87,
+   "run": 12,
+   "text": "sejarah dia,",
+   "wav_start": 1136.155,
+   "wav_end": 1136.83,
+   "out": 28.76
+  },
+  {
+   "source": "awani",
+   "start": 1137.06,
+   "end": 1139.725,
+   "run": 13,
+   "text": "kita akan buat penilaian seperti mental status examination.",
+   "wav_start": 1137.02,
+   "wav_end": 1139.685,
+   "out": 29.44
+  },
+  {
+   "source": "awani",
+   "start": 1139.69,
+   "end": 1140.705,
+   "run": 14,
+   "text": "Maksudnya doktor akan",
+   "wav_start": 1139.65,
+   "wav_end": 1140.665,
+   "out": 32.12
+  },
+  {
+   "source": "awani",
+   "start": 1141.455,
+   "end": 1143.39,
+   "run": 15,
+   "text": "tengok pesakit tu depan-depan.",
+   "wav_start": 1141.415,
+   "wav_end": 1143.35,
+   "out": 33.16
+  },
+  {
+   "source": "awani",
+   "start": 1143.411,
+   "end": 1144.675,
+   "run": 16,
+   "text": "Kita tengok, buat penilaian",
+   "wav_start": 1143.371,
+   "wav_end": 1144.635,
+   "out": 35.12
+  },
+  {
+   "source": "awani",
+   "start": 1146.23,
+   "end": 1147.995,
+   "run": 17,
+   "text": "perubahan bentuk badan dia by observation.",
+   "wav_start": 1146.19,
+   "wav_end": 1147.955,
+   "out": 36.4
+  },
+  {
+   "source": "awani",
+   "start": 1148.125,
+   "end": 1149.6,
+   "run": 18,
+   "text": "Kalau dia nampak macam nangis-nangis",
+   "wav_start": 1148.085,
+   "wav_end": 1149.56,
+   "out": 38.16
+  },
+  {
+   "source": "awani",
+   "start": 1149.975,
+   "end": 1151.78,
+   "run": 19,
+   "text": "mungkin bagi petanda dekat saya bahawa dia",
+   "wav_start": 1149.935,
+   "wav_end": 1151.74,
+   "out": 39.64
+  },
+  {
+   "source": "awani",
+   "start": 1152.0,
+   "end": 1153.175,
+   "run": 20,
+   "text": "sedang mengalami kemurungan.",
+   "wav_start": 1151.96,
+   "wav_end": 1153.135,
+   "out": 41.44
+  },
+  {
+   "source": "awani",
+   "start": 1153.705,
+   "end": 1154.61,
+   "run": 21,
+   "text": "Ada pesakit yang",
+   "wav_start": 1153.665,
+   "wav_end": 1154.57,
+   "out": 42.6
+  },
+  {
+   "source": "awani",
+   "start": 1155.6,
+   "end": 1158.34,
+   "run": 21,
+   "text": "pandang sekeliling, rasa curiga dengan keadaan semasa.",
+   "wav_start": 1155.56,
+   "wav_end": 1158.3,
+   "out": 43.48
+  },
+  {
+   "source": "awani",
+   "start": 1158.845,
+   "end": 1159.345,
+   "run": 22,
+   "text": "Itu mungkin",
+   "wav_start": 1158.805,
+   "wav_end": 1159.305,
+   "out": 46.2
+  },
+  {
+   "source": "awani",
+   "start": 1160.913,
+   "end": 1163.478,
+   "run": 23,
+   "text": "bagi petanda dekat doktor bahawa seorang tu mengalami psikosis.",
+   "wav_start": 1160.873,
+   "wav_end": 1163.438,
+   "out": 46.72
+  },
+  {
+   "source": "awani",
+   "start": 1165.105,
+   "end": 1167.255,
+   "run": 24,
+   "text": "doktor akan bagi ubat yang sewajarnya.",
+   "wav_start": 1165.065,
+   "wav_end": 1167.215,
+   "out": 49.28
+  },
+  {
+   "source": "awani",
+   "start": 1167.68,
+   "end": 1168.6,
+   "run": 25,
+   "text": "Bila kita bagi ubat,",
+   "wav_start": 1167.64,
+   "wav_end": 1168.56,
+   "out": 51.4
+  },
+  {
+   "source": "awani",
+   "start": 1168.72,
+   "end": 1170.79,
+   "run": 25,
+   "text": "selalunya kita akan bagi appointment yang seterusnya,",
+   "wav_start": 1168.68,
+   "wav_end": 1170.75,
+   "out": 52.32
+  },
+  {
+   "source": "awani",
+   "start": 1172.489,
+   "end": 1173.53,
+   "run": 26,
+   "text": "patient akan datang.",
+   "wav_start": 1172.449,
+   "wav_end": 1173.49,
+   "out": 54.4
+  },
+  {
+   "source": "awani",
+   "start": 1174.05,
+   "end": 1177.15,
+   "run": 27,
+   "text": "Selepas dia makan ubat, kita akan buat penilaian dari segi dia punya",
+   "wav_start": 1174.01,
+   "wav_end": 1177.11,
+   "out": 55.44
+  },
+  {
+   "source": "awani",
+   "start": 1177.49,
+   "end": 1178.695,
+   "run": 28,
+   "text": "simptom yang sebelum ni.",
+   "wav_start": 1177.45,
+   "wav_end": 1178.655,
+   "out": 58.56
+  },
+  {
+   "source": "awani",
+   "start": 1180.027,
+   "end": 1180.77,
+   "run": 29,
+   "text": "Contohlah,",
+   "wav_start": 1179.987,
+   "wav_end": 1180.73,
+   "out": 59.76
+  },
+  {
+   "source": "awani",
+   "start": 1181.32,
+   "end": 1182.25,
+   "run": 30,
+   "text": "bila dia ada kemurungan",
+   "wav_start": 1181.28,
+   "wav_end": 1182.21,
+   "out": 60.48
+  },
+  {
+   "source": "awani",
+   "start": 1182.45,
+   "end": 1185.87,
+   "run": 31,
+   "text": "rasa sedih yang berpanjangan, adakah masih berlaku lagi dalam dua minggu kebelakangan ni,",
+   "wav_start": 1182.41,
+   "wav_end": 1185.83,
+   "out": 61.4
+  },
+  {
+   "source": "awani",
+   "start": 1186.03,
+   "end": 1187.23,
+   "run": 32,
+   "text": "selepas kita berikan ubat,",
+   "wav_start": 1185.99,
+   "wav_end": 1187.19,
+   "out": 64.84
+  },
+  {
+   "source": "awani",
+   "start": 1187.775,
+   "end": 1189.09,
+   "run": 32,
+   "text": "adakah ianya berkurang.",
+   "wav_start": 1187.735,
+   "wav_end": 1189.05,
+   "out": 66.04
+  },
+  {
+   "source": "awani",
+   "start": 1189.49,
+   "end": 1190.125,
+   "run": 33,
+   "text": "Itu satulah.",
+   "wav_start": 1189.45,
+   "wav_end": 1190.085,
+   "out": 67.36
+  },
+  {
+   "source": "awani",
+   "start": 1190.24,
+   "end": 1191.05,
+   "run": 34,
+   "text": "Yang kedua adalah",
+   "wav_start": 1190.2,
+   "wav_end": 1191.01,
+   "out": 68.0
+  },
+  {
+   "source": "awani",
+   "start": 1191.34,
+   "end": 1192.63,
+   "run": 34,
+   "text": "keupayaan dia untuk tidur.",
+   "wav_start": 1191.3,
+   "wav_end": 1192.59,
+   "out": 68.8
+  },
+  {
+   "source": "awani",
+   "start": 1192.85,
+   "end": 1194.87,
+   "run": 35,
+   "text": "Selalu juga kita akan menilai benda ni.",
+   "wav_start": 1192.81,
+   "wav_end": 1194.83,
+   "out": 70.12
+  },
+  {
+   "source": "awani",
+   "start": 1195.71,
+   "end": 1197.56,
+   "run": 36,
+   "text": "Selalunya bila ada penyakit-penyakit mental tertentu,",
+   "wav_start": 1195.67,
+   "wav_end": 1197.52,
+   "out": 72.16
+  },
+  {
+   "source": "awani",
+   "start": 1198.16,
+   "end": 1198.885,
+   "run": 37,
+   "text": "kebanyakan",
+   "wav_start": 1198.12,
+   "wav_end": 1198.845,
+   "out": 74.0
+  },
+  {
+   "source": "awani",
+   "start": 1199.16,
+   "end": 1201.64,
+   "run": 37,
+   "text": "simptom yang akan affect adalah seperti gangguan tidur,",
+   "wav_start": 1199.12,
+   "wav_end": 1201.6,
+   "out": 74.72
+  },
+  {
+   "source": "awani",
+   "start": 1202.045,
+   "end": 1202.865,
+   "run": 38,
+   "text": "di mana mereka",
+   "wav_start": 1202.005,
+   "wav_end": 1202.825,
+   "out": 77.2
+  },
+  {
+   "source": "awani",
+   "start": 1203.41,
+   "end": 1205.495,
+   "run": 38,
+   "text": "kerap terjaga malam, susah nak initiate tidur.",
+   "wav_start": 1203.37,
+   "wav_end": 1205.455,
+   "out": 78.04
+  },
+  {
+   "source": "awani",
+   "start": 1205.743,
+   "end": 1207.825,
+   "run": 39,
+   "text": "Kita akan tengok juga performance tidur dia macam mana.",
+   "wav_start": 1205.703,
+   "wav_end": 1207.785,
+   "out": 80.12
+  },
+  {
+   "source": "awani",
+   "start": 1208.151,
+   "end": 1208.885,
+   "run": 40,
+   "text": "Yang seterusnya adalah",
+   "wav_start": 1208.111,
+   "wav_end": 1208.845,
+   "out": 82.2
+  },
+  {
+   "source": "awani",
+   "start": 1209.85,
+   "end": 1211.565,
+   "run": 41,
+   "text": "fokus dan juga motivation dia,",
+   "wav_start": 1209.81,
+   "wav_end": 1211.525,
+   "out": 82.92
+  },
+  {
+   "source": "awani",
+   "start": 1212.27,
+   "end": 1214.31,
+   "run": 42,
+   "text": "sama ada dia dah boleh fokus buat",
+   "wav_start": 1212.23,
+   "wav_end": 1214.27,
+   "out": 84.64
+  },
+  {
+   "source": "awani",
+   "start": 1214.37,
+   "end": 1215.81,
+   "run": 42,
+   "text": "tugas-tugasan harian dia.",
+   "wav_start": 1214.33,
+   "wav_end": 1215.77,
+   "out": 86.68
+  },
+  {
+   "source": "awani",
+   "start": 1216.211,
+   "end": 1216.54,
+   "run": 43,
+   "text": "Seterusnya",
+   "wav_start": 1216.171,
+   "wav_end": 1216.5,
+   "out": 88.12
+  },
+  {
+   "source": "awani",
+   "start": 1217.014,
+   "end": 1218.585,
+   "run": 44,
+   "text": "fungsi harian dia,",
+   "wav_start": 1216.974,
+   "wav_end": 1218.545,
+   "out": 88.48
+  },
+  {
+   "source": "awani",
+   "start": 1218.62,
+   "end": 1219.215,
+   "run": 45,
+   "text": "dah mula",
+   "wav_start": 1218.58,
+   "wav_end": 1219.175,
+   "out": 90.08
+  },
+  {
+   "source": "awani",
+   "start": 1220.323,
+   "end": 1222.475,
+   "run": 46,
+   "text": "tahu macam mana nak menguruskan tekanan di tempat kerja,",
+   "wav_start": 1220.283,
+   "wav_end": 1222.435,
+   "out": 90.68
+  },
+  {
+   "source": "awani",
+   "start": 1224.06,
+   "end": 1226.52,
+   "run": 47,
+   "text": "boleh menjalankan rutin harian seperti biasa di rumah.",
+   "wav_start": 1224.02,
+   "wav_end": 1226.48,
+   "out": 92.84
+  },
+  {
+   "source": "awani",
+   "start": 1226.87,
+   "end": 1230.02,
+   "run": 48,
+   "text": "Hubungan dia dengan orang lain pun kita akan tengok juga macam mana.",
+   "wav_start": 1226.83,
+   "wav_end": 1229.98,
+   "out": 95.28
+  }
+ ],
+ "grade": "none",
+ "tail_hold": 3.4,
+ "overlays": [],
+ "total_duration_s": 101.8
+}
