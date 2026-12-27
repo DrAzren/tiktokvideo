@@ -114,8 +114,8 @@ scene("s11", "mg", t_u1, t_u2, "sun", mid(tb("s11k", "Kemurungan &amp; OCD", "nv
       [("#s11k", A("kemurungan", t_u1), "tab"), ("#s11h", A("dos"), "rise"), ("#s11t", A("permulaan"), "drop"), ("#s11d", A("50") - 0.02, "slam")], bg="dawn")
 scene("s12", "mg", t_u2, t_jk, "cloud", mid('<div class="tri">' + tb("s12a", "Panik", "or sm") + tb("s12b", "PTSD", "or sm") + tb("s12c", "Anxiety sosial", "or sm") + "</div>", kick("s12h", "Dos permulaan"), HALF("s12t", 1), '<div class="ds" id="s12d"><b id="s12n">25</b><i>mg<br/>sehari</i></div>'),
       [("#s12a", A("gangguan", t_u2), "tab"), ("#s12b", A("PTSD", t_u2), "tab"), ("#s12c", A("anxiety", t_u2), "tab"), ("#s12h", A("sosial", t_u2) + 0.1, "rise"), ("#s12t", A("sosial", t_u2) + 0.25, "drop"), ("#s12d", A("25") - 0.02, "slam")], bg="night")
-scene("s13", "broll", t_jk, t_ia3, "iris", top(tb("s13a", "NAIK PERLAHAN", "or"), tb("s13k", "jika perlu, oleh doktor", "sm")) + low(tb("s13b", "sehingga 200 mg sehari", "md2")),
-      [("#s13k", A("perlu", t_jk), "tab"), ("#s13a", A("naikkan"), "tab"), ("#s13b", A("sehingga"), "tab")], src="t4")
+scene("s13", "broll", t_jk, t_ia3, "iris", top(tb("s13a", "NAIK PERLAHAN", "or")) + '<div class="under">' + tb("s13b", "sehingga 200 mg sehari", "md2") + "</div>",
+      [("#s13a", A("naikkan"), "tab"), ("#s13b", A("sehingga"), "tab")], src="t4")
 PLATE = '<circle cx="190" cy="190" r="176" fill="#fff"/><circle cx="190" cy="190" r="120" fill="none" stroke="#E6D9C8" stroke-width="10"/>'
 RICE = '<path d="M108 214C104 130 150 104 190 104S276 130 272 214C240 240 140 240 108 214z" fill="#FFD79A"/><circle cx="240" cy="232" r="26" fill="#FF6B1A"/><circle cx="146" cy="236" r="20" fill="#4E9A57"/>'
 pc = lambda i, inner, t: f'<div class="pcd" id="{i}">{svg(PLATE + inner, "", "0 0 380 380")}<svg class="ok" viewBox="0 0 122 122"><circle cx="61" cy="61" r="58" fill="{SU}"/>{TICK(i + "k")}</svg><p>{t}</p></div>'

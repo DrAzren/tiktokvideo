@@ -8,7 +8,7 @@ E=link(bpy.data.objects.new('E',None)); E.location=(0,0,T-.1)
 bf=box('bf',(W+.16,.05,HH+.25),(0,.05,-HH/2-.05),ba,.02); bf.parent=E; bk=link(bpy.data.objects.new('bk',None)); bk.parent=E; b2=box('b2',(W+.16,.05,HH+.25),(0,.0,-HH/2-.05),ba,.02); b2.parent=bk; bk.rotation_euler=(.55,0,0)
 E.rotation_euler=(-A,0,0)
 def page(n,k):
-    e=link(bpy.data.objects.new('pg',None)); e.parent=E; e.location=(0,-.02-.012*(5-k),0)
+    e=link(bpy.data.objects.new('pg',None)); e.parent=E; e.location=(0,-.02-.026*(k-1),0)
     for o in (box('pp',(W,.008,HH),(0,0,-HH/2-.06),pa,.002),box('hd',(W,.01,.62),(0,-.002,-.37),re,.002)): o.parent=e
     text('MINGGU',(0,-.012,-.37),.3,pa,.004,e); text(str(n),(0,-.012,-1.55),1.5,ink,.006,e); return e
 for k,(n,f) in enumerate(((4,14),(5,50),(6,None))):
