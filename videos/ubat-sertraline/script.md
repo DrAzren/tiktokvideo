@@ -1,6 +1,6 @@
 # Siri Ubat Psikiatri #7 — Sertraline (Zoloft)
 
-DRAF: menunggu kelulusan pengguna. B-roll: guna semula klip sedia ada + klip objek baharu dengan kod (pilihan pengguna).
+DILULUSKAN 2026-12-27. B-roll: guna semula klip sedia ada + klip objek baharu dengan kod (pilihan pengguna).
 
 Ubat kemurungan… tapi dalam satu kajian, kesan awal yang paling jelas ialah pada rasa CEMAS! Namanya… SERTRALINE.
 Hai, saya Dr. Azren.
