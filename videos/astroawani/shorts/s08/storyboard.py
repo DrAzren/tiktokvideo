@@ -178,7 +178,7 @@ marks = {
     "H1:2": Y, "H1:4": C, "H1:8": Y, "H2:1": C, "H2:5": Y,
     "D0:2": C, "D0:3": C, "D0:8": Y, "D1:1": Y, "D1:4": C, "D1:12": C, "D1:13": C, "D1:15": Y,
     "D2:3": C, "D2:4": C, "D2:6": C, "D2:7": Y, "D2:8": Y,
-    "D3:2": C, "D3:3": C, "D3:6": C, "D3:14": Y, "D3:15": Y, "D4:1": C, "D7:6": C, "D7:7": C,
+    "D3:2": C, "D3:3": C, "D3:6": C, "D3:14": Y, "D3:15": Y,
     "D8:8": Y, "D8:9": Y, "D9:2": C, "D9:4": Y, "D10:3": Y, "D10:4": C, "D10:5": C, "D10:10": Y,
     "D11:4": Y, "D11:6": Y, "D11:10": C, "D12:1": Y, "D12:4": C, "D12:5": Y, "D12:7": C, "D12:8": Y,
     "D13:9": Y, "D13:12": C, "D13:13": C, "D13:14": Y, "D14:2": C, "D14:4": Y, "D14:6": C,
@@ -191,7 +191,7 @@ marks = {
 }
 # a new caption page on every jump cut, plus the phrase starts inside the longer ranges
 breaks = {next(w["id"] for w in c.words if w["range"] == n) for n in range(len(c.edl["ranges"]))}
-breaks |= {"H2:4", "D0:5", "D1:5", "D1:8", "D2:4", "D2:7", "D3:8", "D3:12", "D3:16", "D4:4", "D4:8", "D5:3", "D6:3", "D7:4", "D8:4", "D8:7",
+breaks |= {"H2:4", "D0:5", "D1:5", "D1:8", "D2:4", "D2:7", "D3:8", "D3:12", "D3:16", "D8:4", "D8:7",
            "D10:3", "D10:6", "D11:8", "D12:7", "D12:9", "D13:8", "D14:3", "D16:3", "D16:6", "D17:3", "D19:5", "D20:11", "D21:6", "D23:2",
            "D24:2", "D24:9", "D24:11", "D25:3", "D25:9", "D25:12", "D26:3", "D26:7", "D27:9", "D28:6"}
 # ... minus the cuts that would strand one or two words on a page of their own
@@ -405,7 +405,6 @@ c.add(f"""
     <div class="t1" style="font-size:44px"><span class="ib" id="bb-c1">yang saya <b>pernah jumpa</b></span></div></div>
   <div class="abs glass fbox" id="bb-a" style="left:0;top:238px;width:960px;height:104px;font-size:44px;letter-spacing:-.02em">
     <span>Berlaku <b>lagi teruk</b></span><span class="pill" id="bb-a1" style="margin-left:auto;font-size:30px">daripada sebelum ni</span></div>
-  <div class="abs psub" id="bb-b" style="left:4px;top:366px">Sampai tahap macam tu pun <b>saya pernah jumpa</b></div>
 </div>
 <div id="f1" class="abs panel">
   <span class="chip y" id="f1-chip">Yang pertama</span>
@@ -440,16 +439,15 @@ c.add(f"""
   <div class="abs psub" id="bt-b" style="left:4px;top:318px">Antara faktor-faktor yang selalunya <b>saya akan explore dulu</b></div>
 </div>
 """)
-# B. bila dia berlaku balik: lagi teruk daripada sebelum ni. The three "rasa macam ..." lines stay in the captions only:
-#    no graphic repeats or highlights them, and no cue lands on them.
+# B. bila dia berlaku balik: ada kes juga yang saya pernah jumpa -> lagi teruk daripada sebelum ni
+#    (the four "sampai tahap ..." sentences that followed are out of the cut: user QC, 27 Dec)
 c.show("#bb", t_b, t_c, fade_in=0, fade_out=0)
 c.js(pop("#bb-chip", t_b + 0.03), rise("#bb-c", T("D3:4", LEAD)), rise("#bb-c1", T("D3:8", LEAD), 16, 0.28), rise("#bb-a", T("D3:12", LEAD)),
-     punch("#bb-a1", T("D3:16", LEAD)), rise("#bb-b", T("D7:0", LEAD), 10, 0.3))
+     punch("#bb-a1", T("D3:16", LEAD)))
 c.sfx(t_b, "whoosh", 0.6)
 c.sfx(T("D3:4", LEAD), "pop", 0.7)
 c.sfx(T("D3:12", LEAD), "pop", 0.7)
 c.sfx(T("D3:16", LEAD), "tick", 0.6)
-c.sfx(T("D7:0", LEAD), "tick", 0.6)
 # D. faktor dia banyak -> yang pertama, tidak patuh kepada rawatan ubat -> rasa dah okey -> persepsi negatif
 c.show("#f1", t_d, t_e, fade_in=0, fade_out=0)
 c.js(pop("#f1-chip", T("D12:0", LEAD)), rise("#f1-a", t_d + 0.05), punch("#f1-a1", T("D11:9", LEAD)), rise("#f1-c", T("D12:0", LEAD)),
@@ -491,40 +489,47 @@ c.sfx(T("D27:9", LEAD), "tick", 0.7)
 c.sfx(T("D28:0", LEAD), "pop", 0.7)
 
 # ====================================================================================================
-# 4. END CARD   (full screen over the held last frame; his own words)
+# 4. END CARD   (full screen over the held last frame)
+#    The three factors are Dr Azren's own text, supplied at QC on 27 Dec ("End card ganti dgn tulis faktor2 relapse
+#    yang lain"); they are not said in the interview, so the card is titled "yang lain" and the credit reads "Video:".
 # ====================================================================================================
-fl = [("Rawatan ubat", "tidak patuh kepada rawatan"), ("Support system", "ibu bapa, tempat kerja"), ("Bahan terlarang", "pun boleh jadi juga")]
+fl = [("Tidak <em>konsisten</em> dengan rawatan", ""),
+      ("<em>Stressor</em> yang berlebihan<br>dan berpanjangan", "masalah rumah tangga, masalah kewangan, buli"),
+      ("Tidak tahu mengendalikan<br><em>emosi</em> dengan baik", "")]
+ftop = [716, 806, 992]
 c.add(f"""
 <div id="fin" class="abs" style="inset:0;visibility:hidden">
   <div class="abs" style="left:60px;top:270px"><span class="chip" id="fin-chip">Relapse</span></div>
-  <div class="abs fbig" id="fin-0" style="left:60px;top:356px;font-size:88px">Faktor dia</div>
-  <div class="abs fser" id="fin-2" style="left:56px;top:458px">banyak.</div>
+  <div class="abs fbig" id="fin-0" style="left:60px;top:356px;font-size:88px">Faktor-faktor</div>
+  <div class="abs fser" id="fin-2" style="left:56px;top:458px">yang lain.</div>
   <i class="abs" id="fin-bar" style="left:60px;top:642px;width:560px;height:9px;border-radius:5px;background:{YELLOW};transform-origin:left center"></i>
-  {''.join(f'<div class="abs flist" id="fin-l{i}" style="left:60px;top:{706 + i * 92}px;font-size:46px"><b style="font-size:54px;width:96px">0{i + 1}</b>{a}<span style="font-size:29px">{b}</span></div>' for i, (a, b) in enumerate(fl))}
-  <div class="abs" id="fin-by" style="left:60px;top:1010px;width:960px;display:flex;align-items:center;gap:20px">
+  {''.join(f'<div class="abs fitem" id="fin-l{i}" style="left:60px;top:{ftop[i]}px"><b>0{i + 1}</b><div><div class="ft">{a}</div>{f"<div class=fs>{b}</div>" if b else ""}</div></div>' for i, (a, b) in enumerate(fl))}
+  <div class="abs" id="fin-by" style="left:60px;top:1150px;width:960px;display:flex;align-items:center;gap:20px">
     <img src="avatar_end.jpg" class="ava" style="width:84px;height:84px" alt="" />
-    <div><div class="by2" style="font-size:40px">Dr Azren <span style="font-size:30px">· Doktor Psikiatri</span></div><div class="credit" style="font-size:22px;margin-top:4px">Sumber: AWANI Pagi · Astro AWANI</div></div>
+    <div><div class="by2" style="font-size:40px">Dr Azren <span style="font-size:30px">· Doktor Psikiatri</span></div><div class="credit" style="font-size:22px;margin-top:4px">Video: AWANI Pagi · Astro AWANI</div></div>
   </div>
 </div>
 """, f"""
 .fbig{{font-weight:800;font-size:112px;line-height:1.04;letter-spacing:-.03em;white-space:nowrap;opacity:0;}}
 .fser{{font-family:{SERIF};font-style:italic;font-size:150px;line-height:1;color:{YELLOW};opacity:0;white-space:nowrap;}}
 #fin-by, #fin-chip{{opacity:0;}}
-.flist{{font-weight:800;font-size:46px;letter-spacing:-.015em;white-space:nowrap;opacity:0;}}
-.flist b{{display:inline-block;width:96px;font-family:{SERIF};font-style:italic;font-weight:400;font-size:54px;color:{CYAN};}}
-.flist span{{font-weight:700;font-size:30px;color:{MUTED};margin-left:18px;letter-spacing:0;}}
+.fitem{{width:960px;display:flex;align-items:flex-start;opacity:0;}}
+.fitem b{{flex:0 0 96px;font-family:{SERIF};font-style:italic;font-weight:400;font-size:58px;line-height:1;color:{CYAN};}}
+.fitem .ft{{font-weight:800;font-size:46px;line-height:1.16;letter-spacing:-.015em;}}
+.fitem .ft em{{font-style:normal;color:{YELLOW};}}
+.fitem .fs{{font-weight:700;font-size:29px;line-height:1.25;color:{MUTED};margin-top:10px;}}
 """)
 c.show("#fin", t_fin, None)
 c.js(pop("#fin-chip", t_fin + 0.15), rise("#fin-0", t_fin + 0.15, 40),
      rise("#fin-2", t_fin + 0.4, 50, 0.45),
      f"tl.fromTo('#fin-bar', {{scaleX:0}}, {{scaleX:1, duration:0.5, ease:'power3.out'}}, {qf(t_fin + 0.7)});",
-     *[slide(f"#fin-l{i}", t_fin + 0.95 + 0.26 * i, -40) for i in range(len(fl))],
-     rise("#fin-by", t_fin + 1.9, 26, 0.45))
+     *[slide(f"#fin-l{i}", t_fin + 1.0 + 0.6 * i, -40) for i in range(len(fl))],
+     rise("#fin-by", t_fin + 2.9, 26, 0.45))
 c.sfx(t_fin, "whoosh", 0.8)
 c.sfx(t_fin + 0.4, "hit", 0.8)
 for i in range(len(fl)):
-    c.sfx(t_fin + 0.95 + 0.26 * i, "tick", 0.6)
-c.sfx(t_fin + 1.9, "pop", 0.6)
+    c.sfx(t_fin + 1.0 + 0.6 * i, "tick", 0.6)
+c.sfx(t_fin + 2.9, "pop", 0.6)
 
 c.write()
 print("keys:", [(round(k[0], 2), k[1]) for k in keys])

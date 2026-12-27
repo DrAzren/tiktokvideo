@@ -39,7 +39,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 05 | Apa perubahan awal yang perlu dilihat kepada pesakit ini, daripada segi perubahan emosi ke? (diri kita mungkin tak dapat detect, orang lain yang detect dulu → tiga kumpulan → 01 emosi: perubahan yang sangat-sangat drastik (sedih berpanjangan / gembira berlebih-lebihan / cepat marah) → 02 pemikiran: berfikiran negatif, fokus terganggu → 03 tingkah laku: perubahan yang ekstrem; skizofrenia, anxiety, kemurungan → cepat-cepat dapatkan bantuan) | 11:38–14:05 | 1:45 | **built, with user for QC** |
 | 06 | Apakah faktor perubahan drastik secara mengejut itu? (penyakit mental bukan satu faktor je, hasil gabungan beberapa faktor yang berinteraksi → tiga kumpulan → 01 biologikal: genetik / pengambilan bahan terlarang / masalah kesihatan → 02 psikologikal: personaliti, daya tahan diri, cara mengendalikan emosi dan masalah, cara dibesarkan → 03 sosial, faktor luaran: konflik, penderaan, masalah kewangan, persekitaran toksik, tak ada support system → digabungkan, risiko lagi meningkat → perumpamaan unggun api) | 15:20–17:51 | 1:56 | **built, with user for QC** |
 | 07 | Adakah ketiadaan simptom sudah mencukupi untuk menganggap seseorang itu pulih? (banyak elemen yang doktor tengok → sit down satu hingga dua jam, tanya everything: masalah personal, bahan terlarang, waktu kecil → kaitkan dengan simptom → mental status examination, tengok depan-depan, by observation: nangis-nangis / pandang sekeliling, curiga → ubat yang sewajarnya, appointment seterusnya → penilaian: simptom yang sebelum ni → yang kedua keupayaan tidur → fokus dan motivation → fungsi harian → hubungan dengan orang lain) | 18:03–20:30 | 1:42 | **built, with user for QC** |
-| 08 | Kenapa perkara sedemikian kembali berulang kepada mereka? (gejala berulang ni kita panggil relapse → simptom yang dah tak ada berlaku balik at a certain point of time → kadang-kadang lagi teruk daripada sebelum ni → saya akan minta dia datang balik, jumpa doktor yang merawat → faktor dia banyak: yang pertama tidak patuh kepada rawatan ubat (rasa dah okey; persepsi negatif) → seterusnya support system: ibu bapa, tempat kerja, MC → ada juga penggunaan bahan terlarang) | 20:51–23:00 | 1:31 | **built, with user for QC** |
+| 08 | Kenapa perkara sedemikian kembali berulang kepada mereka? (gejala berulang ni kita panggil relapse → simptom yang dah tak ada berlaku balik at a certain point of time → kadang-kadang lagi teruk daripada sebelum ni → saya akan minta dia datang balik, jumpa doktor yang merawat → faktor dia banyak: yang pertama tidak patuh kepada rawatan ubat (rasa dah okey; persepsi negatif) → seterusnya support system: ibu bapa, tempat kerja, MC → ada juga penggunaan bahan terlarang) | 20:51–23:00 | 1:26 | **v2 after user QC, with user** |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -531,6 +531,29 @@ pass with whole words, SFX +8 dB, face retouch, music 17.5 dB under the voice).
   941, 1012, 1078, 1157, 1234, 1306, 1347, 1457, 1560, 1630, 1706, 1782, 1890, 1977, 2038, 2107, 2178) land on
   their cut frame.
 - No thumbnail/description yet (not asked).
+
+### Short 08 — session 10 (27 Dec 2026): user QC
+
+User: "Buang ayat 0.20-0.27. End card ganti dgn tulis faktor2 relapse yang lain. 1. Tidak konsisten dengan rawatan
+2. Stressor yang berlebihan dan berpanjang (masalah rumah tangga, masalah kewangan, buli) 3. Tidak tahu mengendali
+emosi dengan baik".
+
+- Cut: islands D4–D7 (1284.4–1294.0, "Sampai tahap mungkin dia rasa macam dah tak nak hidup dah … Sampai tahap macam
+  tu pun saya pernah jumpa.") removed from `spec.py`; "…lagi teruk daripada sebelum ni." now runs straight into
+  "Kalau kes macam ni, saya akan minta dia datang balik". 53 ranges, 266 words, 79.68 s. `TAIL_HOLD` 3.4 → 6.0 s so
+  the longer end card can be read. `hear_cut.py` and large-v3 (`verify.log`) read the join cleanly; `check_sync`
+  worst lag 0.1 ms.
+- Storyboard: the "Bila berlaku balik" panel loses its last line; **end card is now the user's own text**, not
+  words from the interview: chip "Relapse", title "Faktor-faktor yang lain.", 01 "Tidak konsisten dengan rawatan",
+  02 "Stressor yang berlebihan dan berpanjangan" + "masalah rumah tangga, masalah kewangan, buli", 03 "Tidak tahu
+  mengendalikan emosi dengan baik"; credit line reads "Video: AWANI Pagi · Astro AWANI". Two spellings completed by
+  me (user wrote "berpanjang", "mengendali"); told the user.
+- Retouch: re-run on the new cut from the cache (1856 face frames, 5 min; the first pass's parts are in
+  `retouch_v1/`).
+- Export (replaces the first): `exports/ASTROAWANI_SHORT_08.mp4`, 85.7 s, 2142 frames. −14.0 LUFS, peak −1.8 dBFS,
+  music 17.5 dB under voice, 72 cues. Audio offset vs cut within 0.06 ms at twelve points; frame pairs at
+  twenty-five switches (28, 136, 177, 290, 379, 509, 589, 690, 755, 826, 892, 971, 1048, 1120, 1161, 1271, 1374,
+  1444, 1520, 1596, 1704, 1791, 1852, 1921, 1992) land on their cut frame.
 
 ## Outstanding
 

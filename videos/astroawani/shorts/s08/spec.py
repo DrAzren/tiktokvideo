@@ -30,14 +30,8 @@ _TEXT = {
            "Tapi|tape{<1275.52} at|et a|e certain|seten point|poin of time|taim berlaku|belaku balik."),
     "D3": (1277.9, 1284.5,
            "Bila dia berlaku|belaku balik, kadang-kadang ada kes juga yang saya pernah jumpa, dia berlaku|belaku lagi teruk daripada sebelum ni."),
-    "D4": (1284.4, 1287.55,
-           "Sampai tahap mungkin dia rasa macam dah tak nak hidup dah."),
-    "D5": (1287.4, 1289.8,
-           "Rasa macam nak mengakhiri riwayat dia."),
-    "D6": (1289.7, 1292.1,
-           "Rasa macam nak cederakan orang lain."),
-    "D7": (1292.0, 1294.0,
-           "Sampai tahap macam tu pun saya pernah jumpa."),
+    # D4-D7 (1284.4-1294.0: "Sampai tahap mungkin dia rasa macam dah tak nak hidup dah ... Sampai tahap macam tu pun
+    # saya pernah jumpa.") are left out at the user's request (QC 27 Dec: "Buang ayat 0.20-0.27").
     "D8": (1293.85, 1296.95,
            "Kalau kes macam ni, saya akan|kan minta dia datang balik,"),
     "D9": (1297.2, 1299.3,
@@ -118,7 +112,7 @@ def _parse():
 
 ISLANDS, KEEP = _parse()
 NO_SHRINK = {("D20", 10), ("D2", 0)}   # "balik rumah / tekanan": his own short pause, a cut there leaves a vowel stub
-TAIL_HOLD = 3.4        # end card lands on a held last frame
+TAIL_HOLD = 6.0        # end card lands on a held last frame; long enough to read its three two-line factors
 
 DROP = set()
 MAX_PAUSE = 0.10       # any gap longer than this is closed up ...
