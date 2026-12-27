@@ -126,7 +126,7 @@ scene("s15", "broll", t_kaj, t_mel, "sun", top(tb("s15a", "KAJIAN PANDA", "or"))
 DOTS = "".join(f'<i style="background:{(SU, GO, CR)[(c * 7 + r * 3) % 3]}"></i>' for r in range(8) for c in range(20))
 scene("s16", "mg", t_mel, t_rasa, "blinds", mid(f'<div class="dots" id="s16g">{DOTS}</div>', big("s16n", "0", "xl go"), big("s16a", "PESAKIT", ""), tb("s16b", "di United Kingdom", "or")),
       [("#s16g", t_mel + 0.05, "dots"), ("#s16n", A("655") - 0.1, "count:655:0.8"), ("#s16a", A("pesakit", t_mel), "slam"), ("#s16b", A("UK"), "tab")], bg="night")
-scene("s17", "broll", t_rasa, t_tapi, "cloud", low(tb("s17a", "RASA CEMAS ↓", "or"), tb("s17b", "lebih berkurang berbanding plasebo", "sm")),
+scene("s17", "broll", t_rasa, t_tapi, "cloud", top(tb("s17a", "RASA CEMAS ↓", "or")) + '<div class="under">' + tb("s17b", "lebih berkurang berbanding plasebo", "sm") + "</div>",
       [("#s17a", A("cemas", t_rasa), "tab"), ("#s17b", A("berkurang"), "tab")], src="t3")
 CH = (f'<path d="M70 40V560H850" fill="none" stroke="{NV}" stroke-width="10" stroke-linecap="round" stroke-linejoin="round"/>' + "".join(f'<path d="M70 {y}H850" stroke="{NV}" stroke-width="3" opacity=".14"/>' for y in (170, 300, 430))
       + f'<path d="M110 150C300 154 520 170 780 186" fill="none" stroke="#8FA3BF" stroke-width="14" stroke-dasharray="8 26" stroke-linecap="round" id="s18p"/><path id="s18c" d="M110 150C300 150 500 330 780 420" fill="none" stroke="{SU}" stroke-width="22" stroke-linecap="round"/>')
