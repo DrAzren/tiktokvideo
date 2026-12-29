@@ -555,10 +555,22 @@ emosi dengan baik".
   twenty-five switches (28, 136, 177, 290, 379, 509, 589, 690, 755, 826, 892, 971, 1048, 1120, 1161, 1271, 1374,
   1444, 1520, 1596, 1704, 1791, 1852, 1921, 1992) land on their cut frame.
 
+### Short 08 — thumbnail + description (29 Dec 2026)
+
+User: "Hasilkan thumbnail dan descirption ringkas".
+
+- Thumbnail: `shorts/s08/thumb/thumb.html` (the Short 04 page with a new still and text) → `exports/
+  ASTROAWANI_SHORT_08_thumbnail.png/.jpg`, 1080×1920. Still: retouched cut frame 842 (0:33, face towards the camera,
+  left hand raised at the chest). Text: "Kenapa gejala kembali berulang?" + box "3 faktor relapse: rawatan ubat ·
+  support system · bahan terlarang" (the three he names in the video, not the end card's three).
+- Description: `exports/ASTROAWANI_SHORT_08_description.txt`, hook question first, his own wording, closing line
+  "Petikan temu bual AWANI Pagi, Astro AWANI.", hashtags #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
+  #relapse. Nothing scheduled.
+
 ## Outstanding
 
-- User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06, 07 and 08 have no
-  thumbnail/description yet; Short 04's are made but nothing is scheduled.
+- User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06 and 07 have no
+  thumbnail/description yet; Short 04's and Short 08's are made but nothing is scheduled.
 - Short 02 Instagram Reel: still waiting for the user to put `ASTROAWANI_SHORT_02.mp4` on Drive (see above).
 - Next question: the host asks at 23:00–23:34 (1380.3–1414 s, two-shot then his single from 1389.20) "sejauh mana
   pentingnya support system…"; Dr Azren answers from ≈1414.5 s, his single starts at 1417.76 (two-shot again
