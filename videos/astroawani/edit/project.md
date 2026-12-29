@@ -598,6 +598,18 @@ User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
   not the channel. The quota resets at midnight Pacific (16:00 MYT), so a third YouTube-only post is scheduled for
   16:20 MYT (id 491419907). If it fails again, the user uploads directly in YouTube.
 
+### Short 02 publishing (Metricool) — scheduled 29 Dec 2026 20:00 MYT
+
+User (15:30 MYT): "Post shorts 2 hari ini di TT, FB, Threads, youtube" (no Instagram this time, no time given).
+
+- 20:00 MYT chosen: Short 08 went out at 12:23 the same day, and YouTube's daily upload quota on Metricool's side
+  only resets around 16:00 MYT. Video from the user's Drive (fakrulazren, id `1dE99blnGmfYVEOsW9ckeHQ6LOglYwGlR`,
+  81,672,738 bytes = the local export), thumbnail `15kU8hr-K3Fjwa52373QkYi1ubSLKFSGc` as cover.
+- Post 491576265: FB Reel + TikTok + YouTube Short, the short description with five hashtags; YouTube title "Pulih
+  dari penyakit mental: 3 istilah yang berbeza | Dr Azren, Doktor Psikiatri", FB/TikTok title without the byline.
+- Post 491576448: Threads, short text (hook + credit line + hashtags, under 500 characters).
+- Check-in scheduled for 20:12 MYT. Instagram not posted for Short 02 (not in this request).
+
 ## Outstanding
 
 - User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06 and 07 have no
