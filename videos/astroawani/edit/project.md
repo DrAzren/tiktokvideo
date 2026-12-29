@@ -588,6 +588,16 @@ User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
 - `ASTROAWANI_SHORT_02.mp4` is on the same Drive now (id `1dE99blnGmfYVEOsW9ckeHQ6LOglYwGlR`, anyone-with-link): the
   IG Reel the user asked for on 24 Dec can go out; asked when, so two Reels do not land minutes apart.
 
+- Result (checked 12:34 MYT): Facebook Reel published (`facebook.com/reel/3549064185280690`), TikTok published
+  (`tiktok.com/@drazrennotes/video/7724577011758386484`), Instagram Reel published (`instagram.com/reel/DhhNeejtUrF/`).
+  Threads failed first time ("Media container not created by unknown cause"): the text was ~540 characters and
+  Threads allows 500. The user shortened the text of my retry post in Metricool and it published 12:27
+  (`threads.com/@fakrulazren/post/DhhN7vJTbPw`). **For Threads keep the text under 500 characters** (hook + credit
+  line + hashtags), as a separate post from the other networks.
+- YouTube failed twice (12:23, 12:31): "Quota exceeded … 'Video Uploads per day'" on Metricool's Google project,
+  not the channel. The quota resets at midnight Pacific (16:00 MYT), so a third YouTube-only post is scheduled for
+  16:20 MYT (id 491419907). If it fails again, the user uploads directly in YouTube.
+
 ## Outstanding
 
 - User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06 and 07 have no
