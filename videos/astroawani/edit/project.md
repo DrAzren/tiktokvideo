@@ -567,6 +567,19 @@ User: "Hasilkan thumbnail dan descirption ringkas".
   "Petikan temu bual AWANI Pagi, Astro AWANI.", hashtags #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
   #relapse. Nothing scheduled.
 
+### Short 08 publishing (Metricool) — waiting for the MP4 on Drive (29 Dec 2026, ~11:30 MYT)
+
+User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
+
+- Blocked on the same limit as Short 02: the Drive connector refuses uploads over ~7 MB (the MP4 is 77 MB), also with
+  a file reference. Not on the user's Drive yet (searched). Asked the user to upload `ASTROAWANI_SHORT_08.mp4`.
+- Ready: thumbnail on Drive (klinikdrazren), link sharing on:
+  `https://drive.google.com/file/d/1V54NOzR_qM9vZZd2Jqwkwf3_PFBBQa_R/view?usp=drivesdk`. Brand "Dr Azren | Spread
+  Positivity" (blogId 7812551) has Facebook, Instagram (fakrulazren), Threads, TikTok (drazrennotes) and YouTube
+  connected. Text: the short description in `exports/ASTROAWANI_SHORT_08_description.txt`.
+- When the MP4 is there: share it anyone-with-link, then two posts a few minutes ahead, as for TV AlHijrah Short 03
+  (FB Reel + YouTube Short + TikTok + Threads in one, Instagram Reel in a second), thumbnail as cover.
+
 ## Outstanding
 
 - User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06 and 07 have no
