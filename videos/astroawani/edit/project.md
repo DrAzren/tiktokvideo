@@ -613,6 +613,11 @@ User (15:30 MYT): "Post shorts 2 hari ini di TT, FB, Threads, youtube" (no Insta
 - Post 491576448: Threads, short text (hook + credit line + hashtags, under 500 characters).
 - Check-in scheduled for 20:12 MYT. Instagram not posted for Short 02 (not in this request).
 
+- 20:12 MYT check (Short 02): Facebook Reel published (`facebook.com/reel/4729327987351588`), YouTube Short published
+  (`youtube.com/shorts/4ovIpAVOoFE`), Threads published (`threads.com/@fakrulazren/post/DhiCRFosch_`). TikTok shows
+  "AWAITING_CONFIRMATION · Published:7724695508212369426", the same interim state Short 08 showed a few minutes before
+  its public link appeared; not re-checked after that. Instagram was not part of this request.
+
 ## Outstanding
 
 - User QC of Short 01 (second version) and Shorts 02–08. Shorts 01, 03, 05, 06 and 07 have no
