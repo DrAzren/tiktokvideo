@@ -598,6 +598,9 @@ User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
   not the channel. The quota resets at midnight Pacific (16:00 MYT), so a third YouTube-only post is scheduled for
   16:20 MYT (id 491419907). If it fails again, the user uploads directly in YouTube.
 
+- 16:30 MYT check: the third YouTube attempt (16:20, id 491419907) published: `youtube.com/shorts/-kaFcdsPRq0`.
+  Short 08 is now live on all five networks. Waiting until the quota reset worked; no change to the post was needed.
+
 ### Short 02 publishing (Metricool) — scheduled 29 Dec 2026 20:00 MYT
 
 User (15:30 MYT): "Post shorts 2 hari ini di TT, FB, Threads, youtube" (no Instagram this time, no time given).
