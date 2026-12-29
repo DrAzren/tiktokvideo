@@ -218,7 +218,7 @@ def anim(sel, t, kind):
     if k == "dose":   # the number climbs while the tablet slides along the scale
         i = sel[1:]; e = f"duration:{arg},ease:'power1.inOut'"; SFX.append((t, "rise")); SFX.append((fq(t + float(arg)), "ding"))
         return [f"(function(){{const o={{v:25}},e=document.getElementById('{i}n');tl.fromTo(o,{{v:25}},{{v:200,{e},onUpdate:()=>{{e.textContent=Math.round(o.v/5)*5;}}}},{t});}})();",
-                f"tl.fromTo('#{i}t',{{left:'0%'}},{{left:'100%',{e}}},{t});tl.fromTo('#{i}f',{{scaleX:0.001,transformOrigin:'0% 50%'}},{{scaleX:1,{e}}},{t});"]
+                f"tl.fromTo('#{i}t',{{x:0}},{{x:900,{e}}},{t});tl.fromTo('#{i}f',{{scaleX:0.001,transformOrigin:'0% 50%'}},{{scaleX:1,{e}}},{t});"]
     if k == "count":
         v, d = arg.split(":"); SFX.append((fq(t + float(d)), "ding"))
         return [f"(function(){{const o={{v:0}},e=document.querySelector({J});tl.to(o,{{v:{v},duration:{d},ease:'power1.inOut',onUpdate:()=>{{e.textContent=Math.round(o.v);}}}},{t});}})();"]
