@@ -39,7 +39,7 @@ frame) with bias 0 and 0.1 ms with it. Short 04 of TV AlHijrah rebuilt byte-iden
 | 05 | Apa perubahan awal yang perlu dilihat kepada pesakit ini, daripada segi perubahan emosi ke? (diri kita mungkin tak dapat detect, orang lain yang detect dulu → tiga kumpulan → 01 emosi: perubahan yang sangat-sangat drastik (sedih berpanjangan / gembira berlebih-lebihan / cepat marah) → 02 pemikiran: berfikiran negatif, fokus terganggu → 03 tingkah laku: perubahan yang ekstrem; skizofrenia, anxiety, kemurungan → cepat-cepat dapatkan bantuan) | 11:38–14:05 | 1:45 | **built, with user for QC** |
 | 06 | Apakah faktor perubahan drastik secara mengejut itu? (penyakit mental bukan satu faktor je, hasil gabungan beberapa faktor yang berinteraksi → tiga kumpulan → 01 biologikal: genetik / pengambilan bahan terlarang / masalah kesihatan → 02 psikologikal: personaliti, daya tahan diri, cara mengendalikan emosi dan masalah, cara dibesarkan → 03 sosial, faktor luaran: konflik, penderaan, masalah kewangan, persekitaran toksik, tak ada support system → digabungkan, risiko lagi meningkat → perumpamaan unggun api) | 15:20–17:51 | 1:56 | **built, with user for QC** |
 | 07 | Adakah ketiadaan simptom sudah mencukupi untuk menganggap seseorang itu pulih? (banyak elemen yang doktor tengok → sit down satu hingga dua jam, tanya everything: masalah personal, bahan terlarang, waktu kecil → kaitkan dengan simptom → mental status examination, tengok depan-depan, by observation: nangis-nangis / pandang sekeliling, curiga → ubat yang sewajarnya, appointment seterusnya → penilaian: simptom yang sebelum ni → yang kedua keupayaan tidur → fokus dan motivation → fungsi harian → hubungan dengan orang lain) | 18:03–20:30 | 1:42 | **built, with user for QC** |
-| 08 | Kenapa perkara sedemikian kembali berulang kepada mereka? (gejala berulang ni kita panggil relapse → simptom yang dah tak ada berlaku balik at a certain point of time → kadang-kadang lagi teruk daripada sebelum ni → saya akan minta dia datang balik, jumpa doktor yang merawat → faktor dia banyak: yang pertama tidak patuh kepada rawatan ubat (rasa dah okey; persepsi negatif) → seterusnya support system: ibu bapa, tempat kerja, MC → ada juga penggunaan bahan terlarang) | 20:51–23:00 | 1:26 | **v2 after user QC, with user** |
+| 08 | Kenapa perkara sedemikian kembali berulang kepada mereka? (gejala berulang ni kita panggil relapse → simptom yang dah tak ada berlaku balik at a certain point of time → kadang-kadang lagi teruk daripada sebelum ni → saya akan minta dia datang balik, jumpa doktor yang merawat → faktor dia banyak: yang pertama tidak patuh kepada rawatan ubat (rasa dah okey; persepsi negatif) → seterusnya support system: ibu bapa, tempat kerja, MC → ada juga penggunaan bahan terlarang) | 20:51–23:00 | 1:26 | **v2 after user QC; scheduled** (Metricool, 29 Dec 2026 12:23 MYT) |
 
 ### Short 01 — session 1 (24 Dec 2026)
 
@@ -567,7 +567,7 @@ User: "Hasilkan thumbnail dan descirption ringkas".
   "Petikan temu bual AWANI Pagi, Astro AWANI.", hashtags #spreadpositivity #kesihatanmental #mentalhealth #psikiatri
   #relapse. Nothing scheduled.
 
-### Short 08 publishing (Metricool) — waiting for the MP4 on Drive (29 Dec 2026, ~11:30 MYT)
+### Short 08 publishing (Metricool) — scheduled 29 Dec 2026 12:23 MYT
 
 User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
 
@@ -579,6 +579,14 @@ User: "Upload shorts 8 di brand dr azren skrg. Fb, youtube, tt, ig, threads".
   connected. Text: the short description in `exports/ASTROAWANI_SHORT_08_description.txt`.
 - When the MP4 is there: share it anyone-with-link, then two posts a few minutes ahead, as for TV AlHijrah Short 03
   (FB Reel + YouTube Short + TikTok + Threads in one, Instagram Reel in a second), thumbnail as cover.
+
+- 12:15 MYT: the user uploaded the MP4 to their other Drive (fakrulazren, file id `1-vL-UBXLo2_GVa8VRDD-arzJR1ANQOe2`,
+  77,385,745 bytes = the v2 export, already anyone-with-link). Two posts created for 12:23 MYT ("skrg"): FB Reel +
+  YouTube Short + TikTok + Threads (id 491399981) and Instagram Reel (id 491400433), thumbnail as cover, text = the
+  short description with the five hashtags. YouTube title "Kenapa gejala penyakit mental kembali berulang? | Dr Azren,
+  Doktor Psikiatri"; FB/TikTok title without the byline.
+- `ASTROAWANI_SHORT_02.mp4` is on the same Drive now (id `1dE99blnGmfYVEOsW9ckeHQ6LOglYwGlR`, anyone-with-link): the
+  IG Reel the user asked for on 24 Dec can go out; asked when, so two Reels do not land minutes apart.
 
 ## Outstanding
 
