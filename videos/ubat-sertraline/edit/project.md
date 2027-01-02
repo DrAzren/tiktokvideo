@@ -22,3 +22,5 @@
 - Audio: mix_music.py --bed-lufs -19 (voice file is 1.6 dB lower than version 1).
 - QA: 129.2 s, 1080x1920 30 fps, -14.0 LUFS, 0 black frames, voice in sync, all 138 captions checked.
 - Credits for version 2: 150 Higgsfield, 118 ElevenLabs.
+- Thumbnail B (thumbnail/make.py, still of m2) + description.md. Headline "BILA UBAT INI MULA BERKESAN?".
+- Scheduled in Metricool 2027-01-02 18:00 MYT: Facebook Reel, TikTok, YouTube Short; AI label off and made-for-kids off, as the user set for the series.
